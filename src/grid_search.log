@@ -1,0 +1,934 @@
+nohup: ignoring input
+Using device: cpu
+  NumNodes: 2708
+  NumEdges: 10556
+  NumFeats: 1433
+  NumClasses: 7
+  NumTrainingSamples: 140
+  NumValidationSamples: 500
+  NumTestSamples: 1000
+Done loading data from cached files.
+Loaded fixed teacher/KRD reliability cache: fixed_teacher_krd_792cc0a27e46.pt
+Reset student RNG to seed 42 after fixed teacher setup.
+[0;30;43m [1] CLA: 0.58438, KD: 0.96974, EQ: 0.00000, Total: 1.55412 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.0000, Test Val: 0.0000, Test Best: 0.0000 | Power: 1.0000[0m
+[0;30;43m [2] CLA: 0.60076, KD: 0.91999, EQ: 0.18615, Total: 1.70690 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [3] CLA: 0.58380, KD: 0.96073, EQ: 0.00000, Total: 1.54453 | Train: 0.1643, Val: 0.3180, Test: 0.3170 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [4] CLA: 0.58439, KD: 0.96807, EQ: 0.00000, Total: 1.55246 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3180, Test Val: 0.3170, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [5] CLA: 0.58344, KD: 0.96511, EQ: 0.00000, Total: 1.54855 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3180, Test Val: 0.3170, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [6] CLA: 0.58258, KD: 0.95680, EQ: 0.00000, Total: 1.53937 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3180, Test Val: 0.3170, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [7] CLA: 0.58356, KD: 0.93894, EQ: 0.00225, Total: 1.52475 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3180, Test Val: 0.3170, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [8] CLA: 0.58471, KD: 0.91641, EQ: 0.03545, Total: 1.53657 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3180, Test Val: 0.3170, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [9] CLA: 0.57838, KD: 0.93279, EQ: 0.01228, Total: 1.52345 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3180, Test Val: 0.3170, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [10] CLA: 0.57444, KD: 0.93160, EQ: 0.00000, Total: 1.50604 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3180, Test Val: 0.3170, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [11] CLA: 0.57252, KD: 0.91932, EQ: 0.00000, Total: 1.49184 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3180, Test Val: 0.3170, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [12] CLA: 0.56867, KD: 0.90003, EQ: 0.00085, Total: 1.46955 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3180, Test Val: 0.3170, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [13] CLA: 0.56480, KD: 0.87743, EQ: 0.01700, Total: 1.45923 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3180, Test Val: 0.3170, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [14] CLA: 0.55418, KD: 0.85817, EQ: 0.01811, Total: 1.43045 | Train: 0.1714, Val: 0.3140, Test: 0.3210 | Val Best: 0.3180, Test Val: 0.3170, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [15] CLA: 0.54565, KD: 0.84548, EQ: 0.00528, Total: 1.39641 | Train: 0.3000, Val: 0.3540, Test: 0.3580 | Val Best: 0.3180, Test Val: 0.3170, Test Best: 0.3210 | Power: 1.0000[0m
+[0;30;43m [16] CLA: 0.53508, KD: 0.82987, EQ: 0.01012, Total: 1.37507 | Train: 0.3357, Val: 0.3800, Test: 0.3760 | Val Best: 0.3540, Test Val: 0.3580, Test Best: 0.3580 | Power: 1.0000[0m
+[0;30;43m [17] CLA: 0.52463, KD: 0.80525, EQ: 0.01353, Total: 1.34341 | Train: 0.3286, Val: 0.3840, Test: 0.3760 | Val Best: 0.3800, Test Val: 0.3760, Test Best: 0.3760 | Power: 1.0000[0m
+[0;30;43m [18] CLA: 0.50857, KD: 0.77984, EQ: 0.02297, Total: 1.31137 | Train: 0.3571, Val: 0.4040, Test: 0.4010 | Val Best: 0.3840, Test Val: 0.3760, Test Best: 0.3760 | Power: 1.0000[0m
+[0;30;43m [19] CLA: 0.49972, KD: 0.76244, EQ: 0.00954, Total: 1.27170 | Train: 0.5714, Val: 0.4460, Test: 0.4570 | Val Best: 0.4040, Test Val: 0.4010, Test Best: 0.4010 | Power: 1.0000[0m
+[0;30;43m [20] CLA: 0.47925, KD: 0.74386, EQ: 0.00949, Total: 1.23261 | Train: 0.5500, Val: 0.4400, Test: 0.4300 | Val Best: 0.4460, Test Val: 0.4570, Test Best: 0.4570 | Power: 1.0000[0m
+[0;30;43m [21] CLA: 0.46370, KD: 0.72057, EQ: 0.00704, Total: 1.19132 | Train: 0.4143, Val: 0.4140, Test: 0.4130 | Val Best: 0.4460, Test Val: 0.4570, Test Best: 0.4570 | Power: 1.0000[0m
+[0;30;43m [22] CLA: 0.43745, KD: 0.70031, EQ: 0.00326, Total: 1.14102 | Train: 0.5429, Val: 0.4680, Test: 0.4720 | Val Best: 0.4460, Test Val: 0.4570, Test Best: 0.4570 | Power: 1.0000[0m
+[0;30;43m [23] CLA: 0.40809, KD: 0.67947, EQ: 0.00443, Total: 1.09199 | Train: 0.6429, Val: 0.5240, Test: 0.5510 | Val Best: 0.4680, Test Val: 0.4720, Test Best: 0.4720 | Power: 1.0000[0m
+[0;30;43m [24] CLA: 0.37967, KD: 0.66152, EQ: 0.01069, Total: 1.05188 | Train: 0.5786, Val: 0.4680, Test: 0.5160 | Val Best: 0.5240, Test Val: 0.5510, Test Best: 0.5510 | Power: 1.0000[0m
+[0;30;43m [25] CLA: 0.35360, KD: 0.64694, EQ: 0.01529, Total: 1.01583 | Train: 0.6571, Val: 0.5000, Test: 0.5240 | Val Best: 0.5240, Test Val: 0.5510, Test Best: 0.5510 | Power: 1.0000[0m
+[0;30;43m [26] CLA: 0.34549, KD: 0.63596, EQ: 0.03480, Total: 1.01626 | Train: 0.7000, Val: 0.5380, Test: 0.5440 | Val Best: 0.5240, Test Val: 0.5510, Test Best: 0.5510 | Power: 1.0000[0m
+[0;30;43m [27] CLA: 0.33032, KD: 0.62155, EQ: 0.01029, Total: 0.96216 | Train: 0.5286, Val: 0.4800, Test: 0.5000 | Val Best: 0.5380, Test Val: 0.5440, Test Best: 0.5510 | Power: 1.0000[0m
+[0;30;43m [28] CLA: 0.31824, KD: 0.61071, EQ: 0.01812, Total: 0.94707 | Train: 0.6214, Val: 0.5060, Test: 0.5300 | Val Best: 0.5380, Test Val: 0.5440, Test Best: 0.5510 | Power: 1.0000[0m
+[0;30;43m [29] CLA: 0.31126, KD: 0.61327, EQ: 0.00865, Total: 0.93318 | Train: 0.7571, Val: 0.5440, Test: 0.5780 | Val Best: 0.5380, Test Val: 0.5440, Test Best: 0.5510 | Power: 1.0000[0m
+[0;30;43m [30] CLA: 0.30763, KD: 0.58745, EQ: 0.00033, Total: 0.89541 | Train: 0.7714, Val: 0.5780, Test: 0.6040 | Val Best: 0.5440, Test Val: 0.5780, Test Best: 0.5780 | Power: 1.0000[0m
+[0;30;43m [31] CLA: 0.27393, KD: 0.54753, EQ: 0.13410, Total: 0.95556 | Train: 0.8000, Val: 0.5980, Test: 0.6320 | Val Best: 0.5780, Test Val: 0.6040, Test Best: 0.6040 | Power: 1.0000[0m
+[0;30;43m [32] CLA: 0.29093, KD: 0.53146, EQ: 0.03697, Total: 0.85937 | Train: 0.6857, Val: 0.5820, Test: 0.6110 | Val Best: 0.5980, Test Val: 0.6320, Test Best: 0.6320 | Power: 1.0000[0m
+[0;30;43m [33] CLA: 0.28583, KD: 0.53644, EQ: 0.03302, Total: 0.85528 | Train: 0.8357, Val: 0.6060, Test: 0.6240 | Val Best: 0.5980, Test Val: 0.6320, Test Best: 0.6320 | Power: 1.0000[0m
+[0;30;43m [34] CLA: 0.28043, KD: 0.53700, EQ: 0.01618, Total: 0.83360 | Train: 0.9000, Val: 0.6620, Test: 0.6840 | Val Best: 0.6060, Test Val: 0.6240, Test Best: 0.6320 | Power: 1.0000[0m
+[0;30;43m [35] CLA: 0.28420, KD: 0.51152, EQ: 0.00242, Total: 0.79815 | Train: 0.9143, Val: 0.6600, Test: 0.6840 | Val Best: 0.6620, Test Val: 0.6840, Test Best: 0.6840 | Power: 1.0000[0m
+[0;30;43m [36] CLA: 0.26676, KD: 0.49383, EQ: 0.02115, Total: 0.78174 | Train: 0.9000, Val: 0.6660, Test: 0.6910 | Val Best: 0.6620, Test Val: 0.6840, Test Best: 0.6840 | Power: 1.0000[0m
+[0;30;43m [37] CLA: 0.25548, KD: 0.48764, EQ: 0.03921, Total: 0.78233 | Train: 0.9071, Val: 0.6820, Test: 0.7010 | Val Best: 0.6660, Test Val: 0.6910, Test Best: 0.6910 | Power: 1.0000[0m
+[0;30;43m [38] CLA: 0.25317, KD: 0.46120, EQ: 0.03443, Total: 0.74880 | Train: 0.6714, Val: 0.5740, Test: 0.5920 | Val Best: 0.6820, Test Val: 0.7010, Test Best: 0.7010 | Power: 1.0000[0m
+[0;30;43m [39] CLA: 0.27929, KD: 0.51764, EQ: 0.02444, Total: 0.82137 | Train: 0.7429, Val: 0.6160, Test: 0.6250 | Val Best: 0.6820, Test Val: 0.7010, Test Best: 0.7010 | Power: 1.0000[0m
+[0;30;43m [40] CLA: 0.25771, KD: 0.47968, EQ: 0.06641, Total: 0.80380 | Train: 0.8929, Val: 0.6560, Test: 0.6830 | Val Best: 0.6820, Test Val: 0.7010, Test Best: 0.7010 | Power: 1.0000[0m
+[0;30;43m [41] CLA: 0.23291, KD: 0.46084, EQ: 0.01612, Total: 0.70986 | Train: 0.8857, Val: 0.5900, Test: 0.6200 | Val Best: 0.6820, Test Val: 0.7010, Test Best: 0.7010 | Power: 1.0000[0m
+[0;30;43m [42] CLA: 0.24777, KD: 0.51039, EQ: 0.07609, Total: 0.83425 | Train: 0.9286, Val: 0.6520, Test: 0.6910 | Val Best: 0.6820, Test Val: 0.7010, Test Best: 0.7010 | Power: 1.0000[0m
+[0;30;43m [43] CLA: 0.21819, KD: 0.44901, EQ: 0.03863, Total: 0.70583 | Train: 0.9000, Val: 0.7160, Test: 0.7140 | Val Best: 0.6820, Test Val: 0.7010, Test Best: 0.7010 | Power: 1.0000[0m
+[0;30;43m [44] CLA: 0.22294, KD: 0.42429, EQ: 0.05701, Total: 0.70424 | Train: 0.9143, Val: 0.6920, Test: 0.6940 | Val Best: 0.7160, Test Val: 0.7140, Test Best: 0.7140 | Power: 1.0000[0m
+[0;30;43m [45] CLA: 0.22135, KD: 0.42823, EQ: 0.00551, Total: 0.65510 | Train: 0.9143, Val: 0.6820, Test: 0.7000 | Val Best: 0.7160, Test Val: 0.7140, Test Best: 0.7140 | Power: 1.0000[0m
+[0;30;43m [46] CLA: 0.21528, KD: 0.42368, EQ: 0.00119, Total: 0.64015 | Train: 0.9214, Val: 0.7120, Test: 0.6990 | Val Best: 0.7160, Test Val: 0.7140, Test Best: 0.7140 | Power: 1.0000[0m
+[0;30;43m [47] CLA: 0.19593, KD: 0.41909, EQ: 0.03820, Total: 0.65322 | Train: 0.9143, Val: 0.7080, Test: 0.7120 | Val Best: 0.7160, Test Val: 0.7140, Test Best: 0.7140 | Power: 1.0000[0m
+[0;30;43m [48] CLA: 0.18305, KD: 0.40886, EQ: 0.03434, Total: 0.62626 | Train: 0.9429, Val: 0.6880, Test: 0.6970 | Val Best: 0.7160, Test Val: 0.7140, Test Best: 0.7140 | Power: 1.0000[0m
+[0;30;43m [49] CLA: 0.17310, KD: 0.41740, EQ: 0.02320, Total: 0.61369 | Train: 0.9500, Val: 0.7080, Test: 0.7100 | Val Best: 0.7160, Test Val: 0.7140, Test Best: 0.7140 | Power: 1.0000[0m
+[0;30;43m [50] CLA: 0.16301, KD: 0.42156, EQ: 0.00726, Total: 0.59183 | Train: 0.9571, Val: 0.6960, Test: 0.7230 | Val Best: 0.7160, Test Val: 0.7140, Test Best: 0.7140 | Power: 1.0099[0m
+[0;30;43m [51] CLA: 0.15672, KD: 0.39862, EQ: 0.01206, Total: 0.56740 | Train: 0.9571, Val: 0.7040, Test: 0.7430 | Val Best: 0.7160, Test Val: 0.7140, Test Best: 0.7230 | Power: 1.0213[0m
+[0;30;43m [52] CLA: 0.14166, KD: 0.39094, EQ: 0.06273, Total: 0.59532 | Train: 0.9857, Val: 0.7220, Test: 0.7470 | Val Best: 0.7160, Test Val: 0.7140, Test Best: 0.7430 | Power: 1.0330[0m
+[0;30;43m [53] CLA: 0.12801, KD: 0.37684, EQ: 0.00138, Total: 0.50623 | Train: 0.9929, Val: 0.7400, Test: 0.7430 | Val Best: 0.7220, Test Val: 0.7470, Test Best: 0.7470 | Power: 1.0442[0m
+[0;30;43m [54] CLA: 0.10988, KD: 0.36412, EQ: 0.00000, Total: 0.47400 | Train: 0.9857, Val: 0.7260, Test: 0.7260 | Val Best: 0.7400, Test Val: 0.7430, Test Best: 0.7470 | Power: 1.0542[0m
+[0;30;43m [55] CLA: 0.12051, KD: 0.37530, EQ: 0.00690, Total: 0.50272 | Train: 0.9929, Val: 0.7420, Test: 0.7320 | Val Best: 0.7400, Test Val: 0.7430, Test Best: 0.7470 | Power: 1.0627[0m
+[0;30;43m [56] CLA: 0.09209, KD: 0.35311, EQ: 0.02048, Total: 0.46567 | Train: 0.9929, Val: 0.7500, Test: 0.7560 | Val Best: 0.7420, Test Val: 0.7320, Test Best: 0.7470 | Power: 1.0723[0m
+[0;30;43m [57] CLA: 0.08391, KD: 0.35423, EQ: 0.00000, Total: 0.43814 | Train: 0.9929, Val: 0.7520, Test: 0.7580 | Val Best: 0.7500, Test Val: 0.7560, Test Best: 0.7560 | Power: 1.0820[0m
+[0;30;43m [58] CLA: 0.07311, KD: 0.35037, EQ: 0.00000, Total: 0.42348 | Train: 0.9929, Val: 0.7540, Test: 0.7630 | Val Best: 0.7520, Test Val: 0.7580, Test Best: 0.7580 | Power: 1.0904[0m
+[0;30;43m [59] CLA: 0.07365, KD: 0.34213, EQ: 0.00000, Total: 0.41578 | Train: 0.9929, Val: 0.7500, Test: 0.7620 | Val Best: 0.7540, Test Val: 0.7630, Test Best: 0.7630 | Power: 1.1006[0m
+[0;30;43m [60] CLA: 0.06488, KD: 0.33799, EQ: 0.00000, Total: 0.40287 | Train: 0.9929, Val: 0.7420, Test: 0.7600 | Val Best: 0.7540, Test Val: 0.7630, Test Best: 0.7630 | Power: 1.1101[0m
+[0;30;43m [61] CLA: 0.06654, KD: 0.32806, EQ: 0.00366, Total: 0.39826 | Train: 1.0000, Val: 0.7580, Test: 0.7760 | Val Best: 0.7540, Test Val: 0.7630, Test Best: 0.7630 | Power: 1.1216[0m
+[0;30;43m [62] CLA: 0.05253, KD: 0.31283, EQ: 0.00000, Total: 0.36536 | Train: 1.0000, Val: 0.7560, Test: 0.7690 | Val Best: 0.7580, Test Val: 0.7760, Test Best: 0.7760 | Power: 1.1325[0m
+[0;30;43m [63] CLA: 0.04763, KD: 0.31633, EQ: 0.00047, Total: 0.36443 | Train: 1.0000, Val: 0.7680, Test: 0.7780 | Val Best: 0.7580, Test Val: 0.7760, Test Best: 0.7760 | Power: 1.1431[0m
+[0;30;43m [64] CLA: 0.04890, KD: 0.30699, EQ: 0.00000, Total: 0.35589 | Train: 1.0000, Val: 0.7720, Test: 0.7800 | Val Best: 0.7680, Test Val: 0.7780, Test Best: 0.7780 | Power: 1.1552[0m
+[0;30;43m [65] CLA: 0.04508, KD: 0.29764, EQ: 0.00000, Total: 0.34272 | Train: 1.0000, Val: 0.7700, Test: 0.7720 | Val Best: 0.7720, Test Val: 0.7800, Test Best: 0.7800 | Power: 1.1663[0m
+[0;30;43m [66] CLA: 0.04566, KD: 0.29186, EQ: 0.00000, Total: 0.33752 | Train: 1.0000, Val: 0.7660, Test: 0.7770 | Val Best: 0.7720, Test Val: 0.7800, Test Best: 0.7800 | Power: 1.1770[0m
+[0;30;43m [67] CLA: 0.04665, KD: 0.28032, EQ: 0.00000, Total: 0.32697 | Train: 1.0000, Val: 0.7740, Test: 0.7840 | Val Best: 0.7720, Test Val: 0.7800, Test Best: 0.7800 | Power: 1.1881[0m
+[0;30;43m [68] CLA: 0.04671, KD: 0.27642, EQ: 0.00000, Total: 0.32312 | Train: 1.0000, Val: 0.7800, Test: 0.7880 | Val Best: 0.7740, Test Val: 0.7840, Test Best: 0.7840 | Power: 1.1995[0m
+[0;30;43m [69] CLA: 0.03991, KD: 0.27604, EQ: 0.00000, Total: 0.31595 | Train: 1.0000, Val: 0.7800, Test: 0.7930 | Val Best: 0.7800, Test Val: 0.7880, Test Best: 0.7880 | Power: 1.2125[0m
+[0;30;43m [70] CLA: 0.03641, KD: 0.26708, EQ: 0.00000, Total: 0.30349 | Train: 1.0000, Val: 0.7780, Test: 0.7880 | Val Best: 0.7800, Test Val: 0.7930, Test Best: 0.7930 | Power: 1.2250[0m
+[0;30;43m [71] CLA: 0.03122, KD: 0.26462, EQ: 0.00000, Total: 0.29584 | Train: 1.0000, Val: 0.7780, Test: 0.7900 | Val Best: 0.7800, Test Val: 0.7930, Test Best: 0.7930 | Power: 1.2379[0m
+[0;30;43m [72] CLA: 0.03709, KD: 0.26190, EQ: 0.00000, Total: 0.29899 | Train: 1.0000, Val: 0.7780, Test: 0.7900 | Val Best: 0.7800, Test Val: 0.7930, Test Best: 0.7930 | Power: 1.2513[0m
+[0;30;43m [73] CLA: 0.03350, KD: 0.25651, EQ: 0.00000, Total: 0.29002 | Train: 1.0000, Val: 0.7900, Test: 0.7900 | Val Best: 0.7800, Test Val: 0.7930, Test Best: 0.7930 | Power: 1.2653[0m
+[0;30;43m [74] CLA: 0.03452, KD: 0.25351, EQ: 0.00000, Total: 0.28804 | Train: 1.0000, Val: 0.7900, Test: 0.7890 | Val Best: 0.7900, Test Val: 0.7900, Test Best: 0.7930 | Power: 1.2796[0m
+[0;30;43m [75] CLA: 0.02716, KD: 0.24653, EQ: 0.00000, Total: 0.27368 | Train: 1.0000, Val: 0.7860, Test: 0.7920 | Val Best: 0.7900, Test Val: 0.7890, Test Best: 0.7930 | Power: 1.2944[0m
+[0;30;43m [76] CLA: 0.03069, KD: 0.24253, EQ: 0.00000, Total: 0.27323 | Train: 1.0000, Val: 0.7760, Test: 0.7970 | Val Best: 0.7900, Test Val: 0.7890, Test Best: 0.7930 | Power: 1.3088[0m
+[0;30;43m [77] CLA: 0.03250, KD: 0.24600, EQ: 0.00000, Total: 0.27850 | Train: 1.0000, Val: 0.7880, Test: 0.7940 | Val Best: 0.7900, Test Val: 0.7890, Test Best: 0.7970 | Power: 1.3221[0m
+[0;30;43m [78] CLA: 0.02714, KD: 0.23920, EQ: 0.00000, Total: 0.26634 | Train: 1.0000, Val: 0.7880, Test: 0.7900 | Val Best: 0.7900, Test Val: 0.7890, Test Best: 0.7970 | Power: 1.3359[0m
+[0;30;43m [79] CLA: 0.02751, KD: 0.24270, EQ: 0.00000, Total: 0.27021 | Train: 1.0000, Val: 0.7940, Test: 0.7930 | Val Best: 0.7900, Test Val: 0.7890, Test Best: 0.7970 | Power: 1.3496[0m
+[0;30;43m [80] CLA: 0.02451, KD: 0.23518, EQ: 0.00000, Total: 0.25969 | Train: 1.0000, Val: 0.7860, Test: 0.7990 | Val Best: 0.7940, Test Val: 0.7930, Test Best: 0.7970 | Power: 1.3638[0m
+[0;30;43m [81] CLA: 0.02897, KD: 0.23104, EQ: 0.00000, Total: 0.26001 | Train: 1.0000, Val: 0.7800, Test: 0.8020 | Val Best: 0.7940, Test Val: 0.7930, Test Best: 0.7990 | Power: 1.3797[0m
+[0;30;43m [82] CLA: 0.02990, KD: 0.22736, EQ: 0.00000, Total: 0.25726 | Train: 1.0000, Val: 0.7940, Test: 0.8070 | Val Best: 0.7940, Test Val: 0.7930, Test Best: 0.8020 | Power: 1.3966[0m
+[0;30;43m [83] CLA: 0.02635, KD: 0.22724, EQ: 0.00000, Total: 0.25359 | Train: 1.0000, Val: 0.7980, Test: 0.8080 | Val Best: 0.7940, Test Val: 0.8070, Test Best: 0.8070 | Power: 1.4141[0m
+[0;30;43m [84] CLA: 0.03304, KD: 0.22313, EQ: 0.00000, Total: 0.25616 | Train: 1.0000, Val: 0.7960, Test: 0.8100 | Val Best: 0.7980, Test Val: 0.8080, Test Best: 0.8080 | Power: 1.4315[0m
+[0;30;43m [85] CLA: 0.02707, KD: 0.21771, EQ: 0.00000, Total: 0.24477 | Train: 1.0000, Val: 0.7940, Test: 0.8100 | Val Best: 0.7980, Test Val: 0.8080, Test Best: 0.8100 | Power: 1.4489[0m
+[0;30;43m [86] CLA: 0.03504, KD: 0.21810, EQ: 0.00000, Total: 0.25314 | Train: 1.0000, Val: 0.7940, Test: 0.8130 | Val Best: 0.7980, Test Val: 0.8080, Test Best: 0.8100 | Power: 1.4664[0m
+[0;30;43m [87] CLA: 0.02773, KD: 0.21315, EQ: 0.00000, Total: 0.24088 | Train: 1.0000, Val: 0.7960, Test: 0.8110 | Val Best: 0.7980, Test Val: 0.8080, Test Best: 0.8130 | Power: 1.4851[0m
+[0;30;43m [88] CLA: 0.02706, KD: 0.21581, EQ: 0.00000, Total: 0.24287 | Train: 1.0000, Val: 0.8000, Test: 0.8110 | Val Best: 0.7980, Test Val: 0.8080, Test Best: 0.8130 | Power: 1.5034[0m
+[0;30;43m [89] CLA: 0.02998, KD: 0.20980, EQ: 0.00000, Total: 0.23978 | Train: 1.0000, Val: 0.8020, Test: 0.8090 | Val Best: 0.8000, Test Val: 0.8110, Test Best: 0.8130 | Power: 1.5235[0m
+[0;30;43m [90] CLA: 0.02381, KD: 0.21522, EQ: 0.00000, Total: 0.23903 | Train: 1.0000, Val: 0.7980, Test: 0.8100 | Val Best: 0.8020, Test Val: 0.8090, Test Best: 0.8130 | Power: 1.5437[0m
+[0;30;43m [91] CLA: 0.02685, KD: 0.21380, EQ: 0.00000, Total: 0.24065 | Train: 1.0000, Val: 0.8040, Test: 0.8160 | Val Best: 0.8020, Test Val: 0.8090, Test Best: 0.8130 | Power: 1.5662[0m
+[0;30;43m [92] CLA: 0.02432, KD: 0.21249, EQ: 0.00000, Total: 0.23681 | Train: 1.0000, Val: 0.8020, Test: 0.8060 | Val Best: 0.8040, Test Val: 0.8160, Test Best: 0.8160 | Power: 1.5864[0m
+[0;30;43m [93] CLA: 0.02509, KD: 0.20669, EQ: 0.00000, Total: 0.23178 | Train: 1.0000, Val: 0.7920, Test: 0.8070 | Val Best: 0.8040, Test Val: 0.8160, Test Best: 0.8160 | Power: 1.6077[0m
+[0;30;43m [94] CLA: 0.02787, KD: 0.21384, EQ: 0.00000, Total: 0.24172 | Train: 1.0000, Val: 0.8040, Test: 0.8130 | Val Best: 0.8040, Test Val: 0.8160, Test Best: 0.8160 | Power: 1.6285[0m
+[0;30;43m [95] CLA: 0.02285, KD: 0.20801, EQ: 0.00000, Total: 0.23086 | Train: 1.0000, Val: 0.8060, Test: 0.8150 | Val Best: 0.8040, Test Val: 0.8130, Test Best: 0.8160 | Power: 1.6492[0m
+[0;30;43m [96] CLA: 0.02557, KD: 0.20378, EQ: 0.00000, Total: 0.22935 | Train: 1.0000, Val: 0.8020, Test: 0.8160 | Val Best: 0.8060, Test Val: 0.8150, Test Best: 0.8160 | Power: 1.6707[0m
+[0;30;43m [97] CLA: 0.02119, KD: 0.20399, EQ: 0.00000, Total: 0.22518 | Train: 1.0000, Val: 0.8020, Test: 0.8130 | Val Best: 0.8060, Test Val: 0.8150, Test Best: 0.8160 | Power: 1.6939[0m
+[0;30;43m [98] CLA: 0.02458, KD: 0.20284, EQ: 0.00000, Total: 0.22742 | Train: 1.0000, Val: 0.8000, Test: 0.8090 | Val Best: 0.8060, Test Val: 0.8150, Test Best: 0.8160 | Power: 1.7151[0m
+[0;30;43m [99] CLA: 0.02342, KD: 0.20423, EQ: 0.00000, Total: 0.22765 | Train: 1.0000, Val: 0.7960, Test: 0.8210 | Val Best: 0.8060, Test Val: 0.8150, Test Best: 0.8160 | Power: 1.7359[0m
+[0;30;43m [100] CLA: 0.02315, KD: 0.20305, EQ: 0.00000, Total: 0.22620 | Train: 1.0000, Val: 0.7980, Test: 0.8140 | Val Best: 0.8060, Test Val: 0.8150, Test Best: 0.8210 | Power: 1.7553[0m
+[0;30;43m [101] CLA: 0.02313, KD: 0.20273, EQ: 0.00000, Total: 0.22586 | Train: 1.0000, Val: 0.8000, Test: 0.8150 | Val Best: 0.8060, Test Val: 0.8150, Test Best: 0.8210 | Power: 1.7774[0m
+[0;30;43m [102] CLA: 0.02671, KD: 0.20098, EQ: 0.00000, Total: 0.22769 | Train: 1.0000, Val: 0.8040, Test: 0.8190 | Val Best: 0.8060, Test Val: 0.8150, Test Best: 0.8210 | Power: 1.7972[0m
+[0;30;43m [103] CLA: 0.02244, KD: 0.19916, EQ: 0.00000, Total: 0.22160 | Train: 1.0000, Val: 0.8080, Test: 0.8190 | Val Best: 0.8060, Test Val: 0.8150, Test Best: 0.8210 | Power: 1.8181[0m
+[0;30;43m [104] CLA: 0.02007, KD: 0.19917, EQ: 0.00000, Total: 0.21924 | Train: 1.0000, Val: 0.8020, Test: 0.8170 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8210 | Power: 1.8387[0m
+[0;30;43m [105] CLA: 0.02438, KD: 0.19858, EQ: 0.00000, Total: 0.22295 | Train: 1.0000, Val: 0.8000, Test: 0.8260 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8210 | Power: 1.8588[0m
+[0;30;43m [106] CLA: 0.02522, KD: 0.19152, EQ: 0.00000, Total: 0.21674 | Train: 1.0000, Val: 0.8040, Test: 0.8200 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8260 | Power: 1.8821[0m
+[0;30;43m [107] CLA: 0.01993, KD: 0.19417, EQ: 0.00000, Total: 0.21410 | Train: 1.0000, Val: 0.8020, Test: 0.8220 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8260 | Power: 1.9074[0m
+[0;30;43m [108] CLA: 0.02435, KD: 0.19551, EQ: 0.00000, Total: 0.21986 | Train: 1.0000, Val: 0.8020, Test: 0.8220 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8260 | Power: 1.9307[0m
+[0;30;43m [109] CLA: 0.02297, KD: 0.19499, EQ: 0.00000, Total: 0.21796 | Train: 1.0000, Val: 0.8040, Test: 0.8280 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8260 | Power: 1.9491[0m
+[0;30;43m [110] CLA: 0.02154, KD: 0.19056, EQ: 0.00000, Total: 0.21211 | Train: 1.0000, Val: 0.8040, Test: 0.8200 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8280 | Power: 1.9687[0m
+[0;30;43m [111] CLA: 0.02303, KD: 0.19129, EQ: 0.00000, Total: 0.21432 | Train: 1.0000, Val: 0.8060, Test: 0.8110 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8280 | Power: 1.9881[0m
+[0;30;43m [112] CLA: 0.02481, KD: 0.19532, EQ: 0.00000, Total: 0.22013 | Train: 1.0000, Val: 0.8000, Test: 0.8180 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8280 | Power: 2.0092[0m
+[0;30;43m [113] CLA: 0.02533, KD: 0.19158, EQ: 0.00000, Total: 0.21691 | Train: 1.0000, Val: 0.8040, Test: 0.8250 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8280 | Power: 2.0308[0m
+[0;30;43m [114] CLA: 0.02065, KD: 0.18845, EQ: 0.00000, Total: 0.20910 | Train: 1.0000, Val: 0.8040, Test: 0.8250 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8280 | Power: 2.0487[0m
+[0;30;43m [115] CLA: 0.02247, KD: 0.18793, EQ: 0.00000, Total: 0.21040 | Train: 1.0000, Val: 0.8060, Test: 0.8170 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8280 | Power: 2.0706[0m
+[0;30;43m [116] CLA: 0.02290, KD: 0.18777, EQ: 0.00000, Total: 0.21068 | Train: 1.0000, Val: 0.8040, Test: 0.8220 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8280 | Power: 2.0955[0m
+[0;30;43m [117] CLA: 0.02060, KD: 0.19086, EQ: 0.00000, Total: 0.21146 | Train: 1.0000, Val: 0.7960, Test: 0.8240 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8280 | Power: 2.1190[0m
+[0;30;43m [118] CLA: 0.02204, KD: 0.18833, EQ: 0.00000, Total: 0.21036 | Train: 1.0000, Val: 0.8080, Test: 0.8220 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8280 | Power: 2.1420[0m
+[0;30;43m [119] CLA: 0.02103, KD: 0.19117, EQ: 0.00000, Total: 0.21220 | Train: 1.0000, Val: 0.8020, Test: 0.8130 | Val Best: 0.8080, Test Val: 0.8220, Test Best: 0.8280 | Power: 2.1638[0m
+[0;30;43m [120] CLA: 0.01772, KD: 0.19203, EQ: 0.00000, Total: 0.20975 | Train: 1.0000, Val: 0.8040, Test: 0.8220 | Val Best: 0.8080, Test Val: 0.8220, Test Best: 0.8280 | Power: 2.1884[0m
+[0;30;43m [121] CLA: 0.02202, KD: 0.18869, EQ: 0.00000, Total: 0.21071 | Train: 1.0000, Val: 0.8060, Test: 0.8260 | Val Best: 0.8080, Test Val: 0.8220, Test Best: 0.8280 | Power: 2.2132[0m
+[0;30;43m [122] CLA: 0.02253, KD: 0.19100, EQ: 0.00000, Total: 0.21353 | Train: 1.0000, Val: 0.8020, Test: 0.8290 | Val Best: 0.8080, Test Val: 0.8220, Test Best: 0.8280 | Power: 2.2360[0m
+[0;30;43m [123] CLA: 0.02266, KD: 0.18631, EQ: 0.00000, Total: 0.20897 | Train: 1.0000, Val: 0.8000, Test: 0.8250 | Val Best: 0.8080, Test Val: 0.8220, Test Best: 0.8290 | Power: 2.2589[0m
+[0;30;43m [124] CLA: 0.02245, KD: 0.18696, EQ: 0.00000, Total: 0.20941 | Train: 1.0000, Val: 0.8120, Test: 0.8310 | Val Best: 0.8080, Test Val: 0.8220, Test Best: 0.8290 | Power: 2.2845[0m
+[0;30;43m [125] CLA: 0.01954, KD: 0.18779, EQ: 0.00000, Total: 0.20733 | Train: 1.0000, Val: 0.8020, Test: 0.8300 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.3076[0m
+[0;30;43m [126] CLA: 0.01957, KD: 0.18350, EQ: 0.00000, Total: 0.20306 | Train: 1.0000, Val: 0.7960, Test: 0.8240 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.3297[0m
+[0;30;43m [127] CLA: 0.02500, KD: 0.18523, EQ: 0.00000, Total: 0.21023 | Train: 1.0000, Val: 0.8080, Test: 0.8250 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.3493[0m
+[0;30;43m [128] CLA: 0.01791, KD: 0.18457, EQ: 0.00000, Total: 0.20248 | Train: 1.0000, Val: 0.8020, Test: 0.8240 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.3744[0m
+[0;30;43m [129] CLA: 0.02014, KD: 0.18616, EQ: 0.00000, Total: 0.20630 | Train: 1.0000, Val: 0.8040, Test: 0.8170 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.4017[0m
+[0;30;43m [130] CLA: 0.02218, KD: 0.18346, EQ: 0.00000, Total: 0.20564 | Train: 1.0000, Val: 0.8020, Test: 0.8280 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.4240[0m
+[0;30;43m [131] CLA: 0.02227, KD: 0.18634, EQ: 0.00000, Total: 0.20861 | Train: 1.0000, Val: 0.8020, Test: 0.8250 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.4462[0m
+[0;30;43m [132] CLA: 0.02100, KD: 0.18470, EQ: 0.00000, Total: 0.20570 | Train: 1.0000, Val: 0.8000, Test: 0.8200 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.4711[0m
+[0;30;43m [133] CLA: 0.01945, KD: 0.18619, EQ: 0.00000, Total: 0.20565 | Train: 1.0000, Val: 0.8060, Test: 0.8230 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.4922[0m
+[0;30;43m [134] CLA: 0.01950, KD: 0.18867, EQ: 0.00000, Total: 0.20817 | Train: 1.0000, Val: 0.7980, Test: 0.8190 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.5133[0m
+[0;30;43m [135] CLA: 0.02037, KD: 0.18371, EQ: 0.00000, Total: 0.20408 | Train: 1.0000, Val: 0.8000, Test: 0.8230 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.5362[0m
+[0;30;43m [136] CLA: 0.02390, KD: 0.18156, EQ: 0.00000, Total: 0.20546 | Train: 1.0000, Val: 0.8060, Test: 0.8250 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.5603[0m
+[0;30;43m [137] CLA: 0.02152, KD: 0.18117, EQ: 0.00000, Total: 0.20270 | Train: 1.0000, Val: 0.8020, Test: 0.8270 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.5865[0m
+[0;30;43m [138] CLA: 0.01809, KD: 0.18284, EQ: 0.00000, Total: 0.20093 | Train: 1.0000, Val: 0.7980, Test: 0.8250 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.6092[0m
+[0;30;43m [139] CLA: 0.01975, KD: 0.18177, EQ: 0.00000, Total: 0.20153 | Train: 1.0000, Val: 0.7980, Test: 0.8220 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.6344[0m
+[0;30;43m [140] CLA: 0.01963, KD: 0.18270, EQ: 0.00000, Total: 0.20233 | Train: 1.0000, Val: 0.7940, Test: 0.8270 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.6532[0m
+[0;30;43m [141] CLA: 0.02077, KD: 0.18214, EQ: 0.00000, Total: 0.20291 | Train: 1.0000, Val: 0.8040, Test: 0.8290 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.6745[0m
+[0;30;43m [142] CLA: 0.02229, KD: 0.18405, EQ: 0.00000, Total: 0.20634 | Train: 1.0000, Val: 0.8060, Test: 0.8280 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.6942[0m
+[0;30;43m [143] CLA: 0.01950, KD: 0.18344, EQ: 0.00000, Total: 0.20294 | Train: 1.0000, Val: 0.8020, Test: 0.8260 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.7151[0m
+[0;30;43m [144] CLA: 0.01961, KD: 0.18244, EQ: 0.00000, Total: 0.20204 | Train: 1.0000, Val: 0.8000, Test: 0.8250 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.7316[0m
+[0;30;43m [145] CLA: 0.01942, KD: 0.18417, EQ: 0.00000, Total: 0.20360 | Train: 1.0000, Val: 0.8080, Test: 0.8280 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.7497[0m
+[0;30;43m [146] CLA: 0.02144, KD: 0.18495, EQ: 0.00000, Total: 0.20640 | Train: 1.0000, Val: 0.8080, Test: 0.8240 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.7665[0m
+[0;30;43m [147] CLA: 0.01976, KD: 0.18400, EQ: 0.00000, Total: 0.20376 | Train: 1.0000, Val: 0.8040, Test: 0.8270 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.7840[0m
+[0;30;43m [148] CLA: 0.01916, KD: 0.18252, EQ: 0.00000, Total: 0.20168 | Train: 1.0000, Val: 0.8020, Test: 0.8200 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.8008[0m
+[0;30;43m [149] CLA: 0.02457, KD: 0.18538, EQ: 0.00000, Total: 0.20995 | Train: 1.0000, Val: 0.8180, Test: 0.8220 | Val Best: 0.8120, Test Val: 0.8310, Test Best: 0.8310 | Power: 2.8148[0m
+[0;30;43m [150] CLA: 0.02008, KD: 0.18051, EQ: 0.00000, Total: 0.20059 | Train: 1.0000, Val: 0.8060, Test: 0.8200 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8310 | Power: 2.8301[0m
+[0;30;43m [151] CLA: 0.02237, KD: 0.18279, EQ: 0.00000, Total: 0.20516 | Train: 1.0000, Val: 0.7960, Test: 0.8250 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8310 | Power: 2.8473[0m
+[0;30;43m [152] CLA: 0.02367, KD: 0.18227, EQ: 0.00000, Total: 0.20594 | Train: 1.0000, Val: 0.8140, Test: 0.8320 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8310 | Power: 2.8631[0m
+[0;30;43m [153] CLA: 0.01969, KD: 0.18492, EQ: 0.00000, Total: 0.20461 | Train: 1.0000, Val: 0.8060, Test: 0.8270 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8320 | Power: 2.8755[0m
+[0;30;43m [154] CLA: 0.01884, KD: 0.17947, EQ: 0.00000, Total: 0.19831 | Train: 1.0000, Val: 0.7940, Test: 0.8300 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8320 | Power: 2.8939[0m
+[0;30;43m [155] CLA: 0.01760, KD: 0.17888, EQ: 0.00000, Total: 0.19648 | Train: 1.0000, Val: 0.8000, Test: 0.8280 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8320 | Power: 2.9143[0m
+[0;30;43m [156] CLA: 0.01751, KD: 0.18463, EQ: 0.00000, Total: 0.20214 | Train: 1.0000, Val: 0.8080, Test: 0.8320 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8320 | Power: 2.9348[0m
+[0;30;43m [157] CLA: 0.01798, KD: 0.18064, EQ: 0.00000, Total: 0.19862 | Train: 1.0000, Val: 0.8020, Test: 0.8280 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8320 | Power: 2.9557[0m
+[0;30;43m [158] CLA: 0.01934, KD: 0.18224, EQ: 0.00000, Total: 0.20158 | Train: 1.0000, Val: 0.7940, Test: 0.8200 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8320 | Power: 2.9805[0m
+[0;30;43m [159] CLA: 0.01805, KD: 0.17936, EQ: 0.00000, Total: 0.19741 | Train: 1.0000, Val: 0.8060, Test: 0.8330 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8320 | Power: 2.9968[0m
+[0;30;43m [160] CLA: 0.01819, KD: 0.17839, EQ: 0.00000, Total: 0.19658 | Train: 1.0000, Val: 0.8080, Test: 0.8260 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.0266[0m
+[0;30;43m [161] CLA: 0.02212, KD: 0.18135, EQ: 0.00000, Total: 0.20347 | Train: 1.0000, Val: 0.7980, Test: 0.8250 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.0494[0m
+[0;30;43m [162] CLA: 0.01666, KD: 0.18053, EQ: 0.00000, Total: 0.19719 | Train: 1.0000, Val: 0.8100, Test: 0.8270 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.0643[0m
+[0;30;43m [163] CLA: 0.01846, KD: 0.18064, EQ: 0.00000, Total: 0.19910 | Train: 1.0000, Val: 0.8060, Test: 0.8270 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.0825[0m
+[0;30;43m [164] CLA: 0.02037, KD: 0.18092, EQ: 0.00000, Total: 0.20129 | Train: 1.0000, Val: 0.8000, Test: 0.8280 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.1023[0m
+[0;30;43m [165] CLA: 0.01924, KD: 0.17953, EQ: 0.00000, Total: 0.19877 | Train: 1.0000, Val: 0.8020, Test: 0.8270 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.1241[0m
+[0;30;43m [166] CLA: 0.01809, KD: 0.17973, EQ: 0.00000, Total: 0.19783 | Train: 1.0000, Val: 0.8100, Test: 0.8260 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.1409[0m
+[0;30;43m [167] CLA: 0.01988, KD: 0.18297, EQ: 0.00000, Total: 0.20286 | Train: 1.0000, Val: 0.8000, Test: 0.8250 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.1611[0m
+[0;30;43m [168] CLA: 0.02414, KD: 0.18290, EQ: 0.00000, Total: 0.20703 | Train: 1.0000, Val: 0.8020, Test: 0.8290 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.1787[0m
+[0;30;43m [169] CLA: 0.01976, KD: 0.17698, EQ: 0.00000, Total: 0.19673 | Train: 1.0000, Val: 0.8060, Test: 0.8230 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.1961[0m
+[0;30;43m [170] CLA: 0.01923, KD: 0.17969, EQ: 0.00000, Total: 0.19893 | Train: 1.0000, Val: 0.8060, Test: 0.8190 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.2146[0m
+[0;30;43m [171] CLA: 0.02354, KD: 0.17820, EQ: 0.00000, Total: 0.20174 | Train: 1.0000, Val: 0.8020, Test: 0.8200 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.2351[0m
+[0;30;43m [172] CLA: 0.02015, KD: 0.17764, EQ: 0.00000, Total: 0.19779 | Train: 1.0000, Val: 0.8040, Test: 0.8210 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.2506[0m
+[0;30;43m [173] CLA: 0.02006, KD: 0.17858, EQ: 0.00000, Total: 0.19864 | Train: 1.0000, Val: 0.7980, Test: 0.8270 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.2658[0m
+[0;30;43m [174] CLA: 0.01957, KD: 0.17820, EQ: 0.00000, Total: 0.19777 | Train: 1.0000, Val: 0.8040, Test: 0.8160 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.2833[0m
+[0;30;43m [175] CLA: 0.01653, KD: 0.17933, EQ: 0.00000, Total: 0.19585 | Train: 1.0000, Val: 0.7980, Test: 0.8200 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.3012[0m
+[0;30;43m [176] CLA: 0.01631, KD: 0.18148, EQ: 0.00000, Total: 0.19779 | Train: 1.0000, Val: 0.8000, Test: 0.8270 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.3168[0m
+[0;30;43m [177] CLA: 0.01893, KD: 0.17866, EQ: 0.00000, Total: 0.19759 | Train: 1.0000, Val: 0.8060, Test: 0.8280 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.3331[0m
+[0;30;43m [178] CLA: 0.01639, KD: 0.18154, EQ: 0.00000, Total: 0.19793 | Train: 1.0000, Val: 0.8040, Test: 0.8180 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.3507[0m
+[0;30;43m [179] CLA: 0.01837, KD: 0.17672, EQ: 0.00000, Total: 0.19509 | Train: 1.0000, Val: 0.8060, Test: 0.8230 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.3651[0m
+[0;30;43m [180] CLA: 0.01845, KD: 0.17752, EQ: 0.00000, Total: 0.19597 | Train: 1.0000, Val: 0.8100, Test: 0.8320 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.3826[0m
+[0;30;43m [181] CLA: 0.02208, KD: 0.17853, EQ: 0.00000, Total: 0.20061 | Train: 1.0000, Val: 0.8100, Test: 0.8260 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.3984[0m
+[0;30;43m [182] CLA: 0.01823, KD: 0.17871, EQ: 0.00000, Total: 0.19694 | Train: 1.0000, Val: 0.8140, Test: 0.8200 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.4126[0m
+[0;30;43m [183] CLA: 0.02238, KD: 0.18098, EQ: 0.00000, Total: 0.20336 | Train: 1.0000, Val: 0.8060, Test: 0.8340 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8330 | Power: 3.4276[0m
+[0;30;43m [184] CLA: 0.01830, KD: 0.17862, EQ: 0.00000, Total: 0.19692 | Train: 1.0000, Val: 0.8020, Test: 0.8360 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8340 | Power: 3.4466[0m
+[0;30;43m [185] CLA: 0.01629, KD: 0.17669, EQ: 0.00000, Total: 0.19299 | Train: 1.0000, Val: 0.8060, Test: 0.8270 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.4711[0m
+[0;30;43m [186] CLA: 0.02079, KD: 0.17847, EQ: 0.00000, Total: 0.19926 | Train: 1.0000, Val: 0.8060, Test: 0.8200 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.4947[0m
+[0;30;43m [187] CLA: 0.02059, KD: 0.18066, EQ: 0.00000, Total: 0.20125 | Train: 1.0000, Val: 0.8060, Test: 0.8250 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.5118[0m
+[0;30;43m [188] CLA: 0.01886, KD: 0.17349, EQ: 0.00000, Total: 0.19235 | Train: 1.0000, Val: 0.8060, Test: 0.8280 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.5317[0m
+[0;30;43m [189] CLA: 0.02300, KD: 0.17947, EQ: 0.00000, Total: 0.20247 | Train: 1.0000, Val: 0.8080, Test: 0.8220 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.5526[0m
+[0;30;43m [190] CLA: 0.01823, KD: 0.17772, EQ: 0.00000, Total: 0.19595 | Train: 1.0000, Val: 0.8040, Test: 0.8220 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.5754[0m
+[0;30;43m [191] CLA: 0.01632, KD: 0.17539, EQ: 0.00000, Total: 0.19171 | Train: 1.0000, Val: 0.8040, Test: 0.8270 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.5960[0m
+[0;30;43m [192] CLA: 0.01913, KD: 0.17427, EQ: 0.00000, Total: 0.19340 | Train: 1.0000, Val: 0.8160, Test: 0.8280 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.6109[0m
+[0;30;43m [193] CLA: 0.01976, KD: 0.17541, EQ: 0.00000, Total: 0.19518 | Train: 1.0000, Val: 0.7960, Test: 0.8230 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.6263[0m
+[0;30;43m [194] CLA: 0.01535, KD: 0.17610, EQ: 0.00000, Total: 0.19145 | Train: 1.0000, Val: 0.8100, Test: 0.8260 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.6417[0m
+[0;30;43m [195] CLA: 0.01947, KD: 0.17823, EQ: 0.00000, Total: 0.19770 | Train: 1.0000, Val: 0.8080, Test: 0.8290 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.6597[0m
+[0;30;43m [196] CLA: 0.01760, KD: 0.18042, EQ: 0.00000, Total: 0.19802 | Train: 1.0000, Val: 0.7980, Test: 0.8280 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.6684[0m
+[0;30;43m [197] CLA: 0.01782, KD: 0.17731, EQ: 0.00000, Total: 0.19514 | Train: 1.0000, Val: 0.8080, Test: 0.8210 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.6827[0m
+[0;30;43m [198] CLA: 0.02061, KD: 0.17743, EQ: 0.00000, Total: 0.19803 | Train: 1.0000, Val: 0.8160, Test: 0.8260 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.6997[0m
+[0;30;43m [199] CLA: 0.02144, KD: 0.17695, EQ: 0.00000, Total: 0.19839 | Train: 1.0000, Val: 0.8080, Test: 0.8230 | Val Best: 0.8180, Test Val: 0.8220, Test Best: 0.8360 | Power: 3.7108[0m
+Early stopping!
+
+Selected Student Checkpoint Transfer Metrics
+Equation 5 - Teacher Correct Agreement: Class 0=0.9300 | Class 1=0.9605 | Class 2=0.9680 | Class 3=0.9922 | Class 4=0.9609 | Class 5=0.9375 | Class 6=0.9592
+Equation 6 - Transfer Gap: 0.0622
+[2026-06-03 15:58:06] [32mIntermediate result: 0.8220000267028809  (Index 0)[0m
+  NumNodes: 2708
+  NumEdges: 10556
+  NumFeats: 1433
+  NumClasses: 7
+  NumTrainingSamples: 140
+  NumValidationSamples: 500
+  NumTestSamples: 1000
+Done loading data from cached files.
+Loaded fixed teacher/KRD reliability cache: fixed_teacher_krd_94fad37c292c.pt
+Reset student RNG to seed 43 after fixed teacher setup.
+[0;30;43m [1] CLA: 0.58413, KD: 1.08850, EQ: 0.00000, Total: 1.67263 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.0000, Test Val: 0.0000, Test Best: 0.0000 | Power: 1.0000[0m
+[0;30;43m [2] CLA: 0.60127, KD: 1.03457, EQ: 0.15947, Total: 1.79531 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [3] CLA: 0.58433, KD: 1.07599, EQ: 0.00041, Total: 1.66073 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [4] CLA: 0.58453, KD: 1.08478, EQ: 0.00006, Total: 1.66937 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [5] CLA: 0.58336, KD: 1.08238, EQ: 0.00000, Total: 1.66574 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [6] CLA: 0.58254, KD: 1.07343, EQ: 0.00000, Total: 1.65597 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [7] CLA: 0.58237, KD: 1.05276, EQ: 0.00031, Total: 1.63543 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [8] CLA: 0.58877, KD: 1.02503, EQ: 0.09055, Total: 1.70435 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [9] CLA: 0.58058, KD: 1.04853, EQ: 0.02599, Total: 1.65510 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [10] CLA: 0.57949, KD: 1.05988, EQ: 0.00440, Total: 1.64378 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [11] CLA: 0.57642, KD: 1.05396, EQ: 0.00000, Total: 1.63038 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [12] CLA: 0.57228, KD: 1.04195, EQ: 0.00000, Total: 1.61423 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [13] CLA: 0.57084, KD: 1.02891, EQ: 0.00000, Total: 1.59975 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [14] CLA: 0.56855, KD: 1.00844, EQ: 0.01071, Total: 1.58770 | Train: 0.1500, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [15] CLA: 0.56561, KD: 0.99224, EQ: 0.01167, Total: 1.56952 | Train: 0.1500, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [16] CLA: 0.55419, KD: 0.97776, EQ: 0.00580, Total: 1.53774 | Train: 0.2071, Val: 0.3220, Test: 0.3270 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [17] CLA: 0.53803, KD: 0.95656, EQ: 0.00776, Total: 1.50235 | Train: 0.2429, Val: 0.3380, Test: 0.3410 | Val Best: 0.3220, Test Val: 0.3270, Test Best: 0.3270 | Power: 1.0000[0m
+[0;30;43m [18] CLA: 0.52534, KD: 0.93263, EQ: 0.01365, Total: 1.47163 | Train: 0.2500, Val: 0.3360, Test: 0.3470 | Val Best: 0.3380, Test Val: 0.3410, Test Best: 0.3410 | Power: 1.0000[0m
+[0;30;43m [19] CLA: 0.51402, KD: 0.90461, EQ: 0.00856, Total: 1.42719 | Train: 0.2500, Val: 0.3380, Test: 0.3480 | Val Best: 0.3380, Test Val: 0.3410, Test Best: 0.3470 | Power: 1.0000[0m
+[0;30;43m [20] CLA: 0.49684, KD: 0.87410, EQ: 0.01120, Total: 1.38213 | Train: 0.2643, Val: 0.3580, Test: 0.3680 | Val Best: 0.3380, Test Val: 0.3480, Test Best: 0.3480 | Power: 1.0000[0m
+[0;30;43m [21] CLA: 0.48117, KD: 0.85455, EQ: 0.00675, Total: 1.34247 | Train: 0.3500, Val: 0.3760, Test: 0.3840 | Val Best: 0.3580, Test Val: 0.3680, Test Best: 0.3680 | Power: 1.0000[0m
+[0;30;43m [22] CLA: 0.45791, KD: 0.82782, EQ: 0.01496, Total: 1.30070 | Train: 0.4286, Val: 0.4320, Test: 0.4160 | Val Best: 0.3760, Test Val: 0.3840, Test Best: 0.3840 | Power: 1.0000[0m
+[0;30;43m [23] CLA: 0.43288, KD: 0.79980, EQ: 0.00962, Total: 1.24230 | Train: 0.5214, Val: 0.5000, Test: 0.4790 | Val Best: 0.4320, Test Val: 0.4160, Test Best: 0.4160 | Power: 1.0000[0m
+[0;30;43m [24] CLA: 0.40701, KD: 0.77940, EQ: 0.02057, Total: 1.20697 | Train: 0.6000, Val: 0.4840, Test: 0.4980 | Val Best: 0.5000, Test Val: 0.4790, Test Best: 0.4790 | Power: 1.0000[0m
+[0;30;43m [25] CLA: 0.38168, KD: 0.76075, EQ: 0.00590, Total: 1.14834 | Train: 0.5643, Val: 0.4900, Test: 0.5050 | Val Best: 0.5000, Test Val: 0.4790, Test Best: 0.4980 | Power: 1.0000[0m
+[0;30;43m [26] CLA: 0.36560, KD: 0.73659, EQ: 0.02270, Total: 1.12489 | Train: 0.5357, Val: 0.4700, Test: 0.4790 | Val Best: 0.5000, Test Val: 0.4790, Test Best: 0.5050 | Power: 1.0000[0m
+[0;30;43m [27] CLA: 0.34503, KD: 0.71935, EQ: 0.01069, Total: 1.07507 | Train: 0.7214, Val: 0.5580, Test: 0.5710 | Val Best: 0.5000, Test Val: 0.4790, Test Best: 0.5050 | Power: 1.0000[0m
+[0;30;43m [28] CLA: 0.32566, KD: 0.68776, EQ: 0.00899, Total: 1.02241 | Train: 0.7214, Val: 0.5600, Test: 0.5770 | Val Best: 0.5580, Test Val: 0.5710, Test Best: 0.5710 | Power: 1.0000[0m
+[0;30;43m [29] CLA: 0.31448, KD: 0.66456, EQ: 0.03615, Total: 1.01519 | Train: 0.6071, Val: 0.5380, Test: 0.5700 | Val Best: 0.5600, Test Val: 0.5770, Test Best: 0.5770 | Power: 1.0000[0m
+[0;30;43m [30] CLA: 0.30131, KD: 0.64789, EQ: 0.07458, Total: 1.02378 | Train: 0.7929, Val: 0.5760, Test: 0.5810 | Val Best: 0.5600, Test Val: 0.5770, Test Best: 0.5770 | Power: 1.0000[0m
+[0;30;43m [31] CLA: 0.31854, KD: 0.69945, EQ: 0.07505, Total: 1.09303 | Train: 0.6714, Val: 0.5740, Test: 0.5950 | Val Best: 0.5760, Test Val: 0.5810, Test Best: 0.5810 | Power: 1.0000[0m
+[0;30;43m [32] CLA: 0.28303, KD: 0.62498, EQ: 0.04640, Total: 0.95441 | Train: 0.6571, Val: 0.5320, Test: 0.5180 | Val Best: 0.5760, Test Val: 0.5810, Test Best: 0.5950 | Power: 1.0000[0m
+[0;30;43m [33] CLA: 0.30828, KD: 0.67374, EQ: 0.04093, Total: 1.02295 | Train: 0.7786, Val: 0.5880, Test: 0.5780 | Val Best: 0.5760, Test Val: 0.5810, Test Best: 0.5950 | Power: 1.0000[0m
+[0;30;43m [34] CLA: 0.28824, KD: 0.64652, EQ: 0.06463, Total: 0.99940 | Train: 0.9143, Val: 0.6420, Test: 0.6660 | Val Best: 0.5880, Test Val: 0.5780, Test Best: 0.5950 | Power: 1.0000[0m
+[0;30;43m [35] CLA: 0.26963, KD: 0.58544, EQ: 0.07028, Total: 0.92535 | Train: 0.8929, Val: 0.6660, Test: 0.6720 | Val Best: 0.6420, Test Val: 0.6660, Test Best: 0.6660 | Power: 1.0000[0m
+[0;30;43m [36] CLA: 0.27563, KD: 0.57037, EQ: 0.00446, Total: 0.85046 | Train: 0.8643, Val: 0.6360, Test: 0.6520 | Val Best: 0.6660, Test Val: 0.6720, Test Best: 0.6720 | Power: 1.0000[0m
+[0;30;43m [37] CLA: 0.28009, KD: 0.60652, EQ: 0.00270, Total: 0.88931 | Train: 0.8786, Val: 0.6520, Test: 0.6420 | Val Best: 0.6660, Test Val: 0.6720, Test Best: 0.6720 | Power: 1.0000[0m
+[0;30;43m [38] CLA: 0.26846, KD: 0.59877, EQ: 0.01612, Total: 0.88334 | Train: 0.9143, Val: 0.6620, Test: 0.6530 | Val Best: 0.6660, Test Val: 0.6720, Test Best: 0.6720 | Power: 1.0000[0m
+[0;30;43m [39] CLA: 0.26282, KD: 0.56566, EQ: 0.04476, Total: 0.87324 | Train: 0.9000, Val: 0.6760, Test: 0.6540 | Val Best: 0.6660, Test Val: 0.6720, Test Best: 0.6720 | Power: 1.0000[0m
+[0;30;43m [40] CLA: 0.23186, KD: 0.53923, EQ: 0.04979, Total: 0.82087 | Train: 0.8929, Val: 0.6940, Test: 0.6890 | Val Best: 0.6760, Test Val: 0.6540, Test Best: 0.6720 | Power: 1.0000[0m
+[0;30;43m [41] CLA: 0.22361, KD: 0.51829, EQ: 0.02599, Total: 0.76788 | Train: 0.9214, Val: 0.6820, Test: 0.7060 | Val Best: 0.6940, Test Val: 0.6890, Test Best: 0.6890 | Power: 1.0000[0m
+[0;30;43m [42] CLA: 0.22933, KD: 0.51187, EQ: 0.00435, Total: 0.74555 | Train: 0.9286, Val: 0.6720, Test: 0.6930 | Val Best: 0.6940, Test Val: 0.6890, Test Best: 0.7060 | Power: 1.0000[0m
+[0;30;43m [43] CLA: 0.19736, KD: 0.49444, EQ: 0.03114, Total: 0.72295 | Train: 0.9286, Val: 0.6980, Test: 0.6730 | Val Best: 0.6940, Test Val: 0.6890, Test Best: 0.7060 | Power: 1.0000[0m
+[0;30;43m [44] CLA: 0.18776, KD: 0.49131, EQ: 0.01877, Total: 0.69783 | Train: 0.9429, Val: 0.7060, Test: 0.6910 | Val Best: 0.6980, Test Val: 0.6730, Test Best: 0.7060 | Power: 1.0000[0m
+[0;30;43m [45] CLA: 0.17065, KD: 0.47629, EQ: 0.00000, Total: 0.64693 | Train: 0.9500, Val: 0.7320, Test: 0.7080 | Val Best: 0.7060, Test Val: 0.6910, Test Best: 0.7060 | Power: 1.0000[0m
+[0;30;43m [46] CLA: 0.15738, KD: 0.45700, EQ: 0.00334, Total: 0.61773 | Train: 0.9500, Val: 0.7360, Test: 0.7140 | Val Best: 0.7320, Test Val: 0.7080, Test Best: 0.7080 | Power: 1.0000[0m
+[0;30;43m [47] CLA: 0.14251, KD: 0.44810, EQ: 0.02992, Total: 0.62052 | Train: 0.9643, Val: 0.7380, Test: 0.7350 | Val Best: 0.7360, Test Val: 0.7140, Test Best: 0.7140 | Power: 1.0000[0m
+[0;30;43m [48] CLA: 0.12933, KD: 0.44438, EQ: 0.01532, Total: 0.58903 | Train: 0.9714, Val: 0.7460, Test: 0.7290 | Val Best: 0.7380, Test Val: 0.7350, Test Best: 0.7350 | Power: 1.0000[0m
+[0;30;43m [49] CLA: 0.12205, KD: 0.43583, EQ: 0.00100, Total: 0.55887 | Train: 0.9714, Val: 0.7380, Test: 0.7210 | Val Best: 0.7460, Test Val: 0.7290, Test Best: 0.7350 | Power: 1.0000[0m
+[0;30;43m [50] CLA: 0.10484, KD: 0.41140, EQ: 0.00000, Total: 0.51624 | Train: 0.9929, Val: 0.7540, Test: 0.7340 | Val Best: 0.7460, Test Val: 0.7290, Test Best: 0.7350 | Power: 1.0059[0m
+[0;30;43m [51] CLA: 0.10769, KD: 0.39032, EQ: 0.00556, Total: 0.50357 | Train: 0.9929, Val: 0.7460, Test: 0.7480 | Val Best: 0.7540, Test Val: 0.7340, Test Best: 0.7350 | Power: 1.0124[0m
+[0;30;43m [52] CLA: 0.08868, KD: 0.38951, EQ: 0.00308, Total: 0.48127 | Train: 1.0000, Val: 0.7280, Test: 0.7470 | Val Best: 0.7540, Test Val: 0.7340, Test Best: 0.7480 | Power: 1.0179[0m
+[0;30;43m [53] CLA: 0.08845, KD: 0.40007, EQ: 0.00241, Total: 0.49093 | Train: 1.0000, Val: 0.7400, Test: 0.7490 | Val Best: 0.7540, Test Val: 0.7340, Test Best: 0.7480 | Power: 1.0225[0m
+[0;30;43m [54] CLA: 0.08259, KD: 0.37160, EQ: 0.00070, Total: 0.45489 | Train: 1.0000, Val: 0.7460, Test: 0.7510 | Val Best: 0.7540, Test Val: 0.7340, Test Best: 0.7490 | Power: 1.0281[0m
+[0;30;43m [55] CLA: 0.07513, KD: 0.36143, EQ: 0.00027, Total: 0.43683 | Train: 1.0000, Val: 0.7500, Test: 0.7500 | Val Best: 0.7540, Test Val: 0.7340, Test Best: 0.7510 | Power: 1.0347[0m
+[0;30;43m [56] CLA: 0.07157, KD: 0.35544, EQ: 0.00010, Total: 0.42712 | Train: 1.0000, Val: 0.7660, Test: 0.7590 | Val Best: 0.7540, Test Val: 0.7340, Test Best: 0.7510 | Power: 1.0417[0m
+[0;30;43m [57] CLA: 0.06726, KD: 0.33855, EQ: 0.00054, Total: 0.40635 | Train: 1.0000, Val: 0.7620, Test: 0.7760 | Val Best: 0.7660, Test Val: 0.7590, Test Best: 0.7590 | Power: 1.0488[0m
+[0;30;43m [58] CLA: 0.06074, KD: 0.33144, EQ: 0.00000, Total: 0.39218 | Train: 1.0000, Val: 0.7660, Test: 0.7830 | Val Best: 0.7660, Test Val: 0.7590, Test Best: 0.7760 | Power: 1.0546[0m
+[0;30;43m [59] CLA: 0.05825, KD: 0.33464, EQ: 0.00000, Total: 0.39289 | Train: 1.0000, Val: 0.7700, Test: 0.7860 | Val Best: 0.7660, Test Val: 0.7830, Test Best: 0.7830 | Power: 1.0612[0m
+[0;30;43m [60] CLA: 0.04602, KD: 0.32649, EQ: 0.00000, Total: 0.37251 | Train: 1.0000, Val: 0.7700, Test: 0.7900 | Val Best: 0.7700, Test Val: 0.7860, Test Best: 0.7860 | Power: 1.0692[0m
+[0;30;43m [61] CLA: 0.04815, KD: 0.31533, EQ: 0.00000, Total: 0.36348 | Train: 1.0000, Val: 0.7740, Test: 0.7860 | Val Best: 0.7700, Test Val: 0.7900, Test Best: 0.7900 | Power: 1.0781[0m
+[0;30;43m [62] CLA: 0.04973, KD: 0.31605, EQ: 0.00000, Total: 0.36579 | Train: 1.0000, Val: 0.7780, Test: 0.7920 | Val Best: 0.7740, Test Val: 0.7860, Test Best: 0.7900 | Power: 1.0871[0m
+[0;30;43m [63] CLA: 0.03996, KD: 0.30691, EQ: 0.00000, Total: 0.34688 | Train: 1.0000, Val: 0.7840, Test: 0.7980 | Val Best: 0.7780, Test Val: 0.7920, Test Best: 0.7920 | Power: 1.0950[0m
+[0;30;43m [64] CLA: 0.03984, KD: 0.30216, EQ: 0.00000, Total: 0.34200 | Train: 1.0000, Val: 0.7780, Test: 0.8020 | Val Best: 0.7840, Test Val: 0.7980, Test Best: 0.7980 | Power: 1.1021[0m
+[0;30;43m [65] CLA: 0.03660, KD: 0.29664, EQ: 0.00000, Total: 0.33324 | Train: 1.0000, Val: 0.7840, Test: 0.8030 | Val Best: 0.7840, Test Val: 0.7980, Test Best: 0.8020 | Power: 1.1096[0m
+[0;30;43m [66] CLA: 0.03237, KD: 0.28152, EQ: 0.00002, Total: 0.31391 | Train: 1.0000, Val: 0.7800, Test: 0.7990 | Val Best: 0.7840, Test Val: 0.8030, Test Best: 0.8030 | Power: 1.1181[0m
+[0;30;43m [67] CLA: 0.03394, KD: 0.28110, EQ: 0.00000, Total: 0.31504 | Train: 1.0000, Val: 0.7800, Test: 0.8050 | Val Best: 0.7840, Test Val: 0.8030, Test Best: 0.8030 | Power: 1.1267[0m
+[0;30;43m [68] CLA: 0.03488, KD: 0.27602, EQ: 0.00000, Total: 0.31091 | Train: 1.0000, Val: 0.7960, Test: 0.8110 | Val Best: 0.7840, Test Val: 0.8030, Test Best: 0.8050 | Power: 1.1352[0m
+[0;30;43m [69] CLA: 0.03232, KD: 0.26981, EQ: 0.00029, Total: 0.30242 | Train: 1.0000, Val: 0.8060, Test: 0.8110 | Val Best: 0.7960, Test Val: 0.8110, Test Best: 0.8110 | Power: 1.1443[0m
+[0;30;43m [70] CLA: 0.03121, KD: 0.26170, EQ: 0.00183, Total: 0.29474 | Train: 1.0000, Val: 0.7960, Test: 0.8110 | Val Best: 0.8060, Test Val: 0.8110, Test Best: 0.8110 | Power: 1.1530[0m
+[0;30;43m [71] CLA: 0.02726, KD: 0.25877, EQ: 0.00000, Total: 0.28603 | Train: 1.0000, Val: 0.7960, Test: 0.8090 | Val Best: 0.8060, Test Val: 0.8110, Test Best: 0.8110 | Power: 1.1624[0m
+[0;30;43m [72] CLA: 0.02953, KD: 0.25923, EQ: 0.00000, Total: 0.28876 | Train: 1.0000, Val: 0.8000, Test: 0.8190 | Val Best: 0.8060, Test Val: 0.8110, Test Best: 0.8110 | Power: 1.1745[0m
+[0;30;43m [73] CLA: 0.02461, KD: 0.25511, EQ: 0.00000, Total: 0.27972 | Train: 1.0000, Val: 0.8120, Test: 0.8230 | Val Best: 0.8060, Test Val: 0.8110, Test Best: 0.8190 | Power: 1.1864[0m
+[0;30;43m [74] CLA: 0.03096, KD: 0.25078, EQ: 0.00629, Total: 0.28802 | Train: 1.0000, Val: 0.8040, Test: 0.8250 | Val Best: 0.8120, Test Val: 0.8230, Test Best: 0.8230 | Power: 1.1979[0m
+[0;30;43m [75] CLA: 0.02852, KD: 0.24717, EQ: 0.00000, Total: 0.27569 | Train: 1.0000, Val: 0.8000, Test: 0.8260 | Val Best: 0.8120, Test Val: 0.8230, Test Best: 0.8250 | Power: 1.2098[0m
+[0;30;43m [76] CLA: 0.02313, KD: 0.24524, EQ: 0.00000, Total: 0.26837 | Train: 1.0000, Val: 0.8040, Test: 0.8260 | Val Best: 0.8120, Test Val: 0.8230, Test Best: 0.8260 | Power: 1.2223[0m
+[0;30;43m [77] CLA: 0.03007, KD: 0.24293, EQ: 0.00000, Total: 0.27301 | Train: 1.0000, Val: 0.8020, Test: 0.8280 | Val Best: 0.8120, Test Val: 0.8230, Test Best: 0.8260 | Power: 1.2352[0m
+[0;30;43m [78] CLA: 0.02658, KD: 0.24273, EQ: 0.00000, Total: 0.26931 | Train: 1.0000, Val: 0.8140, Test: 0.8260 | Val Best: 0.8120, Test Val: 0.8230, Test Best: 0.8280 | Power: 1.2502[0m
+[0;30;43m [79] CLA: 0.02463, KD: 0.23664, EQ: 0.00000, Total: 0.26127 | Train: 1.0000, Val: 0.8140, Test: 0.8230 | Val Best: 0.8140, Test Val: 0.8260, Test Best: 0.8280 | Power: 1.2637[0m
+[0;30;43m [80] CLA: 0.02537, KD: 0.23724, EQ: 0.00000, Total: 0.26261 | Train: 1.0000, Val: 0.8160, Test: 0.8280 | Val Best: 0.8140, Test Val: 0.8230, Test Best: 0.8280 | Power: 1.2770[0m
+[0;30;43m [81] CLA: 0.02845, KD: 0.22690, EQ: 0.00000, Total: 0.25535 | Train: 1.0000, Val: 0.8100, Test: 0.8300 | Val Best: 0.8160, Test Val: 0.8280, Test Best: 0.8280 | Power: 1.2903[0m
+[0;30;43m [82] CLA: 0.02150, KD: 0.23138, EQ: 0.00000, Total: 0.25288 | Train: 1.0000, Val: 0.8100, Test: 0.8290 | Val Best: 0.8160, Test Val: 0.8280, Test Best: 0.8300 | Power: 1.3045[0m
+[0;30;43m [83] CLA: 0.02628, KD: 0.22866, EQ: 0.00000, Total: 0.25495 | Train: 1.0000, Val: 0.8180, Test: 0.8320 | Val Best: 0.8160, Test Val: 0.8280, Test Best: 0.8300 | Power: 1.3203[0m
+[0;30;43m [84] CLA: 0.02651, KD: 0.22682, EQ: 0.00000, Total: 0.25332 | Train: 1.0000, Val: 0.8200, Test: 0.8370 | Val Best: 0.8180, Test Val: 0.8320, Test Best: 0.8320 | Power: 1.3373[0m
+[0;30;43m [85] CLA: 0.02465, KD: 0.22074, EQ: 0.00000, Total: 0.24540 | Train: 1.0000, Val: 0.8160, Test: 0.8330 | Val Best: 0.8200, Test Val: 0.8370, Test Best: 0.8370 | Power: 1.3528[0m
+[0;30;43m [86] CLA: 0.02228, KD: 0.22255, EQ: 0.00000, Total: 0.24483 | Train: 1.0000, Val: 0.8080, Test: 0.8290 | Val Best: 0.8200, Test Val: 0.8370, Test Best: 0.8370 | Power: 1.3667[0m
+[0;30;43m [87] CLA: 0.02015, KD: 0.21768, EQ: 0.00000, Total: 0.23783 | Train: 1.0000, Val: 0.8200, Test: 0.8360 | Val Best: 0.8200, Test Val: 0.8370, Test Best: 0.8370 | Power: 1.3826[0m
+[0;30;43m [88] CLA: 0.02368, KD: 0.21951, EQ: 0.00000, Total: 0.24320 | Train: 1.0000, Val: 0.8200, Test: 0.8360 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8370 | Power: 1.4004[0m
+[0;30;43m [89] CLA: 0.02359, KD: 0.21848, EQ: 0.00000, Total: 0.24207 | Train: 1.0000, Val: 0.8100, Test: 0.8340 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8370 | Power: 1.4173[0m
+[0;30;43m [90] CLA: 0.02261, KD: 0.21287, EQ: 0.00000, Total: 0.23549 | Train: 1.0000, Val: 0.8060, Test: 0.8340 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8370 | Power: 1.4322[0m
+[0;30;43m [91] CLA: 0.02429, KD: 0.21234, EQ: 0.00000, Total: 0.23663 | Train: 1.0000, Val: 0.8060, Test: 0.8400 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8370 | Power: 1.4487[0m
+[0;30;43m [92] CLA: 0.02154, KD: 0.21273, EQ: 0.00000, Total: 0.23427 | Train: 1.0000, Val: 0.8180, Test: 0.8430 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8400 | Power: 1.4635[0m
+[0;30;43m [93] CLA: 0.02286, KD: 0.21636, EQ: 0.00000, Total: 0.23921 | Train: 1.0000, Val: 0.8160, Test: 0.8400 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8430 | Power: 1.4785[0m
+[0;30;43m [94] CLA: 0.02303, KD: 0.20949, EQ: 0.00000, Total: 0.23253 | Train: 1.0000, Val: 0.8080, Test: 0.8390 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8430 | Power: 1.4946[0m
+[0;30;43m [95] CLA: 0.02042, KD: 0.20771, EQ: 0.00000, Total: 0.22813 | Train: 1.0000, Val: 0.8100, Test: 0.8410 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8430 | Power: 1.5128[0m
+[0;30;43m [96] CLA: 0.02123, KD: 0.20949, EQ: 0.00000, Total: 0.23073 | Train: 1.0000, Val: 0.8180, Test: 0.8430 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8430 | Power: 1.5297[0m
+[0;30;43m [97] CLA: 0.02207, KD: 0.21078, EQ: 0.00000, Total: 0.23285 | Train: 1.0000, Val: 0.8140, Test: 0.8370 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8430 | Power: 1.5442[0m
+[0;30;43m [98] CLA: 0.02126, KD: 0.21055, EQ: 0.00000, Total: 0.23181 | Train: 1.0000, Val: 0.8160, Test: 0.8410 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8430 | Power: 1.5615[0m
+[0;30;43m [99] CLA: 0.01992, KD: 0.20775, EQ: 0.00000, Total: 0.22767 | Train: 1.0000, Val: 0.8140, Test: 0.8430 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8430 | Power: 1.5828[0m
+[0;30;43m [100] CLA: 0.02359, KD: 0.20969, EQ: 0.00000, Total: 0.23329 | Train: 1.0000, Val: 0.8160, Test: 0.8490 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8430 | Power: 1.5992[0m
+[0;30;43m [101] CLA: 0.01990, KD: 0.20839, EQ: 0.00000, Total: 0.22829 | Train: 1.0000, Val: 0.8100, Test: 0.8470 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8490 | Power: 1.6213[0m
+[0;30;43m [102] CLA: 0.01966, KD: 0.20967, EQ: 0.00000, Total: 0.22933 | Train: 1.0000, Val: 0.8160, Test: 0.8490 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8490 | Power: 1.6404[0m
+[0;30;43m [103] CLA: 0.02062, KD: 0.20629, EQ: 0.00000, Total: 0.22691 | Train: 1.0000, Val: 0.8160, Test: 0.8510 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8490 | Power: 1.6565[0m
+[0;30;43m [104] CLA: 0.01796, KD: 0.20482, EQ: 0.00000, Total: 0.22279 | Train: 1.0000, Val: 0.8100, Test: 0.8460 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8510 | Power: 1.6759[0m
+[0;30;43m [105] CLA: 0.01973, KD: 0.20118, EQ: 0.00000, Total: 0.22091 | Train: 1.0000, Val: 0.8140, Test: 0.8490 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8510 | Power: 1.6958[0m
+[0;30;43m [106] CLA: 0.01944, KD: 0.19983, EQ: 0.00000, Total: 0.21926 | Train: 1.0000, Val: 0.8180, Test: 0.8500 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8510 | Power: 1.7167[0m
+[0;30;43m [107] CLA: 0.01957, KD: 0.20253, EQ: 0.00000, Total: 0.22210 | Train: 1.0000, Val: 0.8160, Test: 0.8460 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8510 | Power: 1.7336[0m
+[0;30;43m [108] CLA: 0.02080, KD: 0.20500, EQ: 0.00000, Total: 0.22579 | Train: 1.0000, Val: 0.8100, Test: 0.8420 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8510 | Power: 1.7493[0m
+[0;30;43m [109] CLA: 0.02122, KD: 0.20006, EQ: 0.00000, Total: 0.22128 | Train: 1.0000, Val: 0.8220, Test: 0.8480 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8510 | Power: 1.7664[0m
+[0;30;43m [110] CLA: 0.01775, KD: 0.19728, EQ: 0.00000, Total: 0.21503 | Train: 1.0000, Val: 0.8240, Test: 0.8500 | Val Best: 0.8220, Test Val: 0.8480, Test Best: 0.8510 | Power: 1.7849[0m
+[0;30;43m [111] CLA: 0.01878, KD: 0.19838, EQ: 0.00000, Total: 0.21716 | Train: 1.0000, Val: 0.8200, Test: 0.8490 | Val Best: 0.8240, Test Val: 0.8500, Test Best: 0.8510 | Power: 1.8035[0m
+[0;30;43m [112] CLA: 0.01969, KD: 0.19824, EQ: 0.00000, Total: 0.21793 | Train: 1.0000, Val: 0.8240, Test: 0.8520 | Val Best: 0.8240, Test Val: 0.8500, Test Best: 0.8510 | Power: 1.8234[0m
+[0;30;43m [113] CLA: 0.01532, KD: 0.19643, EQ: 0.00000, Total: 0.21175 | Train: 1.0000, Val: 0.8220, Test: 0.8530 | Val Best: 0.8240, Test Val: 0.8520, Test Best: 0.8520 | Power: 1.8410[0m
+[0;30;43m [114] CLA: 0.01941, KD: 0.20566, EQ: 0.00009, Total: 0.22516 | Train: 1.0000, Val: 0.8160, Test: 0.8460 | Val Best: 0.8240, Test Val: 0.8520, Test Best: 0.8530 | Power: 1.8560[0m
+[0;30;43m [115] CLA: 0.01692, KD: 0.20010, EQ: 0.00000, Total: 0.21702 | Train: 1.0000, Val: 0.8160, Test: 0.8530 | Val Best: 0.8240, Test Val: 0.8520, Test Best: 0.8530 | Power: 1.8721[0m
+[0;30;43m [116] CLA: 0.01981, KD: 0.19819, EQ: 0.00000, Total: 0.21801 | Train: 1.0000, Val: 0.8200, Test: 0.8440 | Val Best: 0.8240, Test Val: 0.8520, Test Best: 0.8530 | Power: 1.8900[0m
+[0;30;43m [117] CLA: 0.01918, KD: 0.20052, EQ: 0.00000, Total: 0.21970 | Train: 1.0000, Val: 0.8020, Test: 0.8390 | Val Best: 0.8240, Test Val: 0.8520, Test Best: 0.8530 | Power: 1.9081[0m
+[0;30;43m [118] CLA: 0.02416, KD: 0.19917, EQ: 0.00000, Total: 0.22333 | Train: 1.0000, Val: 0.8120, Test: 0.8490 | Val Best: 0.8240, Test Val: 0.8520, Test Best: 0.8530 | Power: 1.9258[0m
+[0;30;43m [119] CLA: 0.01582, KD: 0.19700, EQ: 0.00000, Total: 0.21282 | Train: 1.0000, Val: 0.8120, Test: 0.8520 | Val Best: 0.8240, Test Val: 0.8520, Test Best: 0.8530 | Power: 1.9425[0m
+[0;30;43m [120] CLA: 0.01778, KD: 0.19991, EQ: 0.00000, Total: 0.21769 | Train: 1.0000, Val: 0.8120, Test: 0.8460 | Val Best: 0.8240, Test Val: 0.8520, Test Best: 0.8530 | Power: 1.9665[0m
+[0;30;43m [121] CLA: 0.01993, KD: 0.19738, EQ: 0.00000, Total: 0.21731 | Train: 1.0000, Val: 0.8100, Test: 0.8460 | Val Best: 0.8240, Test Val: 0.8520, Test Best: 0.8530 | Power: 1.9854[0m
+[0;30;43m [122] CLA: 0.01827, KD: 0.19157, EQ: 0.00000, Total: 0.20984 | Train: 1.0000, Val: 0.8160, Test: 0.8480 | Val Best: 0.8240, Test Val: 0.8520, Test Best: 0.8530 | Power: 2.0021[0m
+[0;30;43m [123] CLA: 0.01883, KD: 0.19704, EQ: 0.00000, Total: 0.21587 | Train: 1.0000, Val: 0.8140, Test: 0.8490 | Val Best: 0.8240, Test Val: 0.8520, Test Best: 0.8530 | Power: 2.0219[0m
+[0;30;43m [124] CLA: 0.01734, KD: 0.19136, EQ: 0.00000, Total: 0.20870 | Train: 1.0000, Val: 0.8240, Test: 0.8530 | Val Best: 0.8240, Test Val: 0.8520, Test Best: 0.8530 | Power: 2.0447[0m
+[0;30;43m [125] CLA: 0.01722, KD: 0.19300, EQ: 0.00000, Total: 0.21023 | Train: 1.0000, Val: 0.8240, Test: 0.8560 | Val Best: 0.8240, Test Val: 0.8530, Test Best: 0.8530 | Power: 2.0632[0m
+[0;30;43m [126] CLA: 0.01514, KD: 0.19756, EQ: 0.00000, Total: 0.21270 | Train: 1.0000, Val: 0.8140, Test: 0.8440 | Val Best: 0.8240, Test Val: 0.8560, Test Best: 0.8560 | Power: 2.0780[0m
+[0;30;43m [127] CLA: 0.02157, KD: 0.19503, EQ: 0.00000, Total: 0.21660 | Train: 1.0000, Val: 0.8160, Test: 0.8470 | Val Best: 0.8240, Test Val: 0.8560, Test Best: 0.8560 | Power: 2.1001[0m
+[0;30;43m [128] CLA: 0.01665, KD: 0.19874, EQ: 0.00000, Total: 0.21539 | Train: 1.0000, Val: 0.8220, Test: 0.8560 | Val Best: 0.8240, Test Val: 0.8560, Test Best: 0.8560 | Power: 2.1217[0m
+[0;30;43m [129] CLA: 0.02007, KD: 0.19715, EQ: 0.00000, Total: 0.21721 | Train: 1.0000, Val: 0.8280, Test: 0.8420 | Val Best: 0.8240, Test Val: 0.8560, Test Best: 0.8560 | Power: 2.1384[0m
+[0;30;43m [130] CLA: 0.01984, KD: 0.19394, EQ: 0.00000, Total: 0.21378 | Train: 1.0000, Val: 0.8260, Test: 0.8450 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.1559[0m
+[0;30;43m [131] CLA: 0.01740, KD: 0.19460, EQ: 0.00000, Total: 0.21200 | Train: 1.0000, Val: 0.8240, Test: 0.8470 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.1737[0m
+[0;30;43m [132] CLA: 0.01683, KD: 0.19248, EQ: 0.00000, Total: 0.20931 | Train: 1.0000, Val: 0.8220, Test: 0.8500 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.1911[0m
+[0;30;43m [133] CLA: 0.01659, KD: 0.19332, EQ: 0.00000, Total: 0.20991 | Train: 1.0000, Val: 0.8240, Test: 0.8460 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.2119[0m
+[0;30;43m [134] CLA: 0.01550, KD: 0.18975, EQ: 0.00000, Total: 0.20526 | Train: 1.0000, Val: 0.8240, Test: 0.8550 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.2329[0m
+[0;30;43m [135] CLA: 0.01336, KD: 0.19266, EQ: 0.00000, Total: 0.20602 | Train: 1.0000, Val: 0.8240, Test: 0.8530 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.2526[0m
+[0;30;43m [136] CLA: 0.01566, KD: 0.19167, EQ: 0.00000, Total: 0.20733 | Train: 1.0000, Val: 0.8160, Test: 0.8530 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.2723[0m
+[0;30;43m [137] CLA: 0.01756, KD: 0.19445, EQ: 0.00000, Total: 0.21201 | Train: 1.0000, Val: 0.8080, Test: 0.8460 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.2946[0m
+[0;30;43m [138] CLA: 0.01798, KD: 0.18972, EQ: 0.00000, Total: 0.20770 | Train: 1.0000, Val: 0.8180, Test: 0.8470 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.3148[0m
+[0;30;43m [139] CLA: 0.01901, KD: 0.19023, EQ: 0.00000, Total: 0.20924 | Train: 1.0000, Val: 0.8220, Test: 0.8470 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.3296[0m
+[0;30;43m [140] CLA: 0.01915, KD: 0.19049, EQ: 0.00000, Total: 0.20964 | Train: 1.0000, Val: 0.8120, Test: 0.8470 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.3506[0m
+[0;30;43m [141] CLA: 0.01711, KD: 0.19388, EQ: 0.00000, Total: 0.21099 | Train: 1.0000, Val: 0.8220, Test: 0.8480 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.3765[0m
+[0;30;43m [142] CLA: 0.01587, KD: 0.18624, EQ: 0.00000, Total: 0.20210 | Train: 1.0000, Val: 0.8200, Test: 0.8430 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.3944[0m
+[0;30;43m [143] CLA: 0.01710, KD: 0.19203, EQ: 0.00000, Total: 0.20912 | Train: 1.0000, Val: 0.8220, Test: 0.8500 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.4103[0m
+[0;30;43m [144] CLA: 0.01737, KD: 0.19384, EQ: 0.00000, Total: 0.21121 | Train: 1.0000, Val: 0.8180, Test: 0.8540 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.4272[0m
+[0;30;43m [145] CLA: 0.01692, KD: 0.18855, EQ: 0.00000, Total: 0.20548 | Train: 1.0000, Val: 0.8160, Test: 0.8520 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.4434[0m
+[0;30;43m [146] CLA: 0.01623, KD: 0.19137, EQ: 0.00000, Total: 0.20760 | Train: 1.0000, Val: 0.8200, Test: 0.8520 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.4604[0m
+[0;30;43m [147] CLA: 0.01628, KD: 0.19019, EQ: 0.00000, Total: 0.20646 | Train: 1.0000, Val: 0.8120, Test: 0.8430 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.4774[0m
+[0;30;43m [148] CLA: 0.01480, KD: 0.19436, EQ: 0.00000, Total: 0.20916 | Train: 1.0000, Val: 0.8100, Test: 0.8500 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.4938[0m
+[0;30;43m [149] CLA: 0.01721, KD: 0.19469, EQ: 0.00000, Total: 0.21190 | Train: 1.0000, Val: 0.8140, Test: 0.8430 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.5111[0m
+[0;30;43m [150] CLA: 0.01962, KD: 0.19077, EQ: 0.00000, Total: 0.21039 | Train: 1.0000, Val: 0.8100, Test: 0.8440 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.5236[0m
+[0;30;43m [151] CLA: 0.01738, KD: 0.18672, EQ: 0.00000, Total: 0.20410 | Train: 1.0000, Val: 0.7980, Test: 0.8440 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.5401[0m
+[0;30;43m [152] CLA: 0.01784, KD: 0.19133, EQ: 0.00000, Total: 0.20917 | Train: 1.0000, Val: 0.8100, Test: 0.8490 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.5573[0m
+[0;30;43m [153] CLA: 0.01892, KD: 0.19035, EQ: 0.00000, Total: 0.20927 | Train: 1.0000, Val: 0.8180, Test: 0.8510 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.5748[0m
+[0;30;43m [154] CLA: 0.01476, KD: 0.19238, EQ: 0.00000, Total: 0.20714 | Train: 1.0000, Val: 0.8120, Test: 0.8490 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.5882[0m
+[0;30;43m [155] CLA: 0.01954, KD: 0.19179, EQ: 0.00000, Total: 0.21132 | Train: 1.0000, Val: 0.7980, Test: 0.8500 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.6021[0m
+[0;30;43m [156] CLA: 0.01689, KD: 0.19064, EQ: 0.00000, Total: 0.20753 | Train: 1.0000, Val: 0.8140, Test: 0.8510 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.6250[0m
+[0;30;43m [157] CLA: 0.01847, KD: 0.18851, EQ: 0.00000, Total: 0.20698 | Train: 1.0000, Val: 0.8220, Test: 0.8510 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.6442[0m
+[0;30;43m [158] CLA: 0.01741, KD: 0.18828, EQ: 0.00000, Total: 0.20569 | Train: 1.0000, Val: 0.8100, Test: 0.8530 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.6566[0m
+[0;30;43m [159] CLA: 0.01500, KD: 0.18624, EQ: 0.00000, Total: 0.20124 | Train: 1.0000, Val: 0.8260, Test: 0.8490 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.6806[0m
+[0;30;43m [160] CLA: 0.01586, KD: 0.18878, EQ: 0.00000, Total: 0.20463 | Train: 1.0000, Val: 0.8240, Test: 0.8550 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.6941[0m
+[0;30;43m [161] CLA: 0.01488, KD: 0.19199, EQ: 0.00000, Total: 0.20687 | Train: 1.0000, Val: 0.8180, Test: 0.8440 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.7035[0m
+[0;30;43m [162] CLA: 0.01795, KD: 0.19279, EQ: 0.00000, Total: 0.21074 | Train: 1.0000, Val: 0.8160, Test: 0.8470 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.7200[0m
+[0;30;43m [163] CLA: 0.01708, KD: 0.19108, EQ: 0.00000, Total: 0.20816 | Train: 1.0000, Val: 0.8180, Test: 0.8580 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8560 | Power: 2.7324[0m
+[0;30;43m [164] CLA: 0.01844, KD: 0.19022, EQ: 0.00000, Total: 0.20866 | Train: 1.0000, Val: 0.8100, Test: 0.8400 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.7413[0m
+[0;30;43m [165] CLA: 0.01716, KD: 0.19010, EQ: 0.00000, Total: 0.20726 | Train: 1.0000, Val: 0.8140, Test: 0.8440 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.7599[0m
+[0;30;43m [166] CLA: 0.01368, KD: 0.19044, EQ: 0.00000, Total: 0.20412 | Train: 1.0000, Val: 0.8180, Test: 0.8430 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.7720[0m
+[0;30;43m [167] CLA: 0.01627, KD: 0.18709, EQ: 0.00000, Total: 0.20336 | Train: 1.0000, Val: 0.8040, Test: 0.8410 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.7828[0m
+[0;30;43m [168] CLA: 0.01486, KD: 0.19476, EQ: 0.00000, Total: 0.20962 | Train: 1.0000, Val: 0.8180, Test: 0.8490 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.8084[0m
+[0;30;43m [169] CLA: 0.01382, KD: 0.18795, EQ: 0.00000, Total: 0.20177 | Train: 1.0000, Val: 0.8100, Test: 0.8510 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.8216[0m
+[0;30;43m [170] CLA: 0.01781, KD: 0.19081, EQ: 0.00000, Total: 0.20862 | Train: 1.0000, Val: 0.8000, Test: 0.8440 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.8298[0m
+[0;30;43m [171] CLA: 0.01829, KD: 0.19018, EQ: 0.00000, Total: 0.20847 | Train: 1.0000, Val: 0.8060, Test: 0.8450 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.8479[0m
+[0;30;43m [172] CLA: 0.01672, KD: 0.19252, EQ: 0.00000, Total: 0.20924 | Train: 1.0000, Val: 0.8020, Test: 0.8510 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.8622[0m
+[0;30;43m [173] CLA: 0.01750, KD: 0.18859, EQ: 0.00000, Total: 0.20609 | Train: 1.0000, Val: 0.7960, Test: 0.8470 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.8705[0m
+[0;30;43m [174] CLA: 0.01445, KD: 0.19086, EQ: 0.00000, Total: 0.20532 | Train: 1.0000, Val: 0.8120, Test: 0.8480 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.8820[0m
+[0;30;43m [175] CLA: 0.01395, KD: 0.18201, EQ: 0.00000, Total: 0.19597 | Train: 1.0000, Val: 0.8160, Test: 0.8470 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.9000[0m
+[0;30;43m [176] CLA: 0.01774, KD: 0.18963, EQ: 0.00000, Total: 0.20737 | Train: 1.0000, Val: 0.8060, Test: 0.8500 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.9131[0m
+[0;30;43m [177] CLA: 0.01927, KD: 0.18746, EQ: 0.00000, Total: 0.20673 | Train: 1.0000, Val: 0.8060, Test: 0.8560 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.9248[0m
+[0;30;43m [178] CLA: 0.01642, KD: 0.19042, EQ: 0.00000, Total: 0.20683 | Train: 1.0000, Val: 0.8100, Test: 0.8530 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.9403[0m
+[0;30;43m [179] CLA: 0.01979, KD: 0.18823, EQ: 0.00000, Total: 0.20802 | Train: 1.0000, Val: 0.8120, Test: 0.8570 | Val Best: 0.8280, Test Val: 0.8420, Test Best: 0.8580 | Power: 2.9544[0m
+Early stopping!
+
+Selected Student Checkpoint Transfer Metrics
+Equation 5 - Teacher Correct Agreement: Class 0=0.9293 | Class 1=0.9737 | Class 2=0.9847 | Class 3=0.9660 | Class 4=0.9704 | Class 5=1.0000 | Class 6=0.9074
+Equation 6 - Transfer Gap: 0.0926
+[2026-06-03 15:58:13] [32mIntermediate result: 0.8420000076293945  (Index 1)[0m
+  NumNodes: 2708
+  NumEdges: 10556
+  NumFeats: 1433
+  NumClasses: 7
+  NumTrainingSamples: 140
+  NumValidationSamples: 500
+  NumTestSamples: 1000
+Done loading data from cached files.
+Loaded fixed teacher/KRD reliability cache: fixed_teacher_krd_8fa38df3852a.pt
+Reset student RNG to seed 45 after fixed teacher setup.
+[0;30;43m [1] CLA: 0.58407, KD: 1.13184, EQ: 0.00000, Total: 1.71591 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.0000, Test Val: 0.0000, Test Best: 0.0000 | Power: 1.0000[0m
+[0;30;43m [2] CLA: 0.59634, KD: 1.09029, EQ: 0.10460, Total: 1.79123 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [3] CLA: 0.58384, KD: 1.12313, EQ: 0.00000, Total: 1.70697 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [4] CLA: 0.58386, KD: 1.12859, EQ: 0.00000, Total: 1.71245 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [5] CLA: 0.58360, KD: 1.12599, EQ: 0.00000, Total: 1.70960 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [6] CLA: 0.58379, KD: 1.11771, EQ: 0.00000, Total: 1.70150 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [7] CLA: 0.58174, KD: 1.10072, EQ: 0.00000, Total: 1.68246 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [8] CLA: 0.58652, KD: 1.07408, EQ: 0.07552, Total: 1.73613 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [9] CLA: 0.57780, KD: 1.08754, EQ: 0.00857, Total: 1.67390 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [10] CLA: 0.57423, KD: 1.08742, EQ: 0.00293, Total: 1.66458 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [11] CLA: 0.56670, KD: 1.06988, EQ: 0.00001, Total: 1.63659 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [12] CLA: 0.56533, KD: 1.05122, EQ: 0.00010, Total: 1.61666 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [13] CLA: 0.56164, KD: 1.02948, EQ: 0.01296, Total: 1.60408 | Train: 0.1500, Val: 0.3180, Test: 0.3200 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [14] CLA: 0.54948, KD: 1.00931, EQ: 0.01054, Total: 1.56933 | Train: 0.3143, Val: 0.3560, Test: 0.3490 | Val Best: 0.3180, Test Val: 0.3200, Test Best: 0.3200 | Power: 1.0000[0m
+[0;30;43m [15] CLA: 0.53033, KD: 0.98535, EQ: 0.01597, Total: 1.53165 | Train: 0.3571, Val: 0.3960, Test: 0.3990 | Val Best: 0.3560, Test Val: 0.3490, Test Best: 0.3490 | Power: 1.0000[0m
+[0;30;43m [16] CLA: 0.51663, KD: 0.96507, EQ: 0.00932, Total: 1.49102 | Train: 0.4000, Val: 0.4260, Test: 0.4280 | Val Best: 0.3960, Test Val: 0.3990, Test Best: 0.3990 | Power: 1.0000[0m
+[0;30;43m [17] CLA: 0.50116, KD: 0.92985, EQ: 0.00945, Total: 1.44046 | Train: 0.3571, Val: 0.4080, Test: 0.4180 | Val Best: 0.4260, Test Val: 0.4280, Test Best: 0.4280 | Power: 1.0000[0m
+[0;30;43m [18] CLA: 0.47707, KD: 0.88511, EQ: 0.02495, Total: 1.38713 | Train: 0.4786, Val: 0.4560, Test: 0.4460 | Val Best: 0.4260, Test Val: 0.4280, Test Best: 0.4280 | Power: 1.0000[0m
+[0;30;43m [19] CLA: 0.44672, KD: 0.85635, EQ: 0.00708, Total: 1.31015 | Train: 0.5357, Val: 0.4220, Test: 0.4430 | Val Best: 0.4560, Test Val: 0.4460, Test Best: 0.4460 | Power: 1.0000[0m
+[0;30;43m [20] CLA: 0.41803, KD: 0.82061, EQ: 0.01969, Total: 1.25833 | Train: 0.6214, Val: 0.4500, Test: 0.4700 | Val Best: 0.4560, Test Val: 0.4460, Test Best: 0.4460 | Power: 1.0000[0m
+[0;30;43m [21] CLA: 0.39700, KD: 0.80215, EQ: 0.04757, Total: 1.24672 | Train: 0.6571, Val: 0.5180, Test: 0.5290 | Val Best: 0.4560, Test Val: 0.4460, Test Best: 0.4700 | Power: 1.0000[0m
+[0;30;43m [22] CLA: 0.37232, KD: 0.77692, EQ: 0.08212, Total: 1.23136 | Train: 0.6214, Val: 0.4300, Test: 0.4130 | Val Best: 0.5180, Test Val: 0.5290, Test Best: 0.5290 | Power: 1.0000[0m
+[0;30;43m [23] CLA: 0.37019, KD: 0.78345, EQ: 0.01784, Total: 1.17149 | Train: 0.6143, Val: 0.5440, Test: 0.5500 | Val Best: 0.5180, Test Val: 0.5290, Test Best: 0.5290 | Power: 1.0000[0m
+[0;30;43m [24] CLA: 0.35697, KD: 0.75195, EQ: 0.03859, Total: 1.14751 | Train: 0.6286, Val: 0.5440, Test: 0.5630 | Val Best: 0.5440, Test Val: 0.5500, Test Best: 0.5500 | Power: 1.0000[0m
+[0;30;43m [25] CLA: 0.34505, KD: 0.73042, EQ: 0.01961, Total: 1.09508 | Train: 0.6214, Val: 0.5580, Test: 0.5840 | Val Best: 0.5440, Test Val: 0.5630, Test Best: 0.5630 | Power: 1.0000[0m
+[0;30;43m [26] CLA: 0.33995, KD: 0.71345, EQ: 0.00000, Total: 1.05340 | Train: 0.7071, Val: 0.6060, Test: 0.6290 | Val Best: 0.5580, Test Val: 0.5840, Test Best: 0.5840 | Power: 1.0000[0m
+[0;30;43m [27] CLA: 0.32789, KD: 0.67240, EQ: 0.02502, Total: 1.02531 | Train: 0.6857, Val: 0.5920, Test: 0.6020 | Val Best: 0.6060, Test Val: 0.6290, Test Best: 0.6290 | Power: 1.0000[0m
+[0;30;43m [28] CLA: 0.31562, KD: 0.66690, EQ: 0.07239, Total: 1.05491 | Train: 0.7500, Val: 0.6320, Test: 0.6330 | Val Best: 0.6060, Test Val: 0.6290, Test Best: 0.6290 | Power: 1.0000[0m
+[0;30;43m [29] CLA: 0.30392, KD: 0.65807, EQ: 0.04039, Total: 1.00238 | Train: 0.7929, Val: 0.6360, Test: 0.6700 | Val Best: 0.6320, Test Val: 0.6330, Test Best: 0.6330 | Power: 1.0000[0m
+[0;30;43m [30] CLA: 0.29092, KD: 0.64661, EQ: 0.02013, Total: 0.95766 | Train: 0.8500, Val: 0.6740, Test: 0.6820 | Val Best: 0.6360, Test Val: 0.6700, Test Best: 0.6700 | Power: 1.0000[0m
+[0;30;43m [31] CLA: 0.28462, KD: 0.62547, EQ: 0.01062, Total: 0.92071 | Train: 0.8286, Val: 0.6640, Test: 0.6550 | Val Best: 0.6740, Test Val: 0.6820, Test Best: 0.6820 | Power: 1.0000[0m
+[0;30;43m [32] CLA: 0.25443, KD: 0.61549, EQ: 0.01512, Total: 0.88504 | Train: 0.8857, Val: 0.6700, Test: 0.6630 | Val Best: 0.6740, Test Val: 0.6820, Test Best: 0.6820 | Power: 1.0000[0m
+[0;30;43m [33] CLA: 0.24694, KD: 0.62438, EQ: 0.02886, Total: 0.90018 | Train: 0.8929, Val: 0.6760, Test: 0.6830 | Val Best: 0.6740, Test Val: 0.6820, Test Best: 0.6820 | Power: 1.0000[0m
+[0;30;43m [34] CLA: 0.23958, KD: 0.60839, EQ: 0.01280, Total: 0.86076 | Train: 0.8857, Val: 0.6560, Test: 0.6880 | Val Best: 0.6760, Test Val: 0.6830, Test Best: 0.6830 | Power: 1.0000[0m
+[0;30;43m [35] CLA: 0.23207, KD: 0.58491, EQ: 0.01082, Total: 0.82781 | Train: 0.9500, Val: 0.6960, Test: 0.7310 | Val Best: 0.6760, Test Val: 0.6830, Test Best: 0.6880 | Power: 1.0000[0m
+[0;30;43m [36] CLA: 0.19558, KD: 0.54906, EQ: 0.05741, Total: 0.80204 | Train: 0.9643, Val: 0.7100, Test: 0.7190 | Val Best: 0.6960, Test Val: 0.7310, Test Best: 0.7310 | Power: 1.0000[0m
+[0;30;43m [37] CLA: 0.18554, KD: 0.55022, EQ: 0.00733, Total: 0.74309 | Train: 0.9071, Val: 0.6760, Test: 0.6770 | Val Best: 0.7100, Test Val: 0.7190, Test Best: 0.7310 | Power: 1.0000[0m
+[0;30;43m [38] CLA: 0.18639, KD: 0.55273, EQ: 0.04341, Total: 0.78253 | Train: 0.9500, Val: 0.7240, Test: 0.7210 | Val Best: 0.7100, Test Val: 0.7190, Test Best: 0.7310 | Power: 1.0000[0m
+[0;30;43m [39] CLA: 0.16927, KD: 0.52821, EQ: 0.04903, Total: 0.74650 | Train: 0.9714, Val: 0.7200, Test: 0.7280 | Val Best: 0.7240, Test Val: 0.7210, Test Best: 0.7310 | Power: 1.0000[0m
+[0;30;43m [40] CLA: 0.14773, KD: 0.50839, EQ: 0.00962, Total: 0.66574 | Train: 0.9571, Val: 0.7000, Test: 0.7250 | Val Best: 0.7240, Test Val: 0.7210, Test Best: 0.7310 | Power: 1.0000[0m
+[0;30;43m [41] CLA: 0.14893, KD: 0.50623, EQ: 0.01289, Total: 0.66805 | Train: 0.9571, Val: 0.7160, Test: 0.7410 | Val Best: 0.7240, Test Val: 0.7210, Test Best: 0.7310 | Power: 1.0000[0m
+[0;30;43m [42] CLA: 0.14466, KD: 0.48404, EQ: 0.00575, Total: 0.63445 | Train: 0.9643, Val: 0.7220, Test: 0.7300 | Val Best: 0.7240, Test Val: 0.7210, Test Best: 0.7410 | Power: 1.0000[0m
+[0;30;43m [43] CLA: 0.12964, KD: 0.49302, EQ: 0.00016, Total: 0.62281 | Train: 0.9929, Val: 0.7280, Test: 0.7360 | Val Best: 0.7240, Test Val: 0.7210, Test Best: 0.7410 | Power: 1.0000[0m
+[0;30;43m [44] CLA: 0.12138, KD: 0.48393, EQ: 0.00107, Total: 0.60638 | Train: 0.9929, Val: 0.7420, Test: 0.7680 | Val Best: 0.7280, Test Val: 0.7360, Test Best: 0.7410 | Power: 1.0000[0m
+[0;30;43m [45] CLA: 0.09777, KD: 0.44216, EQ: 0.00000, Total: 0.53993 | Train: 0.9929, Val: 0.7560, Test: 0.7660 | Val Best: 0.7420, Test Val: 0.7680, Test Best: 0.7680 | Power: 1.0000[0m
+[0;30;43m [46] CLA: 0.07947, KD: 0.43393, EQ: 0.00021, Total: 0.51360 | Train: 0.9929, Val: 0.7500, Test: 0.7610 | Val Best: 0.7560, Test Val: 0.7660, Test Best: 0.7680 | Power: 1.0000[0m
+[0;30;43m [47] CLA: 0.06888, KD: 0.43764, EQ: 0.00082, Total: 0.50734 | Train: 1.0000, Val: 0.7620, Test: 0.7670 | Val Best: 0.7560, Test Val: 0.7660, Test Best: 0.7680 | Power: 1.0000[0m
+[0;30;43m [48] CLA: 0.06588, KD: 0.42592, EQ: 0.00000, Total: 0.49180 | Train: 1.0000, Val: 0.7740, Test: 0.7850 | Val Best: 0.7620, Test Val: 0.7670, Test Best: 0.7680 | Power: 1.0000[0m
+[0;30;43m [49] CLA: 0.06410, KD: 0.39857, EQ: 0.00000, Total: 0.46268 | Train: 1.0000, Val: 0.7640, Test: 0.7950 | Val Best: 0.7740, Test Val: 0.7850, Test Best: 0.7850 | Power: 1.0000[0m
+[0;30;43m [50] CLA: 0.05530, KD: 0.37493, EQ: 0.00001, Total: 0.43024 | Train: 1.0000, Val: 0.7520, Test: 0.7960 | Val Best: 0.7740, Test Val: 0.7850, Test Best: 0.7950 | Power: 1.0071[0m
+[0;30;43m [51] CLA: 0.04711, KD: 0.36310, EQ: 0.00000, Total: 0.41021 | Train: 1.0000, Val: 0.7600, Test: 0.7940 | Val Best: 0.7740, Test Val: 0.7850, Test Best: 0.7960 | Power: 1.0146[0m
+[0;30;43m [52] CLA: 0.04141, KD: 0.34928, EQ: 0.00000, Total: 0.39069 | Train: 1.0000, Val: 0.7620, Test: 0.7890 | Val Best: 0.7740, Test Val: 0.7850, Test Best: 0.7960 | Power: 1.0179[0m
+[0;30;43m [53] CLA: 0.03771, KD: 0.34506, EQ: 0.00000, Total: 0.38277 | Train: 1.0000, Val: 0.7800, Test: 0.7910 | Val Best: 0.7740, Test Val: 0.7850, Test Best: 0.7960 | Power: 1.0280[0m
+[0;30;43m [54] CLA: 0.03672, KD: 0.33318, EQ: 0.00000, Total: 0.36990 | Train: 1.0000, Val: 0.7900, Test: 0.8000 | Val Best: 0.7800, Test Val: 0.7910, Test Best: 0.7960 | Power: 1.0386[0m
+[0;30;43m [55] CLA: 0.02843, KD: 0.31970, EQ: 0.00000, Total: 0.34813 | Train: 1.0000, Val: 0.7960, Test: 0.8110 | Val Best: 0.7900, Test Val: 0.8000, Test Best: 0.8000 | Power: 1.0504[0m
+[0;30;43m [56] CLA: 0.02674, KD: 0.31324, EQ: 0.00000, Total: 0.33997 | Train: 1.0000, Val: 0.7920, Test: 0.8050 | Val Best: 0.7960, Test Val: 0.8110, Test Best: 0.8110 | Power: 1.0617[0m
+[0;30;43m [57] CLA: 0.02609, KD: 0.31375, EQ: 0.00000, Total: 0.33985 | Train: 1.0000, Val: 0.7900, Test: 0.7970 | Val Best: 0.7960, Test Val: 0.8110, Test Best: 0.8110 | Power: 1.0729[0m
+[0;30;43m [58] CLA: 0.02368, KD: 0.29994, EQ: 0.00000, Total: 0.32363 | Train: 1.0000, Val: 0.7860, Test: 0.7920 | Val Best: 0.7960, Test Val: 0.8110, Test Best: 0.8110 | Power: 1.0854[0m
+[0;30;43m [59] CLA: 0.02467, KD: 0.29455, EQ: 0.00000, Total: 0.31922 | Train: 1.0000, Val: 0.7940, Test: 0.8020 | Val Best: 0.7960, Test Val: 0.8110, Test Best: 0.8110 | Power: 1.0985[0m
+[0;30;43m [60] CLA: 0.02094, KD: 0.28623, EQ: 0.00000, Total: 0.30718 | Train: 1.0000, Val: 0.8020, Test: 0.8160 | Val Best: 0.7960, Test Val: 0.8110, Test Best: 0.8110 | Power: 1.1111[0m
+[0;30;43m [61] CLA: 0.02108, KD: 0.27778, EQ: 0.00000, Total: 0.29887 | Train: 1.0000, Val: 0.8100, Test: 0.8300 | Val Best: 0.8020, Test Val: 0.8160, Test Best: 0.8160 | Power: 1.1243[0m
+[0;30;43m [62] CLA: 0.02005, KD: 0.27205, EQ: 0.00000, Total: 0.29210 | Train: 1.0000, Val: 0.8060, Test: 0.8270 | Val Best: 0.8100, Test Val: 0.8300, Test Best: 0.8300 | Power: 1.1374[0m
+[0;30;43m [63] CLA: 0.02224, KD: 0.27302, EQ: 0.00000, Total: 0.29526 | Train: 1.0000, Val: 0.8080, Test: 0.8250 | Val Best: 0.8100, Test Val: 0.8300, Test Best: 0.8300 | Power: 1.1507[0m
+[0;30;43m [64] CLA: 0.02053, KD: 0.27086, EQ: 0.00000, Total: 0.29139 | Train: 1.0000, Val: 0.8040, Test: 0.8250 | Val Best: 0.8100, Test Val: 0.8300, Test Best: 0.8300 | Power: 1.1644[0m
+[0;30;43m [65] CLA: 0.02509, KD: 0.26896, EQ: 0.00000, Total: 0.29404 | Train: 1.0000, Val: 0.8040, Test: 0.8320 | Val Best: 0.8100, Test Val: 0.8300, Test Best: 0.8300 | Power: 1.1800[0m
+[0;30;43m [66] CLA: 0.02259, KD: 0.26237, EQ: 0.00000, Total: 0.28496 | Train: 1.0000, Val: 0.8080, Test: 0.8320 | Val Best: 0.8100, Test Val: 0.8300, Test Best: 0.8320 | Power: 1.1942[0m
+[0;30;43m [67] CLA: 0.02198, KD: 0.25647, EQ: 0.00000, Total: 0.27845 | Train: 1.0000, Val: 0.8080, Test: 0.8340 | Val Best: 0.8100, Test Val: 0.8300, Test Best: 0.8320 | Power: 1.2080[0m
+[0;30;43m [68] CLA: 0.02090, KD: 0.25244, EQ: 0.00000, Total: 0.27334 | Train: 1.0000, Val: 0.8060, Test: 0.8340 | Val Best: 0.8100, Test Val: 0.8300, Test Best: 0.8340 | Power: 1.2226[0m
+[0;30;43m [69] CLA: 0.02132, KD: 0.25746, EQ: 0.00000, Total: 0.27877 | Train: 1.0000, Val: 0.8120, Test: 0.8360 | Val Best: 0.8100, Test Val: 0.8300, Test Best: 0.8340 | Power: 1.2388[0m
+[0;30;43m [70] CLA: 0.02240, KD: 0.25089, EQ: 0.00000, Total: 0.27329 | Train: 1.0000, Val: 0.8160, Test: 0.8370 | Val Best: 0.8120, Test Val: 0.8360, Test Best: 0.8360 | Power: 1.2554[0m
+[0;30;43m [71] CLA: 0.02150, KD: 0.24923, EQ: 0.00000, Total: 0.27074 | Train: 1.0000, Val: 0.8160, Test: 0.8380 | Val Best: 0.8160, Test Val: 0.8370, Test Best: 0.8370 | Power: 1.2723[0m
+[0;30;43m [72] CLA: 0.02254, KD: 0.24341, EQ: 0.00000, Total: 0.26594 | Train: 1.0000, Val: 0.8200, Test: 0.8360 | Val Best: 0.8160, Test Val: 0.8380, Test Best: 0.8380 | Power: 1.2892[0m
+[0;30;43m [73] CLA: 0.02118, KD: 0.24603, EQ: 0.00000, Total: 0.26721 | Train: 1.0000, Val: 0.8120, Test: 0.8440 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8380 | Power: 1.3063[0m
+[0;30;43m [74] CLA: 0.02082, KD: 0.23509, EQ: 0.00000, Total: 0.25591 | Train: 1.0000, Val: 0.8160, Test: 0.8440 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8440 | Power: 1.3233[0m
+[0;30;43m [75] CLA: 0.02080, KD: 0.23991, EQ: 0.00000, Total: 0.26071 | Train: 1.0000, Val: 0.8140, Test: 0.8380 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8440 | Power: 1.3422[0m
+[0;30;43m [76] CLA: 0.01984, KD: 0.23837, EQ: 0.00000, Total: 0.25821 | Train: 1.0000, Val: 0.8160, Test: 0.8500 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8440 | Power: 1.3620[0m
+[0;30;43m [77] CLA: 0.01826, KD: 0.23802, EQ: 0.00000, Total: 0.25628 | Train: 1.0000, Val: 0.8060, Test: 0.8450 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8500 | Power: 1.3764[0m
+[0;30;43m [78] CLA: 0.01626, KD: 0.23409, EQ: 0.00000, Total: 0.25036 | Train: 1.0000, Val: 0.8100, Test: 0.8490 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8500 | Power: 1.3964[0m
+[0;30;43m [79] CLA: 0.02007, KD: 0.23674, EQ: 0.00000, Total: 0.25681 | Train: 1.0000, Val: 0.8120, Test: 0.8510 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8500 | Power: 1.4166[0m
+[0;30;43m [80] CLA: 0.01664, KD: 0.23483, EQ: 0.00000, Total: 0.25147 | Train: 1.0000, Val: 0.8080, Test: 0.8480 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8510 | Power: 1.4311[0m
+[0;30;43m [81] CLA: 0.01922, KD: 0.23068, EQ: 0.00000, Total: 0.24991 | Train: 1.0000, Val: 0.8200, Test: 0.8460 | Val Best: 0.8200, Test Val: 0.8360, Test Best: 0.8510 | Power: 1.4489[0m
+[0;30;43m [82] CLA: 0.01680, KD: 0.23155, EQ: 0.00000, Total: 0.24835 | Train: 1.0000, Val: 0.8160, Test: 0.8440 | Val Best: 0.8200, Test Val: 0.8460, Test Best: 0.8510 | Power: 1.4669[0m
+[0;30;43m [83] CLA: 0.01791, KD: 0.22397, EQ: 0.00000, Total: 0.24188 | Train: 1.0000, Val: 0.8100, Test: 0.8450 | Val Best: 0.8200, Test Val: 0.8460, Test Best: 0.8510 | Power: 1.4849[0m
+[0;30;43m [84] CLA: 0.01832, KD: 0.22628, EQ: 0.00000, Total: 0.24460 | Train: 1.0000, Val: 0.8060, Test: 0.8420 | Val Best: 0.8200, Test Val: 0.8460, Test Best: 0.8510 | Power: 1.5036[0m
+[0;30;43m [85] CLA: 0.01578, KD: 0.22577, EQ: 0.00000, Total: 0.24154 | Train: 1.0000, Val: 0.8200, Test: 0.8470 | Val Best: 0.8200, Test Val: 0.8460, Test Best: 0.8510 | Power: 1.5228[0m
+[0;30;43m [86] CLA: 0.01598, KD: 0.22219, EQ: 0.00000, Total: 0.23817 | Train: 1.0000, Val: 0.8180, Test: 0.8480 | Val Best: 0.8200, Test Val: 0.8470, Test Best: 0.8510 | Power: 1.5405[0m
+[0;30;43m [87] CLA: 0.02033, KD: 0.22020, EQ: 0.00000, Total: 0.24053 | Train: 1.0000, Val: 0.8160, Test: 0.8360 | Val Best: 0.8200, Test Val: 0.8470, Test Best: 0.8510 | Power: 1.5571[0m
+[0;30;43m [88] CLA: 0.02000, KD: 0.22165, EQ: 0.00000, Total: 0.24165 | Train: 1.0000, Val: 0.8200, Test: 0.8470 | Val Best: 0.8200, Test Val: 0.8470, Test Best: 0.8510 | Power: 1.5760[0m
+[0;30;43m [89] CLA: 0.01793, KD: 0.22307, EQ: 0.00000, Total: 0.24100 | Train: 1.0000, Val: 0.8260, Test: 0.8440 | Val Best: 0.8200, Test Val: 0.8470, Test Best: 0.8510 | Power: 1.5943[0m
+[0;30;43m [90] CLA: 0.02009, KD: 0.22234, EQ: 0.00000, Total: 0.24243 | Train: 1.0000, Val: 0.8240, Test: 0.8460 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.6129[0m
+[0;30;43m [91] CLA: 0.01853, KD: 0.22022, EQ: 0.00000, Total: 0.23875 | Train: 1.0000, Val: 0.8180, Test: 0.8380 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.6315[0m
+[0;30;43m [92] CLA: 0.01472, KD: 0.21856, EQ: 0.00000, Total: 0.23328 | Train: 1.0000, Val: 0.8200, Test: 0.8440 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.6492[0m
+[0;30;43m [93] CLA: 0.01457, KD: 0.21987, EQ: 0.00000, Total: 0.23445 | Train: 1.0000, Val: 0.8160, Test: 0.8510 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.6678[0m
+[0;30;43m [94] CLA: 0.01690, KD: 0.22347, EQ: 0.00000, Total: 0.24037 | Train: 1.0000, Val: 0.8160, Test: 0.8320 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.6833[0m
+[0;30;43m [95] CLA: 0.01699, KD: 0.21851, EQ: 0.00000, Total: 0.23550 | Train: 1.0000, Val: 0.8120, Test: 0.8430 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.7001[0m
+[0;30;43m [96] CLA: 0.01764, KD: 0.21570, EQ: 0.00000, Total: 0.23334 | Train: 1.0000, Val: 0.8140, Test: 0.8490 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.7165[0m
+[0;30;43m [97] CLA: 0.01534, KD: 0.21803, EQ: 0.00000, Total: 0.23337 | Train: 1.0000, Val: 0.8120, Test: 0.8420 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.7344[0m
+[0;30;43m [98] CLA: 0.01561, KD: 0.21788, EQ: 0.00000, Total: 0.23348 | Train: 1.0000, Val: 0.8040, Test: 0.8390 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.7543[0m
+[0;30;43m [99] CLA: 0.01543, KD: 0.21628, EQ: 0.00000, Total: 0.23171 | Train: 1.0000, Val: 0.8020, Test: 0.8440 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.7625[0m
+[0;30;43m [100] CLA: 0.01363, KD: 0.21540, EQ: 0.00000, Total: 0.22903 | Train: 1.0000, Val: 0.8160, Test: 0.8440 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.7800[0m
+[0;30;43m [101] CLA: 0.01826, KD: 0.21566, EQ: 0.00000, Total: 0.23392 | Train: 1.0000, Val: 0.8120, Test: 0.8430 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.8039[0m
+[0;30;43m [102] CLA: 0.01659, KD: 0.21502, EQ: 0.00000, Total: 0.23161 | Train: 1.0000, Val: 0.8060, Test: 0.8430 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.8112[0m
+[0;30;43m [103] CLA: 0.01836, KD: 0.21242, EQ: 0.00000, Total: 0.23079 | Train: 1.0000, Val: 0.8120, Test: 0.8400 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.8301[0m
+[0;30;43m [104] CLA: 0.01786, KD: 0.21261, EQ: 0.00000, Total: 0.23047 | Train: 1.0000, Val: 0.8100, Test: 0.8540 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8510 | Power: 1.8421[0m
+[0;30;43m [105] CLA: 0.01513, KD: 0.20895, EQ: 0.00000, Total: 0.22407 | Train: 1.0000, Val: 0.8180, Test: 0.8560 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8540 | Power: 1.8515[0m
+[0;30;43m [106] CLA: 0.01591, KD: 0.21372, EQ: 0.00000, Total: 0.22963 | Train: 1.0000, Val: 0.8140, Test: 0.8470 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.8571[0m
+[0;30;43m [107] CLA: 0.01358, KD: 0.20856, EQ: 0.00000, Total: 0.22214 | Train: 1.0000, Val: 0.8140, Test: 0.8420 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.8621[0m
+[0;30;43m [108] CLA: 0.01521, KD: 0.21538, EQ: 0.00000, Total: 0.23059 | Train: 1.0000, Val: 0.8180, Test: 0.8510 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.8692[0m
+[0;30;43m [109] CLA: 0.01483, KD: 0.22060, EQ: 0.00000, Total: 0.23543 | Train: 1.0000, Val: 0.8180, Test: 0.8410 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.8844[0m
+[0;30;43m [110] CLA: 0.01583, KD: 0.20864, EQ: 0.00000, Total: 0.22447 | Train: 1.0000, Val: 0.8180, Test: 0.8360 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.8907[0m
+[0;30;43m [111] CLA: 0.01597, KD: 0.20680, EQ: 0.00000, Total: 0.22276 | Train: 1.0000, Val: 0.8180, Test: 0.8520 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.8955[0m
+[0;30;43m [112] CLA: 0.01746, KD: 0.21438, EQ: 0.00000, Total: 0.23184 | Train: 1.0000, Val: 0.8240, Test: 0.8500 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.9122[0m
+[0;30;43m [113] CLA: 0.01501, KD: 0.20918, EQ: 0.00000, Total: 0.22419 | Train: 1.0000, Val: 0.8200, Test: 0.8430 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.9290[0m
+[0;30;43m [114] CLA: 0.01393, KD: 0.20632, EQ: 0.00000, Total: 0.22025 | Train: 1.0000, Val: 0.8120, Test: 0.8470 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.9347[0m
+[0;30;43m [115] CLA: 0.01538, KD: 0.20859, EQ: 0.00000, Total: 0.22397 | Train: 1.0000, Val: 0.8100, Test: 0.8490 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.9387[0m
+[0;30;43m [116] CLA: 0.01346, KD: 0.20656, EQ: 0.00000, Total: 0.22002 | Train: 1.0000, Val: 0.8140, Test: 0.8560 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.9553[0m
+[0;30;43m [117] CLA: 0.01397, KD: 0.20718, EQ: 0.00000, Total: 0.22114 | Train: 1.0000, Val: 0.8100, Test: 0.8460 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.9748[0m
+[0;30;43m [118] CLA: 0.01671, KD: 0.20653, EQ: 0.00000, Total: 0.22325 | Train: 1.0000, Val: 0.8020, Test: 0.8450 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 1.9954[0m
+[0;30;43m [119] CLA: 0.01599, KD: 0.20856, EQ: 0.00000, Total: 0.22455 | Train: 1.0000, Val: 0.8060, Test: 0.8510 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.0161[0m
+[0;30;43m [120] CLA: 0.01592, KD: 0.20342, EQ: 0.00000, Total: 0.21934 | Train: 1.0000, Val: 0.8080, Test: 0.8510 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.0349[0m
+[0;30;43m [121] CLA: 0.01638, KD: 0.20861, EQ: 0.00000, Total: 0.22499 | Train: 1.0000, Val: 0.8120, Test: 0.8470 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.0572[0m
+[0;30;43m [122] CLA: 0.01439, KD: 0.20415, EQ: 0.00000, Total: 0.21854 | Train: 1.0000, Val: 0.8160, Test: 0.8510 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.0751[0m
+[0;30;43m [123] CLA: 0.01305, KD: 0.20525, EQ: 0.00000, Total: 0.21831 | Train: 1.0000, Val: 0.8200, Test: 0.8540 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.0954[0m
+[0;30;43m [124] CLA: 0.01454, KD: 0.21072, EQ: 0.00000, Total: 0.22527 | Train: 1.0000, Val: 0.8140, Test: 0.8520 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.1137[0m
+[0;30;43m [125] CLA: 0.01398, KD: 0.20697, EQ: 0.00000, Total: 0.22095 | Train: 1.0000, Val: 0.8080, Test: 0.8490 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.1198[0m
+[0;30;43m [126] CLA: 0.01350, KD: 0.20785, EQ: 0.00000, Total: 0.22135 | Train: 1.0000, Val: 0.8120, Test: 0.8510 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.1267[0m
+[0;30;43m [127] CLA: 0.01738, KD: 0.21111, EQ: 0.00000, Total: 0.22849 | Train: 1.0000, Val: 0.8220, Test: 0.8500 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.1409[0m
+[0;30;43m [128] CLA: 0.01511, KD: 0.20560, EQ: 0.00000, Total: 0.22071 | Train: 1.0000, Val: 0.8200, Test: 0.8390 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.1550[0m
+[0;30;43m [129] CLA: 0.01690, KD: 0.20553, EQ: 0.00000, Total: 0.22243 | Train: 1.0000, Val: 0.8100, Test: 0.8400 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.1584[0m
+[0;30;43m [130] CLA: 0.01722, KD: 0.20509, EQ: 0.00000, Total: 0.22231 | Train: 1.0000, Val: 0.8200, Test: 0.8480 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.1645[0m
+[0;30;43m [131] CLA: 0.01837, KD: 0.20135, EQ: 0.00000, Total: 0.21973 | Train: 1.0000, Val: 0.8200, Test: 0.8500 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.1696[0m
+[0;30;43m [132] CLA: 0.01332, KD: 0.20368, EQ: 0.00000, Total: 0.21699 | Train: 1.0000, Val: 0.8220, Test: 0.8440 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.1765[0m
+[0;30;43m [133] CLA: 0.01597, KD: 0.20289, EQ: 0.00000, Total: 0.21886 | Train: 1.0000, Val: 0.8160, Test: 0.8370 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.1787[0m
+[0;30;43m [134] CLA: 0.01260, KD: 0.20433, EQ: 0.00000, Total: 0.21693 | Train: 1.0000, Val: 0.8180, Test: 0.8440 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.1828[0m
+[0;30;43m [135] CLA: 0.01255, KD: 0.20106, EQ: 0.00000, Total: 0.21361 | Train: 1.0000, Val: 0.8200, Test: 0.8520 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.1897[0m
+[0;30;43m [136] CLA: 0.01449, KD: 0.20779, EQ: 0.00000, Total: 0.22228 | Train: 1.0000, Val: 0.8080, Test: 0.8450 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.2063[0m
+[0;30;43m [137] CLA: 0.01253, KD: 0.20757, EQ: 0.00000, Total: 0.22010 | Train: 1.0000, Val: 0.8060, Test: 0.8420 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.2079[0m
+[0;30;43m [138] CLA: 0.01333, KD: 0.20491, EQ: 0.00000, Total: 0.21824 | Train: 1.0000, Val: 0.8040, Test: 0.8470 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.2129[0m
+[0;30;43m [139] CLA: 0.01366, KD: 0.20268, EQ: 0.00000, Total: 0.21634 | Train: 1.0000, Val: 0.8080, Test: 0.8460 | Val Best: 0.8260, Test Val: 0.8440, Test Best: 0.8560 | Power: 2.2327[0m
+Early stopping!
+
+Selected Student Checkpoint Transfer Metrics
+Equation 5 - Teacher Correct Agreement: Class 0=0.9126 | Class 1=0.9359 | Class 2=0.9754 | Class 3=0.9848 | Class 4=0.9695 | Class 5=0.9630 | Class 6=1.0000
+Equation 6 - Transfer Gap: 0.0874
+[2026-06-03 15:58:19] [32mIntermediate result: 0.843999981880188  (Index 2)[0m
+  NumNodes: 2708
+  NumEdges: 10556
+  NumFeats: 1433
+  NumClasses: 7
+  NumTrainingSamples: 140
+  NumValidationSamples: 500
+  NumTestSamples: 1000
+Done loading data from cached files.
+Loaded fixed teacher/KRD reliability cache: fixed_teacher_krd_9910126cba2c.pt
+Reset student RNG to seed 48 after fixed teacher setup.
+[0;30;43m [1] CLA: 0.58362, KD: 0.89963, EQ: 0.00000, Total: 1.48325 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.0000, Test Val: 0.0000, Test Best: 0.0000 | Power: 1.0000[0m
+[0;30;43m [2] CLA: 0.59187, KD: 0.88020, EQ: 0.07235, Total: 1.54442 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [3] CLA: 0.58456, KD: 0.89822, EQ: 0.00000, Total: 1.48278 | Train: 0.1429, Val: 0.3040, Test: 0.2980 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [4] CLA: 0.58405, KD: 0.90064, EQ: 0.00000, Total: 1.48469 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [5] CLA: 0.58304, KD: 0.89710, EQ: 0.00000, Total: 1.48014 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [6] CLA: 0.58309, KD: 0.89158, EQ: 0.00000, Total: 1.47467 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [7] CLA: 0.58286, KD: 0.88206, EQ: 0.00001, Total: 1.46493 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [8] CLA: 0.58236, KD: 0.86900, EQ: 0.03674, Total: 1.48809 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [9] CLA: 0.57703, KD: 0.87810, EQ: 0.00232, Total: 1.45745 | Train: 0.1571, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [10] CLA: 0.57521, KD: 0.88196, EQ: 0.00038, Total: 1.45755 | Train: 0.2071, Val: 0.3160, Test: 0.3240 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [11] CLA: 0.57071, KD: 0.87413, EQ: 0.00000, Total: 1.44484 | Train: 0.1857, Val: 0.3140, Test: 0.3230 | Val Best: 0.3160, Test Val: 0.3240, Test Best: 0.3240 | Power: 1.0000[0m
+[0;30;43m [12] CLA: 0.56597, KD: 0.86052, EQ: 0.00000, Total: 1.42649 | Train: 0.1643, Val: 0.3140, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3240, Test Best: 0.3240 | Power: 1.0000[0m
+[0;30;43m [13] CLA: 0.55994, KD: 0.84611, EQ: 0.00309, Total: 1.40915 | Train: 0.2000, Val: 0.3180, Test: 0.3240 | Val Best: 0.3160, Test Val: 0.3240, Test Best: 0.3240 | Power: 1.0000[0m
+[0;30;43m [14] CLA: 0.54401, KD: 0.82351, EQ: 0.00392, Total: 1.37145 | Train: 0.3500, Val: 0.3720, Test: 0.3560 | Val Best: 0.3180, Test Val: 0.3240, Test Best: 0.3240 | Power: 1.0000[0m
+[0;30;43m [15] CLA: 0.52114, KD: 0.79165, EQ: 0.00797, Total: 1.32076 | Train: 0.5071, Val: 0.4300, Test: 0.4110 | Val Best: 0.3720, Test Val: 0.3560, Test Best: 0.3560 | Power: 1.0000[0m
+[0;30;43m [16] CLA: 0.49898, KD: 0.76089, EQ: 0.01125, Total: 1.27112 | Train: 0.5857, Val: 0.4520, Test: 0.4420 | Val Best: 0.4300, Test Val: 0.4110, Test Best: 0.4110 | Power: 1.0000[0m
+[0;30;43m [17] CLA: 0.47549, KD: 0.73315, EQ: 0.00985, Total: 1.21849 | Train: 0.6643, Val: 0.4800, Test: 0.5020 | Val Best: 0.4520, Test Val: 0.4420, Test Best: 0.4420 | Power: 1.0000[0m
+[0;30;43m [18] CLA: 0.44728, KD: 0.69741, EQ: 0.00018, Total: 1.14486 | Train: 0.7286, Val: 0.5320, Test: 0.5380 | Val Best: 0.4800, Test Val: 0.5020, Test Best: 0.5020 | Power: 1.0000[0m
+[0;30;43m [19] CLA: 0.40494, KD: 0.64732, EQ: 0.01948, Total: 1.07174 | Train: 0.7571, Val: 0.6020, Test: 0.6080 | Val Best: 0.5320, Test Val: 0.5380, Test Best: 0.5380 | Power: 1.0000[0m
+[0;30;43m [20] CLA: 0.37326, KD: 0.60810, EQ: 0.01561, Total: 0.99698 | Train: 0.8214, Val: 0.5760, Test: 0.6130 | Val Best: 0.6020, Test Val: 0.6080, Test Best: 0.6080 | Power: 1.0000[0m
+[0;30;43m [21] CLA: 0.33865, KD: 0.58187, EQ: 0.03323, Total: 0.95376 | Train: 0.8857, Val: 0.5960, Test: 0.6150 | Val Best: 0.6020, Test Val: 0.6080, Test Best: 0.6130 | Power: 1.0000[0m
+[0;30;43m [22] CLA: 0.30813, KD: 0.55210, EQ: 0.01696, Total: 0.87719 | Train: 0.7500, Val: 0.5580, Test: 0.5560 | Val Best: 0.6020, Test Val: 0.6080, Test Best: 0.6150 | Power: 1.0000[0m
+[0;30;43m [23] CLA: 0.30585, KD: 0.56853, EQ: 0.12261, Total: 0.99699 | Train: 0.9071, Val: 0.5640, Test: 0.6020 | Val Best: 0.6020, Test Val: 0.6080, Test Best: 0.6150 | Power: 1.0000[0m
+[0;30;43m [24] CLA: 0.29343, KD: 0.52910, EQ: 0.00880, Total: 0.83133 | Train: 0.7857, Val: 0.5040, Test: 0.5480 | Val Best: 0.6020, Test Val: 0.6080, Test Best: 0.6150 | Power: 1.0000[0m
+[0;30;43m [25] CLA: 0.30251, KD: 0.55980, EQ: 0.03967, Total: 0.90198 | Train: 0.8071, Val: 0.6100, Test: 0.6280 | Val Best: 0.6020, Test Val: 0.6080, Test Best: 0.6150 | Power: 1.0000[0m
+[0;30;43m [26] CLA: 0.25484, KD: 0.47985, EQ: 0.12596, Total: 0.86065 | Train: 0.8500, Val: 0.6280, Test: 0.6520 | Val Best: 0.6100, Test Val: 0.6280, Test Best: 0.6280 | Power: 1.0000[0m
+[0;30;43m [27] CLA: 0.24317, KD: 0.46515, EQ: 0.05030, Total: 0.75862 | Train: 0.9357, Val: 0.6980, Test: 0.6970 | Val Best: 0.6280, Test Val: 0.6520, Test Best: 0.6520 | Power: 1.0000[0m
+[0;30;43m [28] CLA: 0.23965, KD: 0.45260, EQ: 0.02118, Total: 0.71343 | Train: 0.9214, Val: 0.6960, Test: 0.6970 | Val Best: 0.6980, Test Val: 0.6970, Test Best: 0.6970 | Power: 1.0000[0m
+[0;30;43m [29] CLA: 0.22505, KD: 0.44163, EQ: 0.10778, Total: 0.77446 | Train: 0.9214, Val: 0.6520, Test: 0.6820 | Val Best: 0.6980, Test Val: 0.6970, Test Best: 0.6970 | Power: 1.0000[0m
+[0;30;43m [30] CLA: 0.23601, KD: 0.43446, EQ: 0.00091, Total: 0.67138 | Train: 0.9286, Val: 0.6360, Test: 0.6790 | Val Best: 0.6980, Test Val: 0.6970, Test Best: 0.6970 | Power: 1.0000[0m
+[0;30;43m [31] CLA: 0.22206, KD: 0.43145, EQ: 0.00904, Total: 0.66255 | Train: 0.9214, Val: 0.6260, Test: 0.6760 | Val Best: 0.6980, Test Val: 0.6970, Test Best: 0.6970 | Power: 1.0000[0m
+[0;30;43m [32] CLA: 0.21282, KD: 0.42363, EQ: 0.00593, Total: 0.64238 | Train: 0.9500, Val: 0.6700, Test: 0.7020 | Val Best: 0.6980, Test Val: 0.6970, Test Best: 0.6970 | Power: 1.0000[0m
+[0;30;43m [33] CLA: 0.20084, KD: 0.41206, EQ: 0.00644, Total: 0.61934 | Train: 0.9571, Val: 0.7120, Test: 0.7200 | Val Best: 0.6980, Test Val: 0.6970, Test Best: 0.7020 | Power: 1.0000[0m
+[0;30;43m [34] CLA: 0.18206, KD: 0.39413, EQ: 0.00400, Total: 0.58019 | Train: 0.9714, Val: 0.7360, Test: 0.7280 | Val Best: 0.7120, Test Val: 0.7200, Test Best: 0.7200 | Power: 1.0000[0m
+[0;30;43m [35] CLA: 0.15039, KD: 0.38246, EQ: 0.00494, Total: 0.53778 | Train: 0.9714, Val: 0.7180, Test: 0.7450 | Val Best: 0.7360, Test Val: 0.7280, Test Best: 0.7280 | Power: 1.0000[0m
+[0;30;43m [36] CLA: 0.13935, KD: 0.36838, EQ: 0.00015, Total: 0.50787 | Train: 0.9786, Val: 0.7280, Test: 0.7450 | Val Best: 0.7360, Test Val: 0.7280, Test Best: 0.7450 | Power: 1.0000[0m
+[0;30;43m [37] CLA: 0.12242, KD: 0.36854, EQ: 0.00071, Total: 0.49168 | Train: 0.9857, Val: 0.7340, Test: 0.7480 | Val Best: 0.7360, Test Val: 0.7280, Test Best: 0.7450 | Power: 1.0000[0m
+[0;30;43m [38] CLA: 0.10042, KD: 0.35289, EQ: 0.00070, Total: 0.45401 | Train: 0.9857, Val: 0.7300, Test: 0.7450 | Val Best: 0.7360, Test Val: 0.7280, Test Best: 0.7480 | Power: 1.0000[0m
+[0;30;43m [39] CLA: 0.08625, KD: 0.34068, EQ: 0.00000, Total: 0.42692 | Train: 0.9929, Val: 0.7320, Test: 0.7470 | Val Best: 0.7360, Test Val: 0.7280, Test Best: 0.7480 | Power: 1.0000[0m
+[0;30;43m [40] CLA: 0.07866, KD: 0.34312, EQ: 0.00007, Total: 0.42186 | Train: 1.0000, Val: 0.7420, Test: 0.7550 | Val Best: 0.7360, Test Val: 0.7280, Test Best: 0.7480 | Power: 1.0000[0m
+[0;30;43m [41] CLA: 0.07138, KD: 0.33244, EQ: 0.00117, Total: 0.40500 | Train: 1.0000, Val: 0.7400, Test: 0.7630 | Val Best: 0.7420, Test Val: 0.7550, Test Best: 0.7550 | Power: 1.0000[0m
+[0;30;43m [42] CLA: 0.06065, KD: 0.32077, EQ: 0.00020, Total: 0.38162 | Train: 1.0000, Val: 0.7300, Test: 0.7620 | Val Best: 0.7420, Test Val: 0.7550, Test Best: 0.7630 | Power: 1.0000[0m
+[0;30;43m [43] CLA: 0.05385, KD: 0.30700, EQ: 0.00000, Total: 0.36085 | Train: 1.0000, Val: 0.7240, Test: 0.7580 | Val Best: 0.7420, Test Val: 0.7550, Test Best: 0.7630 | Power: 1.0000[0m
+[0;30;43m [44] CLA: 0.04659, KD: 0.30554, EQ: 0.00000, Total: 0.35213 | Train: 1.0000, Val: 0.7400, Test: 0.7670 | Val Best: 0.7420, Test Val: 0.7550, Test Best: 0.7630 | Power: 1.0000[0m
+[0;30;43m [45] CLA: 0.05307, KD: 0.28407, EQ: 0.00000, Total: 0.33715 | Train: 1.0000, Val: 0.7600, Test: 0.7760 | Val Best: 0.7420, Test Val: 0.7550, Test Best: 0.7670 | Power: 1.0000[0m
+[0;30;43m [46] CLA: 0.04593, KD: 0.27848, EQ: 0.00000, Total: 0.32442 | Train: 1.0000, Val: 0.7720, Test: 0.7820 | Val Best: 0.7600, Test Val: 0.7760, Test Best: 0.7760 | Power: 1.0000[0m
+[0;30;43m [47] CLA: 0.04048, KD: 0.27265, EQ: 0.00000, Total: 0.31314 | Train: 1.0000, Val: 0.7700, Test: 0.7880 | Val Best: 0.7720, Test Val: 0.7820, Test Best: 0.7820 | Power: 1.0000[0m
+[0;30;43m [48] CLA: 0.04128, KD: 0.26535, EQ: 0.00000, Total: 0.30663 | Train: 1.0000, Val: 0.7640, Test: 0.7810 | Val Best: 0.7720, Test Val: 0.7820, Test Best: 0.7880 | Power: 1.0000[0m
+[0;30;43m [49] CLA: 0.04321, KD: 0.25632, EQ: 0.00000, Total: 0.29953 | Train: 1.0000, Val: 0.7580, Test: 0.7780 | Val Best: 0.7720, Test Val: 0.7820, Test Best: 0.7880 | Power: 1.0000[0m
+[0;30;43m [50] CLA: 0.03776, KD: 0.23272, EQ: 0.00000, Total: 0.27048 | Train: 1.0000, Val: 0.7660, Test: 0.7810 | Val Best: 0.7720, Test Val: 0.7820, Test Best: 0.7880 | Power: 1.0249[0m
+[0;30;43m [51] CLA: 0.03570, KD: 0.22460, EQ: 0.00000, Total: 0.26029 | Train: 1.0000, Val: 0.7640, Test: 0.7890 | Val Best: 0.7720, Test Val: 0.7820, Test Best: 0.7880 | Power: 1.0481[0m
+[0;30;43m [52] CLA: 0.03592, KD: 0.22530, EQ: 0.00050, Total: 0.26171 | Train: 1.0000, Val: 0.7640, Test: 0.7890 | Val Best: 0.7720, Test Val: 0.7820, Test Best: 0.7890 | Power: 1.0689[0m
+[0;30;43m [53] CLA: 0.03604, KD: 0.21651, EQ: 0.00006, Total: 0.25261 | Train: 1.0000, Val: 0.7780, Test: 0.7970 | Val Best: 0.7720, Test Val: 0.7820, Test Best: 0.7890 | Power: 1.0922[0m
+[0;30;43m [54] CLA: 0.02709, KD: 0.21204, EQ: 0.00000, Total: 0.23914 | Train: 1.0000, Val: 0.7820, Test: 0.7960 | Val Best: 0.7780, Test Val: 0.7970, Test Best: 0.7970 | Power: 1.1166[0m
+[0;30;43m [55] CLA: 0.02648, KD: 0.21173, EQ: 0.00000, Total: 0.23821 | Train: 1.0000, Val: 0.7760, Test: 0.7890 | Val Best: 0.7820, Test Val: 0.7960, Test Best: 0.7970 | Power: 1.1286[0m
+[0;30;43m [56] CLA: 0.03011, KD: 0.21235, EQ: 0.00000, Total: 0.24245 | Train: 1.0000, Val: 0.7840, Test: 0.7990 | Val Best: 0.7820, Test Val: 0.7960, Test Best: 0.7970 | Power: 1.1395[0m
+[0;30;43m [57] CLA: 0.02889, KD: 0.20408, EQ: 0.00000, Total: 0.23297 | Train: 1.0000, Val: 0.7920, Test: 0.7970 | Val Best: 0.7840, Test Val: 0.7990, Test Best: 0.7990 | Power: 1.1514[0m
+[0;30;43m [58] CLA: 0.02736, KD: 0.20689, EQ: 0.00000, Total: 0.23425 | Train: 1.0000, Val: 0.7900, Test: 0.8010 | Val Best: 0.7920, Test Val: 0.7970, Test Best: 0.7990 | Power: 1.1731[0m
+[0;30;43m [59] CLA: 0.02669, KD: 0.19204, EQ: 0.00000, Total: 0.21873 | Train: 1.0000, Val: 0.7860, Test: 0.8030 | Val Best: 0.7920, Test Val: 0.7970, Test Best: 0.8010 | Power: 1.1962[0m
+[0;30;43m [60] CLA: 0.02841, KD: 0.19464, EQ: 0.00000, Total: 0.22305 | Train: 1.0000, Val: 0.7860, Test: 0.8050 | Val Best: 0.7920, Test Val: 0.7970, Test Best: 0.8030 | Power: 1.2079[0m
+[0;30;43m [61] CLA: 0.02907, KD: 0.19401, EQ: 0.00000, Total: 0.22308 | Train: 1.0000, Val: 0.7880, Test: 0.7970 | Val Best: 0.7920, Test Val: 0.7970, Test Best: 0.8050 | Power: 1.2205[0m
+[0;30;43m [62] CLA: 0.03131, KD: 0.18749, EQ: 0.00000, Total: 0.21881 | Train: 1.0000, Val: 0.7920, Test: 0.8050 | Val Best: 0.7920, Test Val: 0.7970, Test Best: 0.8050 | Power: 1.2318[0m
+[0;30;43m [63] CLA: 0.03399, KD: 0.19116, EQ: 0.00000, Total: 0.22514 | Train: 1.0000, Val: 0.7960, Test: 0.8090 | Val Best: 0.7920, Test Val: 0.8050, Test Best: 0.8050 | Power: 1.2424[0m
+[0;30;43m [64] CLA: 0.02538, KD: 0.18797, EQ: 0.00000, Total: 0.21334 | Train: 1.0000, Val: 0.7900, Test: 0.8050 | Val Best: 0.7960, Test Val: 0.8090, Test Best: 0.8090 | Power: 1.2538[0m
+[0;30;43m [65] CLA: 0.02773, KD: 0.18423, EQ: 0.00000, Total: 0.21196 | Train: 1.0000, Val: 0.7880, Test: 0.8050 | Val Best: 0.7960, Test Val: 0.8090, Test Best: 0.8090 | Power: 1.2668[0m
+[0;30;43m [66] CLA: 0.02852, KD: 0.18379, EQ: 0.00000, Total: 0.21231 | Train: 1.0000, Val: 0.7920, Test: 0.8110 | Val Best: 0.7960, Test Val: 0.8090, Test Best: 0.8090 | Power: 1.2811[0m
+[0;30;43m [67] CLA: 0.02553, KD: 0.18323, EQ: 0.00000, Total: 0.20876 | Train: 1.0000, Val: 0.7960, Test: 0.8110 | Val Best: 0.7960, Test Val: 0.8090, Test Best: 0.8110 | Power: 1.2931[0m
+[0;30;43m [68] CLA: 0.02625, KD: 0.18057, EQ: 0.00000, Total: 0.20682 | Train: 1.0000, Val: 0.7920, Test: 0.8080 | Val Best: 0.7960, Test Val: 0.8110, Test Best: 0.8110 | Power: 1.3047[0m
+[0;30;43m [69] CLA: 0.02631, KD: 0.18126, EQ: 0.00000, Total: 0.20757 | Train: 1.0000, Val: 0.8020, Test: 0.8050 | Val Best: 0.7960, Test Val: 0.8110, Test Best: 0.8110 | Power: 1.3186[0m
+[0;30;43m [70] CLA: 0.02962, KD: 0.17839, EQ: 0.00000, Total: 0.20801 | Train: 1.0000, Val: 0.8000, Test: 0.8090 | Val Best: 0.8020, Test Val: 0.8050, Test Best: 0.8110 | Power: 1.3327[0m
+[0;30;43m [71] CLA: 0.02700, KD: 0.17502, EQ: 0.00000, Total: 0.20202 | Train: 1.0000, Val: 0.8000, Test: 0.8070 | Val Best: 0.8020, Test Val: 0.8050, Test Best: 0.8110 | Power: 1.3459[0m
+[0;30;43m [72] CLA: 0.02562, KD: 0.17646, EQ: 0.00000, Total: 0.20207 | Train: 1.0000, Val: 0.8000, Test: 0.8170 | Val Best: 0.8020, Test Val: 0.8050, Test Best: 0.8110 | Power: 1.3591[0m
+[0;30;43m [73] CLA: 0.02494, KD: 0.17144, EQ: 0.00000, Total: 0.19638 | Train: 1.0000, Val: 0.8040, Test: 0.8190 | Val Best: 0.8020, Test Val: 0.8050, Test Best: 0.8170 | Power: 1.3728[0m
+[0;30;43m [74] CLA: 0.02516, KD: 0.17416, EQ: 0.00000, Total: 0.19932 | Train: 1.0000, Val: 0.8000, Test: 0.8110 | Val Best: 0.8040, Test Val: 0.8190, Test Best: 0.8190 | Power: 1.3867[0m
+[0;30;43m [75] CLA: 0.02339, KD: 0.17217, EQ: 0.00000, Total: 0.19556 | Train: 1.0000, Val: 0.8000, Test: 0.8160 | Val Best: 0.8040, Test Val: 0.8190, Test Best: 0.8190 | Power: 1.4003[0m
+[0;30;43m [76] CLA: 0.02662, KD: 0.17285, EQ: 0.00000, Total: 0.19947 | Train: 1.0000, Val: 0.8000, Test: 0.8200 | Val Best: 0.8040, Test Val: 0.8190, Test Best: 0.8190 | Power: 1.4142[0m
+[0;30;43m [77] CLA: 0.02778, KD: 0.17085, EQ: 0.00000, Total: 0.19863 | Train: 1.0000, Val: 0.8020, Test: 0.8210 | Val Best: 0.8040, Test Val: 0.8190, Test Best: 0.8200 | Power: 1.4272[0m
+[0;30;43m [78] CLA: 0.02431, KD: 0.16788, EQ: 0.00000, Total: 0.19219 | Train: 1.0000, Val: 0.8080, Test: 0.8190 | Val Best: 0.8040, Test Val: 0.8190, Test Best: 0.8210 | Power: 1.4402[0m
+[0;30;43m [79] CLA: 0.02527, KD: 0.16972, EQ: 0.00000, Total: 0.19499 | Train: 1.0000, Val: 0.7920, Test: 0.8180 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8210 | Power: 1.4537[0m
+[0;30;43m [80] CLA: 0.02215, KD: 0.17065, EQ: 0.00000, Total: 0.19280 | Train: 1.0000, Val: 0.8000, Test: 0.8090 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8210 | Power: 1.4679[0m
+[0;30;43m [81] CLA: 0.02263, KD: 0.16515, EQ: 0.00000, Total: 0.18778 | Train: 1.0000, Val: 0.8040, Test: 0.8190 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8210 | Power: 1.4805[0m
+[0;30;43m [82] CLA: 0.02331, KD: 0.16131, EQ: 0.00000, Total: 0.18461 | Train: 1.0000, Val: 0.8020, Test: 0.8260 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8210 | Power: 1.4933[0m
+[0;30;43m [83] CLA: 0.02007, KD: 0.16887, EQ: 0.00000, Total: 0.18895 | Train: 1.0000, Val: 0.8020, Test: 0.8210 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8260 | Power: 1.5078[0m
+[0;30;43m [84] CLA: 0.02159, KD: 0.16576, EQ: 0.00000, Total: 0.18735 | Train: 1.0000, Val: 0.8000, Test: 0.8210 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8260 | Power: 1.5222[0m
+[0;30;43m [85] CLA: 0.02374, KD: 0.16307, EQ: 0.00000, Total: 0.18680 | Train: 1.0000, Val: 0.7980, Test: 0.8260 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8260 | Power: 1.5358[0m
+[0;30;43m [86] CLA: 0.02069, KD: 0.16485, EQ: 0.00000, Total: 0.18554 | Train: 1.0000, Val: 0.8040, Test: 0.8200 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8260 | Power: 1.5495[0m
+[0;30;43m [87] CLA: 0.02248, KD: 0.16282, EQ: 0.00000, Total: 0.18530 | Train: 1.0000, Val: 0.8020, Test: 0.8170 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8260 | Power: 1.5702[0m
+[0;30;43m [88] CLA: 0.02053, KD: 0.16539, EQ: 0.00000, Total: 0.18592 | Train: 1.0000, Val: 0.8040, Test: 0.8280 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8260 | Power: 1.5892[0m
+[0;30;43m [89] CLA: 0.02002, KD: 0.16248, EQ: 0.00000, Total: 0.18250 | Train: 1.0000, Val: 0.7960, Test: 0.8090 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8280 | Power: 1.6070[0m
+[0;30;43m [90] CLA: 0.02056, KD: 0.16098, EQ: 0.00000, Total: 0.18154 | Train: 1.0000, Val: 0.8000, Test: 0.8140 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8280 | Power: 1.6251[0m
+[0;30;43m [91] CLA: 0.02337, KD: 0.16047, EQ: 0.00000, Total: 0.18384 | Train: 1.0000, Val: 0.8080, Test: 0.8350 | Val Best: 0.8080, Test Val: 0.8190, Test Best: 0.8280 | Power: 1.6454[0m
+[0;30;43m [92] CLA: 0.02288, KD: 0.16249, EQ: 0.00000, Total: 0.18537 | Train: 1.0000, Val: 0.8000, Test: 0.8070 | Val Best: 0.8080, Test Val: 0.8350, Test Best: 0.8350 | Power: 1.6565[0m
+[0;30;43m [93] CLA: 0.02418, KD: 0.16041, EQ: 0.00000, Total: 0.18459 | Train: 1.0000, Val: 0.8000, Test: 0.8110 | Val Best: 0.8080, Test Val: 0.8350, Test Best: 0.8350 | Power: 1.6741[0m
+[0;30;43m [94] CLA: 0.02275, KD: 0.16090, EQ: 0.00000, Total: 0.18364 | Train: 1.0000, Val: 0.8000, Test: 0.8290 | Val Best: 0.8080, Test Val: 0.8350, Test Best: 0.8350 | Power: 1.6863[0m
+[0;30;43m [95] CLA: 0.02061, KD: 0.16074, EQ: 0.00000, Total: 0.18135 | Train: 1.0000, Val: 0.7980, Test: 0.8140 | Val Best: 0.8080, Test Val: 0.8350, Test Best: 0.8350 | Power: 1.6987[0m
+[0;30;43m [96] CLA: 0.02027, KD: 0.15950, EQ: 0.00000, Total: 0.17977 | Train: 1.0000, Val: 0.8000, Test: 0.8200 | Val Best: 0.8080, Test Val: 0.8350, Test Best: 0.8350 | Power: 1.7158[0m
+[0;30;43m [97] CLA: 0.01929, KD: 0.15987, EQ: 0.00000, Total: 0.17917 | Train: 1.0000, Val: 0.7980, Test: 0.8240 | Val Best: 0.8080, Test Val: 0.8350, Test Best: 0.8350 | Power: 1.7283[0m
+[0;30;43m [98] CLA: 0.02027, KD: 0.15919, EQ: 0.00000, Total: 0.17946 | Train: 1.0000, Val: 0.8020, Test: 0.8300 | Val Best: 0.8080, Test Val: 0.8350, Test Best: 0.8350 | Power: 1.7419[0m
+[0;30;43m [99] CLA: 0.01966, KD: 0.15861, EQ: 0.00000, Total: 0.17827 | Train: 1.0000, Val: 0.8060, Test: 0.8310 | Val Best: 0.8080, Test Val: 0.8350, Test Best: 0.8350 | Power: 1.7534[0m
+[0;30;43m [100] CLA: 0.02165, KD: 0.15697, EQ: 0.00000, Total: 0.17862 | Train: 1.0000, Val: 0.7960, Test: 0.8210 | Val Best: 0.8080, Test Val: 0.8350, Test Best: 0.8350 | Power: 1.7649[0m
+[0;30;43m [101] CLA: 0.02165, KD: 0.15669, EQ: 0.00000, Total: 0.17834 | Train: 1.0000, Val: 0.8000, Test: 0.8290 | Val Best: 0.8080, Test Val: 0.8350, Test Best: 0.8350 | Power: 1.7780[0m
+[0;30;43m [102] CLA: 0.02238, KD: 0.15743, EQ: 0.00000, Total: 0.17981 | Train: 1.0000, Val: 0.8100, Test: 0.8400 | Val Best: 0.8080, Test Val: 0.8350, Test Best: 0.8350 | Power: 1.7913[0m
+[0;30;43m [103] CLA: 0.02009, KD: 0.16289, EQ: 0.00000, Total: 0.18298 | Train: 1.0000, Val: 0.8020, Test: 0.8220 | Val Best: 0.8100, Test Val: 0.8400, Test Best: 0.8400 | Power: 1.8026[0m
+[0;30;43m [104] CLA: 0.02016, KD: 0.15945, EQ: 0.00000, Total: 0.17961 | Train: 1.0000, Val: 0.8040, Test: 0.8240 | Val Best: 0.8100, Test Val: 0.8400, Test Best: 0.8400 | Power: 1.8154[0m
+[0;30;43m [105] CLA: 0.01844, KD: 0.16222, EQ: 0.00000, Total: 0.18066 | Train: 1.0000, Val: 0.7940, Test: 0.8290 | Val Best: 0.8100, Test Val: 0.8400, Test Best: 0.8400 | Power: 1.8278[0m
+[0;30;43m [106] CLA: 0.01983, KD: 0.15403, EQ: 0.00000, Total: 0.17386 | Train: 1.0000, Val: 0.8020, Test: 0.8320 | Val Best: 0.8100, Test Val: 0.8400, Test Best: 0.8400 | Power: 1.8401[0m
+[0;30;43m [107] CLA: 0.02296, KD: 0.15744, EQ: 0.00000, Total: 0.18040 | Train: 1.0000, Val: 0.8120, Test: 0.8200 | Val Best: 0.8100, Test Val: 0.8400, Test Best: 0.8400 | Power: 1.8527[0m
+[0;30;43m [108] CLA: 0.01925, KD: 0.15662, EQ: 0.00000, Total: 0.17587 | Train: 1.0000, Val: 0.8040, Test: 0.8260 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 1.8717[0m
+[0;30;43m [109] CLA: 0.02498, KD: 0.15557, EQ: 0.00000, Total: 0.18055 | Train: 1.0000, Val: 0.8060, Test: 0.8340 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 1.8833[0m
+[0;30;43m [110] CLA: 0.02435, KD: 0.15561, EQ: 0.00000, Total: 0.17996 | Train: 1.0000, Val: 0.8040, Test: 0.8110 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 1.8950[0m
+[0;30;43m [111] CLA: 0.02213, KD: 0.15840, EQ: 0.00000, Total: 0.18052 | Train: 1.0000, Val: 0.7940, Test: 0.8270 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 1.9132[0m
+[0;30;43m [112] CLA: 0.02225, KD: 0.15567, EQ: 0.00000, Total: 0.17791 | Train: 1.0000, Val: 0.7920, Test: 0.8260 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 1.9375[0m
+[0;30;43m [113] CLA: 0.01982, KD: 0.15404, EQ: 0.00000, Total: 0.17386 | Train: 1.0000, Val: 0.8020, Test: 0.8140 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 1.9502[0m
+[0;30;43m [114] CLA: 0.02109, KD: 0.15819, EQ: 0.00000, Total: 0.17929 | Train: 1.0000, Val: 0.7980, Test: 0.8290 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 1.9677[0m
+[0;30;43m [115] CLA: 0.02036, KD: 0.16033, EQ: 0.00000, Total: 0.18069 | Train: 1.0000, Val: 0.7940, Test: 0.8200 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 1.9884[0m
+[0;30;43m [116] CLA: 0.01945, KD: 0.15480, EQ: 0.00000, Total: 0.17425 | Train: 1.0000, Val: 0.7960, Test: 0.8050 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 2.0012[0m
+[0;30;43m [117] CLA: 0.02072, KD: 0.15697, EQ: 0.00000, Total: 0.17769 | Train: 1.0000, Val: 0.8060, Test: 0.8230 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 2.0191[0m
+[0;30;43m [118] CLA: 0.02081, KD: 0.15721, EQ: 0.00000, Total: 0.17802 | Train: 1.0000, Val: 0.7980, Test: 0.8270 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 2.0313[0m
+[0;30;43m [119] CLA: 0.01845, KD: 0.15322, EQ: 0.00000, Total: 0.17166 | Train: 1.0000, Val: 0.7960, Test: 0.8180 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 2.0545[0m
+[0;30;43m [120] CLA: 0.02067, KD: 0.15408, EQ: 0.00000, Total: 0.17474 | Train: 1.0000, Val: 0.8160, Test: 0.8240 | Val Best: 0.8120, Test Val: 0.8200, Test Best: 0.8400 | Power: 2.0725[0m
+[0;30;43m [121] CLA: 0.02083, KD: 0.15437, EQ: 0.00000, Total: 0.17520 | Train: 1.0000, Val: 0.8100, Test: 0.8120 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.0814[0m
+[0;30;43m [122] CLA: 0.02397, KD: 0.15473, EQ: 0.00000, Total: 0.17870 | Train: 1.0000, Val: 0.7920, Test: 0.8160 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.0922[0m
+[0;30;43m [123] CLA: 0.02136, KD: 0.15385, EQ: 0.00000, Total: 0.17520 | Train: 1.0000, Val: 0.8000, Test: 0.8320 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.1136[0m
+[0;30;43m [124] CLA: 0.02067, KD: 0.15352, EQ: 0.00000, Total: 0.17419 | Train: 1.0000, Val: 0.8040, Test: 0.8230 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.1334[0m
+[0;30;43m [125] CLA: 0.02041, KD: 0.15280, EQ: 0.00000, Total: 0.17321 | Train: 1.0000, Val: 0.8100, Test: 0.8220 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.1436[0m
+[0;30;43m [126] CLA: 0.01908, KD: 0.15699, EQ: 0.00000, Total: 0.17607 | Train: 1.0000, Val: 0.8020, Test: 0.8280 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.1555[0m
+[0;30;43m [127] CLA: 0.01932, KD: 0.15424, EQ: 0.00000, Total: 0.17356 | Train: 1.0000, Val: 0.8100, Test: 0.8260 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.1781[0m
+[0;30;43m [128] CLA: 0.01785, KD: 0.15397, EQ: 0.00000, Total: 0.17183 | Train: 1.0000, Val: 0.8040, Test: 0.8220 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.1989[0m
+[0;30;43m [129] CLA: 0.01948, KD: 0.15436, EQ: 0.00000, Total: 0.17385 | Train: 1.0000, Val: 0.7980, Test: 0.8230 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.2111[0m
+[0;30;43m [130] CLA: 0.01952, KD: 0.15838, EQ: 0.00000, Total: 0.17790 | Train: 1.0000, Val: 0.8000, Test: 0.8250 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.2342[0m
+[0;30;43m [131] CLA: 0.01897, KD: 0.15492, EQ: 0.00000, Total: 0.17390 | Train: 1.0000, Val: 0.7920, Test: 0.8210 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.2599[0m
+[0;30;43m [132] CLA: 0.02085, KD: 0.15272, EQ: 0.00000, Total: 0.17357 | Train: 1.0000, Val: 0.7860, Test: 0.8110 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.2852[0m
+[0;30;43m [133] CLA: 0.02023, KD: 0.15523, EQ: 0.00000, Total: 0.17546 | Train: 1.0000, Val: 0.7940, Test: 0.8170 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.2961[0m
+[0;30;43m [134] CLA: 0.02014, KD: 0.15079, EQ: 0.00000, Total: 0.17093 | Train: 1.0000, Val: 0.7880, Test: 0.8310 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.3151[0m
+[0;30;43m [135] CLA: 0.01946, KD: 0.15550, EQ: 0.00000, Total: 0.17496 | Train: 1.0000, Val: 0.7900, Test: 0.8260 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.3399[0m
+[0;30;43m [136] CLA: 0.01940, KD: 0.15428, EQ: 0.00000, Total: 0.17369 | Train: 1.0000, Val: 0.7900, Test: 0.8160 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.3614[0m
+[0;30;43m [137] CLA: 0.02112, KD: 0.15725, EQ: 0.00000, Total: 0.17837 | Train: 1.0000, Val: 0.7880, Test: 0.8220 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.3710[0m
+[0;30;43m [138] CLA: 0.02156, KD: 0.15322, EQ: 0.00000, Total: 0.17478 | Train: 1.0000, Val: 0.7940, Test: 0.8370 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.3932[0m
+[0;30;43m [139] CLA: 0.01781, KD: 0.15791, EQ: 0.00000, Total: 0.17572 | Train: 1.0000, Val: 0.8000, Test: 0.8230 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.4139[0m
+[0;30;43m [140] CLA: 0.01797, KD: 0.15133, EQ: 0.00000, Total: 0.16930 | Train: 1.0000, Val: 0.8000, Test: 0.8140 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.4336[0m
+[0;30;43m [141] CLA: 0.02048, KD: 0.15114, EQ: 0.00000, Total: 0.17162 | Train: 1.0000, Val: 0.8020, Test: 0.8320 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.4466[0m
+[0;30;43m [142] CLA: 0.02117, KD: 0.15500, EQ: 0.00000, Total: 0.17617 | Train: 1.0000, Val: 0.8080, Test: 0.8280 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.4656[0m
+[0;30;43m [143] CLA: 0.02019, KD: 0.15429, EQ: 0.00000, Total: 0.17448 | Train: 1.0000, Val: 0.8040, Test: 0.8240 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.4848[0m
+[0;30;43m [144] CLA: 0.02294, KD: 0.14951, EQ: 0.00000, Total: 0.17245 | Train: 1.0000, Val: 0.7980, Test: 0.8230 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.4938[0m
+[0;30;43m [145] CLA: 0.02055, KD: 0.15093, EQ: 0.00000, Total: 0.17148 | Train: 1.0000, Val: 0.8000, Test: 0.8270 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.5020[0m
+[0;30;43m [146] CLA: 0.01725, KD: 0.15475, EQ: 0.00000, Total: 0.17200 | Train: 1.0000, Val: 0.8040, Test: 0.8250 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.5103[0m
+[0;30;43m [147] CLA: 0.01929, KD: 0.15328, EQ: 0.00000, Total: 0.17257 | Train: 1.0000, Val: 0.7980, Test: 0.8290 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.5200[0m
+[0;30;43m [148] CLA: 0.01927, KD: 0.15815, EQ: 0.00000, Total: 0.17742 | Train: 1.0000, Val: 0.7960, Test: 0.8270 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.5292[0m
+[0;30;43m [149] CLA: 0.01580, KD: 0.15230, EQ: 0.00000, Total: 0.16810 | Train: 1.0000, Val: 0.7860, Test: 0.8290 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.5368[0m
+[0;30;43m [150] CLA: 0.02167, KD: 0.15489, EQ: 0.00000, Total: 0.17656 | Train: 1.0000, Val: 0.7920, Test: 0.8290 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.5453[0m
+[0;30;43m [151] CLA: 0.02090, KD: 0.15376, EQ: 0.00000, Total: 0.17466 | Train: 1.0000, Val: 0.7960, Test: 0.8220 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.5531[0m
+[0;30;43m [152] CLA: 0.02197, KD: 0.15441, EQ: 0.00000, Total: 0.17639 | Train: 1.0000, Val: 0.8000, Test: 0.8370 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.5661[0m
+[0;30;43m [153] CLA: 0.02033, KD: 0.15313, EQ: 0.00000, Total: 0.17346 | Train: 1.0000, Val: 0.7720, Test: 0.8140 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.5841[0m
+[0;30;43m [154] CLA: 0.02072, KD: 0.15744, EQ: 0.00000, Total: 0.17816 | Train: 1.0000, Val: 0.7940, Test: 0.8270 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.5902[0m
+[0;30;43m [155] CLA: 0.01904, KD: 0.15179, EQ: 0.00000, Total: 0.17083 | Train: 1.0000, Val: 0.8100, Test: 0.8290 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.6028[0m
+[0;30;43m [156] CLA: 0.02105, KD: 0.15431, EQ: 0.00000, Total: 0.17536 | Train: 1.0000, Val: 0.7800, Test: 0.8130 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.6212[0m
+[0;30;43m [157] CLA: 0.01852, KD: 0.15290, EQ: 0.00000, Total: 0.17142 | Train: 1.0000, Val: 0.7900, Test: 0.8260 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.6300[0m
+[0;30;43m [158] CLA: 0.02137, KD: 0.15261, EQ: 0.00000, Total: 0.17398 | Train: 1.0000, Val: 0.8000, Test: 0.8220 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.6475[0m
+[0;30;43m [159] CLA: 0.02080, KD: 0.15377, EQ: 0.00000, Total: 0.17456 | Train: 1.0000, Val: 0.7900, Test: 0.8210 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.6657[0m
+[0;30;43m [160] CLA: 0.02148, KD: 0.15191, EQ: 0.00000, Total: 0.17339 | Train: 1.0000, Val: 0.7860, Test: 0.8250 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.6830[0m
+[0;30;43m [161] CLA: 0.02059, KD: 0.15301, EQ: 0.00000, Total: 0.17360 | Train: 1.0000, Val: 0.8020, Test: 0.8230 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.6985[0m
+[0;30;43m [162] CLA: 0.01953, KD: 0.15103, EQ: 0.00000, Total: 0.17057 | Train: 1.0000, Val: 0.7900, Test: 0.8140 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.7132[0m
+[0;30;43m [163] CLA: 0.01857, KD: 0.15369, EQ: 0.00000, Total: 0.17227 | Train: 1.0000, Val: 0.7880, Test: 0.8270 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.7173[0m
+[0;30;43m [164] CLA: 0.01873, KD: 0.15596, EQ: 0.00000, Total: 0.17469 | Train: 1.0000, Val: 0.7980, Test: 0.8260 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.7313[0m
+[0;30;43m [165] CLA: 0.01798, KD: 0.15042, EQ: 0.00000, Total: 0.16840 | Train: 1.0000, Val: 0.7980, Test: 0.8180 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.7465[0m
+[0;30;43m [166] CLA: 0.01881, KD: 0.15329, EQ: 0.00000, Total: 0.17209 | Train: 1.0000, Val: 0.8000, Test: 0.8230 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.7506[0m
+[0;30;43m [167] CLA: 0.01822, KD: 0.15499, EQ: 0.00000, Total: 0.17321 | Train: 1.0000, Val: 0.7940, Test: 0.8230 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.7560[0m
+[0;30;43m [168] CLA: 0.01868, KD: 0.15303, EQ: 0.00000, Total: 0.17172 | Train: 1.0000, Val: 0.7940, Test: 0.8200 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.7613[0m
+[0;30;43m [169] CLA: 0.02119, KD: 0.15020, EQ: 0.00000, Total: 0.17140 | Train: 1.0000, Val: 0.8000, Test: 0.8310 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.7652[0m
+[0;30;43m [170] CLA: 0.01831, KD: 0.15470, EQ: 0.00000, Total: 0.17301 | Train: 1.0000, Val: 0.8000, Test: 0.8220 | Val Best: 0.8160, Test Val: 0.8240, Test Best: 0.8400 | Power: 2.7708[0m
+Early stopping!
+
+Selected Student Checkpoint Transfer Metrics
+Equation 5 - Teacher Correct Agreement: Class 0=0.9192 | Class 1=0.9870 | Class 2=0.9847 | Class 3=0.9916 | Class 4=0.9180 | Class 5=0.9877 | Class 6=0.9123
+Equation 6 - Transfer Gap: 0.0793
+[2026-06-03 15:58:25] [32mIntermediate result: 0.8240000009536743  (Index 3)[0m
+  NumNodes: 2708
+  NumEdges: 10556
+  NumFeats: 1433
+  NumClasses: 7
+  NumTrainingSamples: 140
+  NumValidationSamples: 500
+  NumTestSamples: 1000
+Done loading data from cached files.
+Loaded fixed teacher/KRD reliability cache: fixed_teacher_krd_de526ab250b7.pt
+Reset student RNG to seed 52 after fixed teacher setup.
+[0;30;43m [1] CLA: 0.58377, KD: 0.91206, EQ: 0.00000, Total: 1.49584 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.0000, Test Val: 0.0000, Test Best: 0.0000 | Power: 1.0000[0m
+[0;30;43m [2] CLA: 0.59544, KD: 0.87486, EQ: 0.10897, Total: 1.57927 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [3] CLA: 0.58410, KD: 0.90544, EQ: 0.00000, Total: 1.48954 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [4] CLA: 0.58383, KD: 0.91033, EQ: 0.00000, Total: 1.49416 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [5] CLA: 0.58283, KD: 0.90808, EQ: 0.00000, Total: 1.49090 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [6] CLA: 0.58196, KD: 0.90094, EQ: 0.00088, Total: 1.48378 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [7] CLA: 0.58256, KD: 0.88808, EQ: 0.00000, Total: 1.47065 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [8] CLA: 0.58135, KD: 0.86685, EQ: 0.04201, Total: 1.49021 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [9] CLA: 0.57416, KD: 0.87430, EQ: 0.00330, Total: 1.45176 | Train: 0.1429, Val: 0.3160, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [10] CLA: 0.56963, KD: 0.87154, EQ: 0.00072, Total: 1.44189 | Train: 0.1429, Val: 0.3200, Test: 0.3190 | Val Best: 0.3160, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [11] CLA: 0.56534, KD: 0.85653, EQ: 0.00014, Total: 1.42202 | Train: 0.1429, Val: 0.3200, Test: 0.3190 | Val Best: 0.3200, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [12] CLA: 0.56105, KD: 0.83514, EQ: 0.00404, Total: 1.40023 | Train: 0.1500, Val: 0.3200, Test: 0.3230 | Val Best: 0.3200, Test Val: 0.3190, Test Best: 0.3190 | Power: 1.0000[0m
+[0;30;43m [13] CLA: 0.55000, KD: 0.81038, EQ: 0.02036, Total: 1.38074 | Train: 0.2143, Val: 0.3620, Test: 0.3430 | Val Best: 0.3200, Test Val: 0.3230, Test Best: 0.3230 | Power: 1.0000[0m
+[0;30;43m [14] CLA: 0.53321, KD: 0.78924, EQ: 0.01229, Total: 1.33474 | Train: 0.2714, Val: 0.3940, Test: 0.3830 | Val Best: 0.3620, Test Val: 0.3430, Test Best: 0.3430 | Power: 1.0000[0m
+[0;30;43m [15] CLA: 0.51485, KD: 0.76984, EQ: 0.01214, Total: 1.29683 | Train: 0.3000, Val: 0.3900, Test: 0.3790 | Val Best: 0.3940, Test Val: 0.3830, Test Best: 0.3830 | Power: 1.0000[0m
+[0;30;43m [16] CLA: 0.49381, KD: 0.73626, EQ: 0.01344, Total: 1.24350 | Train: 0.3071, Val: 0.3920, Test: 0.3780 | Val Best: 0.3940, Test Val: 0.3830, Test Best: 0.3830 | Power: 1.0000[0m
+[0;30;43m [17] CLA: 0.47612, KD: 0.70749, EQ: 0.00903, Total: 1.19264 | Train: 0.3714, Val: 0.4160, Test: 0.4070 | Val Best: 0.3940, Test Val: 0.3830, Test Best: 0.3830 | Power: 1.0000[0m
+[0;30;43m [18] CLA: 0.44444, KD: 0.67813, EQ: 0.00565, Total: 1.12821 | Train: 0.5357, Val: 0.4900, Test: 0.4740 | Val Best: 0.4160, Test Val: 0.4070, Test Best: 0.4070 | Power: 1.0000[0m
+[0;30;43m [19] CLA: 0.42066, KD: 0.64836, EQ: 0.00096, Total: 1.06998 | Train: 0.6429, Val: 0.5340, Test: 0.5290 | Val Best: 0.4900, Test Val: 0.4740, Test Best: 0.4740 | Power: 1.0000[0m
+[0;30;43m [20] CLA: 0.38055, KD: 0.62720, EQ: 0.00317, Total: 1.01092 | Train: 0.6786, Val: 0.4900, Test: 0.4850 | Val Best: 0.5340, Test Val: 0.5290, Test Best: 0.5290 | Power: 1.0000[0m
+[0;30;43m [21] CLA: 0.34408, KD: 0.60582, EQ: 0.00617, Total: 0.95607 | Train: 0.7643, Val: 0.5440, Test: 0.5640 | Val Best: 0.5340, Test Val: 0.5290, Test Best: 0.5290 | Power: 1.0000[0m
+[0;30;43m [22] CLA: 0.31729, KD: 0.57867, EQ: 0.02102, Total: 0.91698 | Train: 0.6429, Val: 0.5380, Test: 0.5320 | Val Best: 0.5440, Test Val: 0.5640, Test Best: 0.5640 | Power: 1.0000[0m
+[0;30;43m [23] CLA: 0.29589, KD: 0.56965, EQ: 0.04486, Total: 0.91039 | Train: 0.7143, Val: 0.5460, Test: 0.5600 | Val Best: 0.5440, Test Val: 0.5640, Test Best: 0.5640 | Power: 1.0000[0m
+[0;30;43m [24] CLA: 0.27589, KD: 0.54533, EQ: 0.10130, Total: 0.92252 | Train: 0.7786, Val: 0.5520, Test: 0.5350 | Val Best: 0.5460, Test Val: 0.5600, Test Best: 0.5640 | Power: 1.0000[0m
+[0;30;43m [25] CLA: 0.27678, KD: 0.53216, EQ: 0.08436, Total: 0.89330 | Train: 0.8214, Val: 0.6020, Test: 0.6460 | Val Best: 0.5520, Test Val: 0.5350, Test Best: 0.5640 | Power: 1.0000[0m
+[0;30;43m [26] CLA: 0.26626, KD: 0.50269, EQ: 0.04784, Total: 0.81679 | Train: 0.6500, Val: 0.5640, Test: 0.5650 | Val Best: 0.6020, Test Val: 0.6460, Test Best: 0.6460 | Power: 1.0000[0m
+[0;30;43m [27] CLA: 0.30086, KD: 0.53015, EQ: 0.07074, Total: 0.90175 | Train: 0.7857, Val: 0.6300, Test: 0.6380 | Val Best: 0.6020, Test Val: 0.6460, Test Best: 0.6460 | Power: 1.0000[0m
+[0;30;43m [28] CLA: 0.28391, KD: 0.49366, EQ: 0.03486, Total: 0.81243 | Train: 0.8786, Val: 0.5880, Test: 0.6310 | Val Best: 0.6300, Test Val: 0.6380, Test Best: 0.6460 | Power: 1.0000[0m
+[0;30;43m [29] CLA: 0.29120, KD: 0.49352, EQ: 0.00419, Total: 0.78891 | Train: 0.8143, Val: 0.5720, Test: 0.5790 | Val Best: 0.6300, Test Val: 0.6380, Test Best: 0.6460 | Power: 1.0000[0m
+[0;30;43m [30] CLA: 0.30620, KD: 0.50916, EQ: 0.02657, Total: 0.84193 | Train: 0.7643, Val: 0.5800, Test: 0.5950 | Val Best: 0.6300, Test Val: 0.6380, Test Best: 0.6460 | Power: 1.0000[0m
+[0;30;43m [31] CLA: 0.29025, KD: 0.48130, EQ: 0.00259, Total: 0.77414 | Train: 0.7429, Val: 0.6100, Test: 0.5980 | Val Best: 0.6300, Test Val: 0.6380, Test Best: 0.6460 | Power: 1.0000[0m
+[0;30;43m [32] CLA: 0.27647, KD: 0.45744, EQ: 0.09786, Total: 0.83177 | Train: 0.8357, Val: 0.6340, Test: 0.6460 | Val Best: 0.6300, Test Val: 0.6380, Test Best: 0.6460 | Power: 1.0000[0m
+[0;30;43m [33] CLA: 0.27479, KD: 0.44218, EQ: 0.03626, Total: 0.75323 | Train: 0.9071, Val: 0.6800, Test: 0.6890 | Val Best: 0.6340, Test Val: 0.6460, Test Best: 0.6460 | Power: 1.0000[0m
+[0;30;43m [34] CLA: 0.23785, KD: 0.42637, EQ: 0.01304, Total: 0.67726 | Train: 0.9143, Val: 0.6860, Test: 0.6950 | Val Best: 0.6800, Test Val: 0.6890, Test Best: 0.6890 | Power: 1.0000[0m
+[0;30;43m [35] CLA: 0.24323, KD: 0.41828, EQ: 0.00838, Total: 0.66988 | Train: 0.8929, Val: 0.6780, Test: 0.7010 | Val Best: 0.6860, Test Val: 0.6950, Test Best: 0.6950 | Power: 1.0000[0m
+[0;30;43m [36] CLA: 0.23139, KD: 0.41466, EQ: 0.04166, Total: 0.68772 | Train: 0.9429, Val: 0.7060, Test: 0.7180 | Val Best: 0.6860, Test Val: 0.6950, Test Best: 0.7010 | Power: 1.0000[0m
+[0;30;43m [37] CLA: 0.21221, KD: 0.40391, EQ: 0.00643, Total: 0.62255 | Train: 0.9429, Val: 0.7060, Test: 0.7140 | Val Best: 0.7060, Test Val: 0.7180, Test Best: 0.7180 | Power: 1.0000[0m
+[0;30;43m [38] CLA: 0.19570, KD: 0.38990, EQ: 0.00009, Total: 0.58569 | Train: 0.9429, Val: 0.6880, Test: 0.7000 | Val Best: 0.7060, Test Val: 0.7140, Test Best: 0.7180 | Power: 1.0000[0m
+[0;30;43m [39] CLA: 0.18503, KD: 0.39877, EQ: 0.02893, Total: 0.61273 | Train: 0.9643, Val: 0.6920, Test: 0.7290 | Val Best: 0.7060, Test Val: 0.7140, Test Best: 0.7180 | Power: 1.0000[0m
+[0;30;43m [40] CLA: 0.15411, KD: 0.38154, EQ: 0.00041, Total: 0.53606 | Train: 0.9714, Val: 0.7100, Test: 0.7220 | Val Best: 0.7060, Test Val: 0.7140, Test Best: 0.7290 | Power: 1.0000[0m
+[0;30;43m [41] CLA: 0.14196, KD: 0.37807, EQ: 0.00543, Total: 0.52546 | Train: 0.9714, Val: 0.7200, Test: 0.7350 | Val Best: 0.7100, Test Val: 0.7220, Test Best: 0.7290 | Power: 1.0000[0m
+[0;30;43m [42] CLA: 0.13488, KD: 0.37752, EQ: 0.00112, Total: 0.51352 | Train: 0.9714, Val: 0.7240, Test: 0.7400 | Val Best: 0.7200, Test Val: 0.7350, Test Best: 0.7350 | Power: 1.0000[0m
+[0;30;43m [43] CLA: 0.11813, KD: 0.36034, EQ: 0.00021, Total: 0.47867 | Train: 0.9929, Val: 0.7400, Test: 0.7400 | Val Best: 0.7240, Test Val: 0.7400, Test Best: 0.7400 | Power: 1.0000[0m
+[0;30;43m [44] CLA: 0.10853, KD: 0.35652, EQ: 0.00354, Total: 0.46859 | Train: 0.9929, Val: 0.7360, Test: 0.7570 | Val Best: 0.7400, Test Val: 0.7400, Test Best: 0.7400 | Power: 1.0000[0m
+[0;30;43m [45] CLA: 0.09459, KD: 0.35578, EQ: 0.00067, Total: 0.45104 | Train: 1.0000, Val: 0.7340, Test: 0.7610 | Val Best: 0.7400, Test Val: 0.7400, Test Best: 0.7570 | Power: 1.0000[0m
+[0;30;43m [46] CLA: 0.08567, KD: 0.34329, EQ: 0.00000, Total: 0.42896 | Train: 1.0000, Val: 0.7360, Test: 0.7640 | Val Best: 0.7400, Test Val: 0.7400, Test Best: 0.7610 | Power: 1.0000[0m
+[0;30;43m [47] CLA: 0.07665, KD: 0.33318, EQ: 0.00000, Total: 0.40984 | Train: 1.0000, Val: 0.7280, Test: 0.7540 | Val Best: 0.7400, Test Val: 0.7400, Test Best: 0.7640 | Power: 1.0000[0m
+[0;30;43m [48] CLA: 0.06823, KD: 0.31927, EQ: 0.00012, Total: 0.38763 | Train: 1.0000, Val: 0.7260, Test: 0.7440 | Val Best: 0.7400, Test Val: 0.7400, Test Best: 0.7640 | Power: 1.0000[0m
+[0;30;43m [49] CLA: 0.06697, KD: 0.31422, EQ: 0.00000, Total: 0.38119 | Train: 1.0000, Val: 0.7340, Test: 0.7630 | Val Best: 0.7400, Test Val: 0.7400, Test Best: 0.7640 | Power: 1.0000[0m
+[0;30;43m [50] CLA: 0.05266, KD: 0.28959, EQ: 0.00000, Total: 0.34226 | Train: 1.0000, Val: 0.7480, Test: 0.7650 | Val Best: 0.7400, Test Val: 0.7400, Test Best: 0.7640 | Power: 1.0156[0m
+[0;30;43m [51] CLA: 0.05447, KD: 0.29071, EQ: 0.00000, Total: 0.34518 | Train: 1.0000, Val: 0.7540, Test: 0.7800 | Val Best: 0.7480, Test Val: 0.7650, Test Best: 0.7650 | Power: 1.0289[0m
+[0;30;43m [52] CLA: 0.05420, KD: 0.27664, EQ: 0.00281, Total: 0.33365 | Train: 1.0000, Val: 0.7560, Test: 0.7800 | Val Best: 0.7540, Test Val: 0.7800, Test Best: 0.7800 | Power: 1.0414[0m
+[0;30;43m [53] CLA: 0.04378, KD: 0.26991, EQ: 0.00000, Total: 0.31369 | Train: 1.0000, Val: 0.7680, Test: 0.7780 | Val Best: 0.7560, Test Val: 0.7800, Test Best: 0.7800 | Power: 1.0555[0m
+[0;30;43m [54] CLA: 0.04034, KD: 0.26319, EQ: 0.00000, Total: 0.30353 | Train: 1.0000, Val: 0.7760, Test: 0.7840 | Val Best: 0.7680, Test Val: 0.7780, Test Best: 0.7800 | Power: 1.0705[0m
+[0;30;43m [55] CLA: 0.04125, KD: 0.25660, EQ: 0.00000, Total: 0.29785 | Train: 1.0000, Val: 0.7820, Test: 0.7890 | Val Best: 0.7760, Test Val: 0.7840, Test Best: 0.7840 | Power: 1.0860[0m
+[0;30;43m [56] CLA: 0.03602, KD: 0.25121, EQ: 0.00000, Total: 0.28723 | Train: 1.0000, Val: 0.7820, Test: 0.7890 | Val Best: 0.7820, Test Val: 0.7890, Test Best: 0.7890 | Power: 1.1006[0m
+[0;30;43m [57] CLA: 0.03281, KD: 0.24219, EQ: 0.00000, Total: 0.27500 | Train: 1.0000, Val: 0.7780, Test: 0.7880 | Val Best: 0.7820, Test Val: 0.7890, Test Best: 0.7890 | Power: 1.1154[0m
+[0;30;43m [58] CLA: 0.03441, KD: 0.23861, EQ: 0.00000, Total: 0.27302 | Train: 1.0000, Val: 0.7720, Test: 0.7810 | Val Best: 0.7820, Test Val: 0.7890, Test Best: 0.7890 | Power: 1.1299[0m
+[0;30;43m [59] CLA: 0.03178, KD: 0.23968, EQ: 0.00000, Total: 0.27146 | Train: 1.0000, Val: 0.7840, Test: 0.7830 | Val Best: 0.7820, Test Val: 0.7890, Test Best: 0.7890 | Power: 1.1456[0m
+[0;30;43m [60] CLA: 0.02926, KD: 0.22664, EQ: 0.00000, Total: 0.25591 | Train: 1.0000, Val: 0.7900, Test: 0.7880 | Val Best: 0.7840, Test Val: 0.7830, Test Best: 0.7890 | Power: 1.1615[0m
+[0;30;43m [61] CLA: 0.03059, KD: 0.22700, EQ: 0.00000, Total: 0.25760 | Train: 1.0000, Val: 0.7900, Test: 0.7870 | Val Best: 0.7900, Test Val: 0.7880, Test Best: 0.7890 | Power: 1.1781[0m
+[0;30;43m [62] CLA: 0.02997, KD: 0.21899, EQ: 0.00000, Total: 0.24897 | Train: 1.0000, Val: 0.7880, Test: 0.7870 | Val Best: 0.7900, Test Val: 0.7870, Test Best: 0.7890 | Power: 1.1952[0m
+[0;30;43m [63] CLA: 0.03288, KD: 0.21683, EQ: 0.00000, Total: 0.24971 | Train: 1.0000, Val: 0.7920, Test: 0.7900 | Val Best: 0.7900, Test Val: 0.7870, Test Best: 0.7890 | Power: 1.2138[0m
+[0;30;43m [64] CLA: 0.02761, KD: 0.21340, EQ: 0.00000, Total: 0.24102 | Train: 1.0000, Val: 0.7880, Test: 0.7960 | Val Best: 0.7920, Test Val: 0.7900, Test Best: 0.7900 | Power: 1.2336[0m
+[0;30;43m [65] CLA: 0.03079, KD: 0.21028, EQ: 0.00000, Total: 0.24107 | Train: 1.0000, Val: 0.7960, Test: 0.7950 | Val Best: 0.7920, Test Val: 0.7900, Test Best: 0.7960 | Power: 1.2537[0m
+[0;30;43m [66] CLA: 0.02986, KD: 0.20271, EQ: 0.00000, Total: 0.23258 | Train: 1.0000, Val: 0.7960, Test: 0.7990 | Val Best: 0.7960, Test Val: 0.7950, Test Best: 0.7960 | Power: 1.2754[0m
+[0;30;43m [67] CLA: 0.03278, KD: 0.20440, EQ: 0.00000, Total: 0.23718 | Train: 1.0000, Val: 0.8020, Test: 0.8040 | Val Best: 0.7960, Test Val: 0.7990, Test Best: 0.7990 | Power: 1.2967[0m
+[0;30;43m [68] CLA: 0.02764, KD: 0.20345, EQ: 0.00000, Total: 0.23109 | Train: 1.0000, Val: 0.7880, Test: 0.7990 | Val Best: 0.8020, Test Val: 0.8040, Test Best: 0.8040 | Power: 1.3190[0m
+[0;30;43m [69] CLA: 0.02446, KD: 0.20220, EQ: 0.00000, Total: 0.22666 | Train: 1.0000, Val: 0.7800, Test: 0.8030 | Val Best: 0.8020, Test Val: 0.8040, Test Best: 0.8040 | Power: 1.3406[0m
+[0;30;43m [70] CLA: 0.02713, KD: 0.20200, EQ: 0.00000, Total: 0.22913 | Train: 1.0000, Val: 0.7920, Test: 0.8070 | Val Best: 0.8020, Test Val: 0.8040, Test Best: 0.8040 | Power: 1.3632[0m
+[0;30;43m [71] CLA: 0.02915, KD: 0.20404, EQ: 0.00000, Total: 0.23319 | Train: 1.0000, Val: 0.7940, Test: 0.8060 | Val Best: 0.8020, Test Val: 0.8040, Test Best: 0.8070 | Power: 1.3873[0m
+[0;30;43m [72] CLA: 0.02681, KD: 0.19635, EQ: 0.00000, Total: 0.22316 | Train: 1.0000, Val: 0.7900, Test: 0.8100 | Val Best: 0.8020, Test Val: 0.8040, Test Best: 0.8070 | Power: 1.4090[0m
+[0;30;43m [73] CLA: 0.02882, KD: 0.19510, EQ: 0.00000, Total: 0.22392 | Train: 1.0000, Val: 0.7980, Test: 0.8140 | Val Best: 0.8020, Test Val: 0.8040, Test Best: 0.8100 | Power: 1.4315[0m
+[0;30;43m [74] CLA: 0.03132, KD: 0.19479, EQ: 0.00000, Total: 0.22610 | Train: 1.0000, Val: 0.7900, Test: 0.8090 | Val Best: 0.8020, Test Val: 0.8040, Test Best: 0.8140 | Power: 1.4588[0m
+[0;30;43m [75] CLA: 0.02985, KD: 0.19272, EQ: 0.00000, Total: 0.22256 | Train: 1.0000, Val: 0.7920, Test: 0.8000 | Val Best: 0.8020, Test Val: 0.8040, Test Best: 0.8140 | Power: 1.4827[0m
+[0;30;43m [76] CLA: 0.02765, KD: 0.19488, EQ: 0.00000, Total: 0.22253 | Train: 1.0000, Val: 0.8040, Test: 0.8060 | Val Best: 0.8020, Test Val: 0.8040, Test Best: 0.8140 | Power: 1.5055[0m
+[0;30;43m [77] CLA: 0.02384, KD: 0.19082, EQ: 0.00000, Total: 0.21466 | Train: 1.0000, Val: 0.8000, Test: 0.8050 | Val Best: 0.8040, Test Val: 0.8060, Test Best: 0.8140 | Power: 1.5344[0m
+[0;30;43m [78] CLA: 0.02670, KD: 0.19143, EQ: 0.00000, Total: 0.21813 | Train: 1.0000, Val: 0.7980, Test: 0.8040 | Val Best: 0.8040, Test Val: 0.8060, Test Best: 0.8140 | Power: 1.5581[0m
+[0;30;43m [79] CLA: 0.02727, KD: 0.19477, EQ: 0.00000, Total: 0.22204 | Train: 1.0000, Val: 0.8080, Test: 0.8120 | Val Best: 0.8040, Test Val: 0.8060, Test Best: 0.8140 | Power: 1.5824[0m
+[0;30;43m [80] CLA: 0.02330, KD: 0.19091, EQ: 0.00000, Total: 0.21422 | Train: 1.0000, Val: 0.7940, Test: 0.8010 | Val Best: 0.8080, Test Val: 0.8120, Test Best: 0.8140 | Power: 1.6116[0m
+[0;30;43m [81] CLA: 0.02766, KD: 0.19089, EQ: 0.00000, Total: 0.21855 | Train: 1.0000, Val: 0.7980, Test: 0.8110 | Val Best: 0.8080, Test Val: 0.8120, Test Best: 0.8140 | Power: 1.6318[0m
+[0;30;43m [82] CLA: 0.02759, KD: 0.18759, EQ: 0.00000, Total: 0.21518 | Train: 1.0000, Val: 0.8100, Test: 0.8130 | Val Best: 0.8080, Test Val: 0.8120, Test Best: 0.8140 | Power: 1.6606[0m
+[0;30;43m [83] CLA: 0.02763, KD: 0.18748, EQ: 0.00000, Total: 0.21511 | Train: 1.0000, Val: 0.8020, Test: 0.7960 | Val Best: 0.8100, Test Val: 0.8130, Test Best: 0.8140 | Power: 1.6890[0m
+[0;30;43m [84] CLA: 0.02849, KD: 0.18228, EQ: 0.00000, Total: 0.21077 | Train: 1.0000, Val: 0.8060, Test: 0.8180 | Val Best: 0.8100, Test Val: 0.8130, Test Best: 0.8140 | Power: 1.7062[0m
+[0;30;43m [85] CLA: 0.02775, KD: 0.18490, EQ: 0.00000, Total: 0.21265 | Train: 1.0000, Val: 0.8060, Test: 0.8110 | Val Best: 0.8100, Test Val: 0.8130, Test Best: 0.8180 | Power: 1.7359[0m
+[0;30;43m [86] CLA: 0.02529, KD: 0.18061, EQ: 0.00000, Total: 0.20590 | Train: 1.0000, Val: 0.7980, Test: 0.8060 | Val Best: 0.8100, Test Val: 0.8130, Test Best: 0.8180 | Power: 1.7681[0m
+[0;30;43m [87] CLA: 0.02444, KD: 0.18594, EQ: 0.00000, Total: 0.21039 | Train: 1.0000, Val: 0.8040, Test: 0.8150 | Val Best: 0.8100, Test Val: 0.8130, Test Best: 0.8180 | Power: 1.7907[0m
+[0;30;43m [88] CLA: 0.02512, KD: 0.18249, EQ: 0.00000, Total: 0.20761 | Train: 1.0000, Val: 0.8080, Test: 0.8190 | Val Best: 0.8100, Test Val: 0.8130, Test Best: 0.8180 | Power: 1.8150[0m
+[0;30;43m [89] CLA: 0.02300, KD: 0.18400, EQ: 0.00000, Total: 0.20700 | Train: 1.0000, Val: 0.8080, Test: 0.8090 | Val Best: 0.8100, Test Val: 0.8130, Test Best: 0.8190 | Power: 1.8415[0m
+[0;30;43m [90] CLA: 0.02407, KD: 0.17844, EQ: 0.00000, Total: 0.20250 | Train: 1.0000, Val: 0.8080, Test: 0.8150 | Val Best: 0.8100, Test Val: 0.8130, Test Best: 0.8190 | Power: 1.8641[0m
+[0;30;43m [91] CLA: 0.02297, KD: 0.18543, EQ: 0.00000, Total: 0.20840 | Train: 1.0000, Val: 0.8240, Test: 0.8150 | Val Best: 0.8100, Test Val: 0.8130, Test Best: 0.8190 | Power: 1.8858[0m
+[0;30;43m [92] CLA: 0.02511, KD: 0.18118, EQ: 0.00000, Total: 0.20629 | Train: 1.0000, Val: 0.8140, Test: 0.8180 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 1.9184[0m
+[0;30;43m [93] CLA: 0.02585, KD: 0.18029, EQ: 0.00000, Total: 0.20615 | Train: 1.0000, Val: 0.7960, Test: 0.8090 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 1.9472[0m
+[0;30;43m [94] CLA: 0.02468, KD: 0.17880, EQ: 0.00000, Total: 0.20348 | Train: 1.0000, Val: 0.8060, Test: 0.8120 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 1.9658[0m
+[0;30;43m [95] CLA: 0.01941, KD: 0.17697, EQ: 0.00000, Total: 0.19638 | Train: 1.0000, Val: 0.8120, Test: 0.8130 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 1.9901[0m
+[0;30;43m [96] CLA: 0.02766, KD: 0.17553, EQ: 0.00000, Total: 0.20319 | Train: 1.0000, Val: 0.8040, Test: 0.8110 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 2.0192[0m
+[0;30;43m [97] CLA: 0.02360, KD: 0.17782, EQ: 0.00000, Total: 0.20142 | Train: 1.0000, Val: 0.8120, Test: 0.8140 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 2.0457[0m
+[0;30;43m [98] CLA: 0.02021, KD: 0.17446, EQ: 0.00000, Total: 0.19466 | Train: 1.0000, Val: 0.8140, Test: 0.8090 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 2.0656[0m
+[0;30;43m [99] CLA: 0.02176, KD: 0.17454, EQ: 0.00000, Total: 0.19630 | Train: 1.0000, Val: 0.7920, Test: 0.8100 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 2.0847[0m
+[0;30;43m [100] CLA: 0.02230, KD: 0.18202, EQ: 0.00000, Total: 0.20432 | Train: 1.0000, Val: 0.8100, Test: 0.8160 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 2.1038[0m
+[0;30;43m [101] CLA: 0.02316, KD: 0.17336, EQ: 0.00000, Total: 0.19652 | Train: 1.0000, Val: 0.8160, Test: 0.8170 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 2.1291[0m
+[0;30;43m [102] CLA: 0.02340, KD: 0.17722, EQ: 0.00000, Total: 0.20062 | Train: 1.0000, Val: 0.7960, Test: 0.8120 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 2.1521[0m
+[0;30;43m [103] CLA: 0.02418, KD: 0.17854, EQ: 0.00000, Total: 0.20271 | Train: 1.0000, Val: 0.8160, Test: 0.8140 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 2.1736[0m
+[0;30;43m [104] CLA: 0.02251, KD: 0.17389, EQ: 0.00000, Total: 0.19641 | Train: 1.0000, Val: 0.8200, Test: 0.8210 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8190 | Power: 2.1993[0m
+[0;30;43m [105] CLA: 0.02284, KD: 0.17334, EQ: 0.00000, Total: 0.19618 | Train: 1.0000, Val: 0.8100, Test: 0.8200 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8210 | Power: 2.2217[0m
+[0;30;43m [106] CLA: 0.02471, KD: 0.17362, EQ: 0.00000, Total: 0.19833 | Train: 1.0000, Val: 0.7960, Test: 0.8180 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8210 | Power: 2.2445[0m
+[0;30;43m [107] CLA: 0.02169, KD: 0.17163, EQ: 0.00000, Total: 0.19333 | Train: 1.0000, Val: 0.8160, Test: 0.8190 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8210 | Power: 2.2679[0m
+[0;30;43m [108] CLA: 0.02297, KD: 0.17310, EQ: 0.00000, Total: 0.19608 | Train: 1.0000, Val: 0.8120, Test: 0.8110 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8210 | Power: 2.2951[0m
+[0;30;43m [109] CLA: 0.02409, KD: 0.17237, EQ: 0.00000, Total: 0.19646 | Train: 1.0000, Val: 0.8020, Test: 0.8130 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8210 | Power: 2.3215[0m
+[0;30;43m [110] CLA: 0.01846, KD: 0.17108, EQ: 0.00000, Total: 0.18954 | Train: 1.0000, Val: 0.8080, Test: 0.8170 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8210 | Power: 2.3521[0m
+[0;30;43m [111] CLA: 0.02132, KD: 0.16975, EQ: 0.00000, Total: 0.19107 | Train: 1.0000, Val: 0.8100, Test: 0.8130 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8210 | Power: 2.3839[0m
+[0;30;43m [112] CLA: 0.02317, KD: 0.16912, EQ: 0.00000, Total: 0.19229 | Train: 1.0000, Val: 0.7900, Test: 0.8170 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8210 | Power: 2.4129[0m
+[0;30;43m [113] CLA: 0.01998, KD: 0.17234, EQ: 0.00000, Total: 0.19232 | Train: 1.0000, Val: 0.8060, Test: 0.8190 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8210 | Power: 2.4420[0m
+[0;30;43m [114] CLA: 0.01979, KD: 0.16819, EQ: 0.00000, Total: 0.18798 | Train: 1.0000, Val: 0.8080, Test: 0.8210 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8210 | Power: 2.4655[0m
+[0;30;43m [115] CLA: 0.02178, KD: 0.16857, EQ: 0.00000, Total: 0.19035 | Train: 1.0000, Val: 0.7900, Test: 0.8140 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8210 | Power: 2.4924[0m
+[0;30;43m [116] CLA: 0.02234, KD: 0.16953, EQ: 0.00000, Total: 0.19187 | Train: 1.0000, Val: 0.8080, Test: 0.8260 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8210 | Power: 2.5146[0m
+[0;30;43m [117] CLA: 0.02176, KD: 0.17076, EQ: 0.00000, Total: 0.19252 | Train: 1.0000, Val: 0.8040, Test: 0.8250 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.5361[0m
+[0;30;43m [118] CLA: 0.02503, KD: 0.16882, EQ: 0.00000, Total: 0.19385 | Train: 1.0000, Val: 0.7940, Test: 0.8150 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.5564[0m
+[0;30;43m [119] CLA: 0.02227, KD: 0.16919, EQ: 0.00000, Total: 0.19146 | Train: 1.0000, Val: 0.8160, Test: 0.8240 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.5779[0m
+[0;30;43m [120] CLA: 0.02329, KD: 0.17309, EQ: 0.00000, Total: 0.19638 | Train: 1.0000, Val: 0.8080, Test: 0.8140 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.5993[0m
+[0;30;43m [121] CLA: 0.02181, KD: 0.17118, EQ: 0.00000, Total: 0.19299 | Train: 1.0000, Val: 0.8100, Test: 0.8190 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.6189[0m
+[0;30;43m [122] CLA: 0.01741, KD: 0.16877, EQ: 0.00000, Total: 0.18618 | Train: 1.0000, Val: 0.8120, Test: 0.8250 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.6451[0m
+[0;30;43m [123] CLA: 0.01839, KD: 0.16909, EQ: 0.00000, Total: 0.18748 | Train: 1.0000, Val: 0.8020, Test: 0.8160 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.6775[0m
+[0;30;43m [124] CLA: 0.01900, KD: 0.16980, EQ: 0.00000, Total: 0.18880 | Train: 1.0000, Val: 0.8060, Test: 0.8180 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.6976[0m
+[0;30;43m [125] CLA: 0.01728, KD: 0.16689, EQ: 0.00000, Total: 0.18417 | Train: 1.0000, Val: 0.8100, Test: 0.8240 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.7213[0m
+[0;30;43m [126] CLA: 0.02030, KD: 0.17049, EQ: 0.00000, Total: 0.19079 | Train: 1.0000, Val: 0.7920, Test: 0.8140 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.7426[0m
+[0;30;43m [127] CLA: 0.02238, KD: 0.16979, EQ: 0.00000, Total: 0.19217 | Train: 1.0000, Val: 0.7980, Test: 0.8190 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.7627[0m
+[0;30;43m [128] CLA: 0.02229, KD: 0.16677, EQ: 0.00000, Total: 0.18905 | Train: 1.0000, Val: 0.8100, Test: 0.8230 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.7900[0m
+[0;30;43m [129] CLA: 0.02380, KD: 0.16856, EQ: 0.00000, Total: 0.19236 | Train: 1.0000, Val: 0.8060, Test: 0.8150 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.8171[0m
+[0;30;43m [130] CLA: 0.01806, KD: 0.16781, EQ: 0.00000, Total: 0.18587 | Train: 1.0000, Val: 0.8100, Test: 0.8200 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.8422[0m
+[0;30;43m [131] CLA: 0.02127, KD: 0.17219, EQ: 0.00000, Total: 0.19345 | Train: 1.0000, Val: 0.8060, Test: 0.8240 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.8763[0m
+[0;30;43m [132] CLA: 0.02278, KD: 0.16683, EQ: 0.00000, Total: 0.18960 | Train: 1.0000, Val: 0.8060, Test: 0.8210 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.9079[0m
+[0;30;43m [133] CLA: 0.02427, KD: 0.16978, EQ: 0.00000, Total: 0.19405 | Train: 1.0000, Val: 0.8060, Test: 0.8230 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.9299[0m
+[0;30;43m [134] CLA: 0.02096, KD: 0.16501, EQ: 0.00000, Total: 0.18597 | Train: 1.0000, Val: 0.8080, Test: 0.8210 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.9627[0m
+[0;30;43m [135] CLA: 0.02005, KD: 0.16745, EQ: 0.00000, Total: 0.18751 | Train: 1.0000, Val: 0.8100, Test: 0.8160 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 2.9975[0m
+[0;30;43m [136] CLA: 0.01891, KD: 0.16807, EQ: 0.00000, Total: 0.18699 | Train: 1.0000, Val: 0.8140, Test: 0.8090 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 3.0294[0m
+[0;30;43m [137] CLA: 0.01987, KD: 0.16731, EQ: 0.00000, Total: 0.18718 | Train: 1.0000, Val: 0.7980, Test: 0.8140 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 3.0555[0m
+[0;30;43m [138] CLA: 0.01922, KD: 0.16765, EQ: 0.00000, Total: 0.18687 | Train: 1.0000, Val: 0.8080, Test: 0.8160 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 3.0809[0m
+[0;30;43m [139] CLA: 0.02185, KD: 0.16799, EQ: 0.00000, Total: 0.18984 | Train: 1.0000, Val: 0.8040, Test: 0.8170 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 3.0994[0m
+[0;30;43m [140] CLA: 0.02481, KD: 0.16738, EQ: 0.00000, Total: 0.19219 | Train: 1.0000, Val: 0.8000, Test: 0.8180 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 3.1195[0m
+[0;30;43m [141] CLA: 0.02043, KD: 0.17043, EQ: 0.00000, Total: 0.19087 | Train: 1.0000, Val: 0.8220, Test: 0.8230 | Val Best: 0.8240, Test Val: 0.8150, Test Best: 0.8260 | Power: 3.1416[0m
+Early stopping!
+
+Selected Student Checkpoint Transfer Metrics
+Equation 5 - Teacher Correct Agreement: Class 0=0.9072 | Class 1=0.9342 | Class 2=0.9833 | Class 3=0.9600 | Class 4=0.9695 | Class 5=0.9512 | Class 6=0.9216
+Equation 6 - Transfer Gap: 0.0761
+[2026-06-03 15:58:31] [32mIntermediate result: 0.8149999976158142  (Index 4)[0m
+
+================================================================================================================
+FINAL RESULTS OVER 5 RUNS
+Dataset: cora | Setting: Transductive | Model: SAGE -> MLP
+----------------------------------------------------------------------------------------------------------------
+Metric                                       Mean +/- Std         Values by run
+----------------------------------------------------------------------------------------------------------------
+Teacher test accuracy @ best validation      0.8192 +/- 0.0131    [0.8160, 0.8360, 0.8330, 0.8040, 0.8070]
+Student test accuracy @ best validation      0.8294 +/- 0.0115    [0.8220, 0.8420, 0.8440, 0.8240, 0.8150]
+Equation 6 - Transfer Gap (lower is better)  0.0795 +/- 0.0104    [0.0622, 0.0926, 0.0874, 0.0793, 0.0761]
+----------------------------------------------------------------------------------------------------------------
+Equation 5 - Teacher Correct Agreement by Class (higher is better)
+Class                                        Mean +/- Std         Values by run
+----------------------------------------------------------------------------------------------------------------
+Class 0                                      0.9197 +/- 0.0090    [0.9300, 0.9293, 0.9126, 0.9192, 0.9072]
+Class 1                                      0.9583 +/- 0.0207    [0.9605, 0.9737, 0.9359, 0.9870, 0.9342]
+Class 2                                      0.9792 +/- 0.0066    [0.9680, 0.9847, 0.9754, 0.9847, 0.9833]
+Class 3                                      0.9789 +/- 0.0134    [0.9922, 0.9660, 0.9848, 0.9916, 0.9600]
+Class 4                                      0.9577 +/- 0.0201    [0.9609, 0.9704, 0.9695, 0.9180, 0.9695]
+Class 5                                      0.9679 +/- 0.0230    [0.9375, 1.0000, 0.9630, 0.9877, 0.9512]
+Class 6                                      0.9401 +/- 0.0350    [0.9592, 0.9074, 1.0000, 0.9123, 0.9216]
+================================================================================================================
+
+[2026-06-03 15:58:31] [32mFinal result: 0.8294000029563904[0m
